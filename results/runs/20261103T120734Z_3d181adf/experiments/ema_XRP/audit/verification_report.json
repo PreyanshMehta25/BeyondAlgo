@@ -1,0 +1,21 @@
+{
+  "experiment_label": "20261103T120734Z_3d181adf/ema_XRP",
+  "verified_utc": "2026-11-03T14:09:07.515355+00:00",
+  "leaf_count": 11,
+  "recomputed_root": "0xeac7dd07c4d2805027dd062ea52a2227af63ea033e2dd3d54463552610a2b49f",
+  "manifest_root": "0xeac7dd07c4d2805027dd062ea52a2227af63ea033e2dd3d54463552610a2b49f",
+  "chain": {
+    "checked": true,
+    "merkle_root": "0xeac7dd07c4d2805027dd062ea52a2227af63ea033e2dd3d54463552610a2b49f",
+    "manifest_hash": "0xf08c8f47c9bd07b384b33123bf70fc9c9a7e321ddd733378d85a724ff4709418",
+    "leaf_count": 11,
+    "timestamp": 1793714946,
+    "block_number": 49,
+    "submitter": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+    "onchain_inclusion_checked": 11,
+    "onchain_inclusion_failed": 0
+  },
+  "problems": [],
+  "verified": true
+}

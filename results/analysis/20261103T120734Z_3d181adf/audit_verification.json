@@ -1,0 +1,27 @@
+{
+  "run_dir": "results/runs/20261103T120734Z_3d181adf",
+  "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+  "n_anchored_units": 49,
+  "n_verified": 49,
+  "n_leaves": 579,
+  "onchain_inclusion_checks": 579,
+  "failures": [],
+  "interrupted_attempts": [
+    {
+      "location": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131206Z",
+      "label": "20261103T120734Z_3d181adf/macd_BTC",
+      "verified": true,
+      "problem_types": []
+    },
+    {
+      "location": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131506Z",
+      "label": "20261103T120734Z_3d181adf/macd_BTC",
+      "verified": false,
+      "problem_types": [
+        "manifest_hash_mismatch_with_chain",
+        "onchain_inclusion_failure",
+        "root_mismatch_with_chain"
+      ]
+    }
+  ]
+}

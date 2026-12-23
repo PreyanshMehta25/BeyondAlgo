@@ -1,0 +1,9 @@
+strategy,method,flat
+bollinger,bayes,0.01715686274509804
+bollinger,random,0.03480392156862745
+ema,bayes,0.0
+ema,random,0.0
+macd,bayes,0.0
+macd,random,0.0
+tsmom,bayes,0.000980392156862745
+tsmom,random,0.0016339869281045752

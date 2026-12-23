@@ -1,0 +1,30 @@
+{
+  "campaign": "20261103T120734Z_3d181adf",
+  "experiment_units": 48,
+  "leaves_per_experiment": {
+    "11": 48
+  },
+  "leaves_by_strategy": {
+    "bollinger": 132,
+    "ema": 132,
+    "macd": 132,
+    "tsmom": 132
+  },
+  "experiment_leaves": 528,
+  "campaign_root_leaves": 51,
+  "plan_leaves": 0,
+  "total_committed_leaves": 579,
+  "unique_paths": 365,
+  "unique_file_digests": 365,
+  "paths_committed_more_than_once": 27,
+  "examples_of_shared_paths": [
+    "data/OHLCV_Binance_ADA-USDT_D20180417T040200UTC-D20240404T115959UTC_1min.csv",
+    "data/OHLCV_Binance_BNB-USDT_D20171106T035400UTC-D20240404T115959UTC_1min.csv",
+    "data/OHLCV_Binance_BTC-USDT_D20170817T040000UTC-D20240404T115959UTC_1min.csv",
+    "data/OHLCV_Binance_EOS-USDT_D20180528T050000UTC-D20240404T115959UTC_1min.csv",
+    "data/OHLCV_Binance_ETH-USDT_D20170817T040000UTC-D20240404T115959UTC_1min.csv",
+    "data/OHLCV_Binance_LTC-USDT_D20171213T033200UTC-D20240404T115959UTC_1min.csv"
+  ],
+  "roots_recomputed_ok": 49,
+  "roots_total": 49
+}

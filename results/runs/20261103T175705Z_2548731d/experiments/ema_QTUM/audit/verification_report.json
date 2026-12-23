@@ -1,0 +1,21 @@
+{
+  "experiment_label": "20261103T175705Z_2548731d/ema_QTUM",
+  "verified_utc": "2026-11-03T18:22:14.156206+00:00",
+  "leaf_count": 11,
+  "recomputed_root": "0x315c04107803b889c64f23fbb0fe8906a2c84bf5325d4653681a3625b06a935a",
+  "manifest_root": "0x315c04107803b889c64f23fbb0fe8906a2c84bf5325d4653681a3625b06a935a",
+  "chain": {
+    "checked": true,
+    "merkle_root": "0x315c04107803b889c64f23fbb0fe8906a2c84bf5325d4653681a3625b06a935a",
+    "manifest_hash": "0xe2f6a57906a26f9ac30a96a8a707c0e44685518ac696c12bb24aaf85065469d7",
+    "leaf_count": 11,
+    "timestamp": 1793730133,
+    "block_number": 148,
+    "submitter": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+    "onchain_inclusion_checked": 11,
+    "onchain_inclusion_failed": 0
+  },
+  "problems": [],
+  "verified": true
+}

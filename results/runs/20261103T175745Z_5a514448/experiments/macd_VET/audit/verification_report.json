@@ -1,0 +1,21 @@
+{
+  "experiment_label": "20261103T175745Z_5a514448/macd_VET",
+  "verified_utc": "2026-11-03T19:50:34.116286+00:00",
+  "leaf_count": 11,
+  "recomputed_root": "0x6781050c5ae5ad19e763f5e8385d9941ba9dd8ef705d0a5481da908af503c5ff",
+  "manifest_root": "0x6781050c5ae5ad19e763f5e8385d9941ba9dd8ef705d0a5481da908af503c5ff",
+  "chain": {
+    "checked": true,
+    "merkle_root": "0x6781050c5ae5ad19e763f5e8385d9941ba9dd8ef705d0a5481da908af503c5ff",
+    "manifest_hash": "0xb7fa88837174a5bf9dae272d6ab88aecd69643a220c8562bf1540227fcdfeab3",
+    "leaf_count": 11,
+    "timestamp": 1793735431,
+    "block_number": 228,
+    "submitter": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+    "onchain_inclusion_checked": 11,
+    "onchain_inclusion_failed": 0
+  },
+  "problems": [],
+  "verified": true
+}

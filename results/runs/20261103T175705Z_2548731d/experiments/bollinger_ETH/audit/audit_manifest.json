@@ -1,0 +1,77 @@
+{
+  "experiment_label": "20261103T175705Z_2548731d/bollinger_ETH",
+  "experiment_id": "0xea20678ea25b1e200815d17bed6324467f3ad29701d44336eff0dd3810dd9c19",
+  "created_utc": "2026-11-03T17:59:33.105559+00:00",
+  "hash_algorithm": "SHA-256",
+  "merkle_convention": "leaf=H(0x00||path||0x00||digest); node=H(0x01||min||max); odd node promoted",
+  "leaf_count": 11,
+  "merkle_root": "0x6d74c607b95677657357949e21c2ab3514995d8ce57052a60af62f96d8b82de9",
+  "artifacts": [
+    {
+      "path": "data/OHLCV_Binance_ETH-USDT_D20170817T040000UTC-D20240404T115959UTC_1min.csv",
+      "sha256": "e21a1acc829a6460297d1ca5eb5af86ce2805245d304d5b5c18503c70522bd62",
+      "bytes": 172277377,
+      "leaf": "49e61a609ed6680ba7d08c055cc378904ea3b46f43d02dd8fae7d00537fae71b"
+    },
+    {
+      "path": "data/processed/ETH_USDT_1h.parquet",
+      "sha256": "4386e2e93a93380f65220309d605589f00e0db7e608e7e95dc7bfefb582f7e3b",
+      "bytes": 1709762,
+      "leaf": "4a0a85dfa4d30043d437480ddd27a6e3434b6a50b8bb6ccbb4626195de18b41c"
+    },
+    {
+      "path": "data/processed/data_manifest.json",
+      "sha256": "e91d747ce4b68486a8603bd5c382c093f5c9bfaf9a6a5e302cde94e7667b537e",
+      "bytes": 14954,
+      "leaf": "33f9c5b9d3034b8686d0c870e436eaa144e4113e7fc3744a4852149d7aae0d68"
+    },
+    {
+      "path": "results/runs/20261103T175705Z_2548731d/config_snapshot.yaml",
+      "sha256": "31c7f03b7b49bc7a5c771c21f49f6349fdc5023cef4456d03c6bd9db5e784e70",
+      "bytes": 1764,
+      "leaf": "9b5d282e34ce36dd4aab89ac540378903bb62e427cf3409932ae266fa9a48c83"
+    },
+    {
+      "path": "results/runs/20261103T175705Z_2548731d/experiments/bollinger_ETH/oos_daily.parquet",
+      "sha256": "2c2e3e0cc0376fb32d6a058ad43d27de6446056d23c35e0fa0b031163f8d7338",
+      "bytes": 64145,
+      "leaf": "46b40075cbb9af23a83b5e9e118828f462712a8c0f4e8790d34c6d7739fc65ba"
+    },
+    {
+      "path": "results/runs/20261103T175705Z_2548731d/experiments/bollinger_ETH/oos_metrics.parquet",
+      "sha256": "c96578a42bb20c49fb420179e1e526eadaac0b811aacf4855cb97738d1746e22",
+      "bytes": 14387,
+      "leaf": "ef85f5b0e9373449775ea9062bf46d46fdcc98a093219820898fbcc9887f4014"
+    },
+    {
+      "path": "results/runs/20261103T175705Z_2548731d/experiments/bollinger_ETH/positions.parquet",
+      "sha256": "86879f96662673d10536eb6fccfd8435247e0a7c53302ef3c15dc697a509cee8",
+      "bytes": 1112007,
+      "leaf": "f160f3e186a46ecea17b0092107e45a76cee685f7e13b0931646d0ea87210d29"
+    },
+    {
+      "path": "results/runs/20261103T175705Z_2548731d/experiments/bollinger_ETH/selections.parquet",
+      "sha256": "48b1be25fcfde1bd70e440a655d93db848497758cff7cc0684620fc689a7cc14",
+      "bytes": 27610,
+      "leaf": "aec35017e18067cd30673e60a89316e6cd11e7bca0097bd463ce1cd535cce663"
+    },
+    {
+      "path": "results/runs/20261103T175705Z_2548731d/experiments/bollinger_ETH/trades.parquet",
+      "sha256": "3c9a1f8409d2263879a9fb68cd6a59c1dd68b0a04b74c43aab82acc83323e6df",
+      "bytes": 87028,
+      "leaf": "b1d9bf97432bfb3919ff6f2beabc56fb6572a9991108b831687e4179efd5f259"
+    },
+    {
+      "path": "results/runs/20261103T175705Z_2548731d/experiments/bollinger_ETH/trials.parquet",
+      "sha256": "1a2f605232196cb2383870be6a2f3c4130435f86a1cffdaf424dc762535f4064",
+      "bytes": 319296,
+      "leaf": "a65103fb5afd174d950958e0e818514dd9f0445b4399d8cba95b7b1b55cf4957"
+    },
+    {
+      "path": "results/runs/20261103T175705Z_2548731d/manifest.json",
+      "sha256": "9abdadb026f8969656d172c947d12b261561bcb40d9c44c97420046720af767f",
+      "bytes": 7136,
+      "leaf": "3a2b755cd248a2c7ed2b86411f207d71343efbf970d4e7c327f615b03caf197c"
+    }
+  ]
+}

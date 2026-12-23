@@ -1,0 +1,21 @@
+{
+  "experiment_label": "20261124T145334Z_64e59302/emax_EOS",
+  "verified_utc": "2026-11-24T16:50:47.864749+00:00",
+  "leaf_count": 11,
+  "recomputed_root": "0x3d14d30118fbf1e983ab08d88f40da8580882c2571a7190dcb5e92a902b956ff",
+  "manifest_root": "0x3d14d30118fbf1e983ab08d88f40da8580882c2571a7190dcb5e92a902b956ff",
+  "chain": {
+    "checked": true,
+    "merkle_root": "0x3d14d30118fbf1e983ab08d88f40da8580882c2571a7190dcb5e92a902b956ff",
+    "manifest_hash": "0x2f9d91120619f788e8edb84618ee7ffb4283bbdc03f07f2838889975b2d4bc04",
+    "leaf_count": 11,
+    "timestamp": 1795539047,
+    "block_number": 287,
+    "submitter": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+    "onchain_inclusion_checked": 11,
+    "onchain_inclusion_failed": 0
+  },
+  "problems": [],
+  "verified": true
+}

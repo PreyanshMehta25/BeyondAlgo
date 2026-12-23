@@ -1,0 +1,29 @@
+{
+  "experiment_label": "20261124T145334Z_64e59302/plan",
+  "experiment_id": "0xd34fa463af9230507a7327bac5f7f9571aa19a61bb2d8d56106e94d1b7df7505",
+  "created_utc": "2026-11-24T14:53:39.336854+00:00",
+  "hash_algorithm": "SHA-256",
+  "merkle_convention": "leaf=H(0x00||path||0x00||digest); node=H(0x01||min||max); odd node promoted",
+  "leaf_count": 3,
+  "merkle_root": "0xe70e7fe2ed87e48b2d2f19c86ad060f1711563f5b5b03eea04ee9898960b6fd7",
+  "artifacts": [
+    {
+      "path": "results/runs/20261124T145334Z_64e59302/campaign_plan/planned_manifest.json",
+      "sha256": "b1f456542ea65b33556da66f7c4c9486d4a51a292f3c2211a616481796730e91",
+      "bytes": 87282,
+      "leaf": "39522db515ef265d219a2c67ccaa298cbd80b9a2b89c7d92b3e7a7cbc9d75784"
+    },
+    {
+      "path": "results/runs/20261124T145334Z_64e59302/config_snapshot.yaml",
+      "sha256": "02d05315344ecddb25c0ac2516d4f365d11fed6c190ccc164779a0f99ace1e14",
+      "bytes": 1227,
+      "leaf": "510036ab1ae6c65a37ab65de2e6657f4e0d6444c311077aff381e84b60e19df7"
+    },
+    {
+      "path": "results/runs/20261124T145334Z_64e59302/manifest.json",
+      "sha256": "030f3d5e5115c1a80367fef268246401b9b8a1f85df130757296a18e44781085",
+      "bytes": 7065,
+      "leaf": "cbaad6fb279b2d368c76d40d641b2fe4c3e37632d25732c9a9d4306a777653cd"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "experiment_label": "20261103T175735Z_a1514b7d/bollinger_ADA",
+  "verified_utc": "2026-11-03T18:35:07.293390+00:00",
+  "leaf_count": 11,
+  "recomputed_root": "0xf8dc372fc937305bdeda419603ef246bca0e37d2c307421d88cc8c2c5084c3c1",
+  "manifest_root": "0xf8dc372fc937305bdeda419603ef246bca0e37d2c307421d88cc8c2c5084c3c1",
+  "chain": {
+    "checked": true,
+    "merkle_root": "0xf8dc372fc937305bdeda419603ef246bca0e37d2c307421d88cc8c2c5084c3c1",
+    "manifest_hash": "0xb376dd2827923e1e39fb6387d18769eb83d6f04b38efbea121277584e488fec8",
+    "leaf_count": 11,
+    "timestamp": 1793730902,
+    "block_number": 162,
+    "submitter": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+    "onchain_inclusion_checked": 11,
+    "onchain_inclusion_failed": 0
+  },
+  "problems": [],
+  "verified": true
+}

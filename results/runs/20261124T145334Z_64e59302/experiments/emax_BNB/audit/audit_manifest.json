@@ -1,0 +1,77 @@
+{
+  "experiment_label": "20261124T145334Z_64e59302/emax_BNB",
+  "experiment_id": "0x9ee93b2d110f45aa6132472f075552c7afebe1ed92bd8aa094beefb2c85a3a20",
+  "created_utc": "2026-11-24T16:47:29.821525+00:00",
+  "hash_algorithm": "SHA-256",
+  "merkle_convention": "leaf=H(0x00||path||0x00||digest); node=H(0x01||min||max); odd node promoted",
+  "leaf_count": 11,
+  "merkle_root": "0x152744849974aea277ac668823f981341ee405203e66b9ff0584f3156c645084",
+  "artifacts": [
+    {
+      "path": "data/OHLCV_Binance_BNB-USDT_D20171106T035400UTC-D20240404T115959UTC_1min.csv",
+      "sha256": "7bdf5c6e1fe2ba18dcb35957431ff21539658b9829984c93668f13b1b935790b",
+      "bytes": 155236865,
+      "leaf": "bab02fe57bfb51c48cdfc1566058f8d0b649459a885a6f34344524bd1575b425"
+    },
+    {
+      "path": "data/processed/BNB_USDT_1h.parquet",
+      "sha256": "fe1d389389572c46755f97e14e3365304d11ab433674b17869af14d5b9178249",
+      "bytes": 1631468,
+      "leaf": "83ba531fe31fd714aa34c3d590c21801dea9b5417ebda5b4537a126e64d2d2d3"
+    },
+    {
+      "path": "data/processed/data_manifest.json",
+      "sha256": "e91d747ce4b68486a8603bd5c382c093f5c9bfaf9a6a5e302cde94e7667b537e",
+      "bytes": 14954,
+      "leaf": "33f9c5b9d3034b8686d0c870e436eaa144e4113e7fc3744a4852149d7aae0d68"
+    },
+    {
+      "path": "results/runs/20261124T145334Z_64e59302/config_snapshot.yaml",
+      "sha256": "02d05315344ecddb25c0ac2516d4f365d11fed6c190ccc164779a0f99ace1e14",
+      "bytes": 1227,
+      "leaf": "510036ab1ae6c65a37ab65de2e6657f4e0d6444c311077aff381e84b60e19df7"
+    },
+    {
+      "path": "results/runs/20261124T145334Z_64e59302/experiments/emax_BNB/oos_daily.parquet",
+      "sha256": "8b1abd0637d04384346cb3130f466419e1b721bb67c20a44adbe494b834b066b",
+      "bytes": 106536,
+      "leaf": "911f59ecb989baa35ab72f0747ca51ef50cc7a4d59bf02addaf3c71ac9ae6057"
+    },
+    {
+      "path": "results/runs/20261124T145334Z_64e59302/experiments/emax_BNB/oos_metrics.parquet",
+      "sha256": "1a0ba62771cf1fd598e22227e912e9339d0c9a8bebc7423260239ca075ca1564",
+      "bytes": 19881,
+      "leaf": "396112dddcb6307bf75410cf5fd3263ef9042aae40b6f9d254a85b62b86d3c19"
+    },
+    {
+      "path": "results/runs/20261124T145334Z_64e59302/experiments/emax_BNB/positions.parquet",
+      "sha256": "2a5e9382bdb6e572599ffa66233c05af9474afd7830ce342f64ad7e806b973d2",
+      "bytes": 2353038,
+      "leaf": "b1cdfb89b1f0d0c3d1a6f5739ab7d52e7eabf00c8d6d95438e568ece90ea9fe4"
+    },
+    {
+      "path": "results/runs/20261124T145334Z_64e59302/experiments/emax_BNB/selections.parquet",
+      "sha256": "b61c543560354345decd8da242587a8a106054290f6dfcb91cb1339b7106498b",
+      "bytes": 50058,
+      "leaf": "5ac662f25c5030b1ca82962487f8632af0547af8dcaa4da90a72e0d7f2f8e9be"
+    },
+    {
+      "path": "results/runs/20261124T145334Z_64e59302/experiments/emax_BNB/trades.parquet",
+      "sha256": "0396869e1e6f0e5501185a833862144bec4f800cda02ef42e03d8e4a3e734dd1",
+      "bytes": 63795,
+      "leaf": "f3b737f6ed4da4bae38333032585b5e0e358f23703abadaa8644760103cfe014"
+    },
+    {
+      "path": "results/runs/20261124T145334Z_64e59302/experiments/emax_BNB/trials.parquet",
+      "sha256": "5ef8d468d992aeae174dbbe8b3e2f978beaf7943c65b9a0ea40e8a383a83be47",
+      "bytes": 610969,
+      "leaf": "74584d464bda78c3f7392b922b8bc86b04b2ca370bb98b590615cc02c70346c9"
+    },
+    {
+      "path": "results/runs/20261124T145334Z_64e59302/manifest.json",
+      "sha256": "030f3d5e5115c1a80367fef268246401b9b8a1f85df130757296a18e44781085",
+      "bytes": 7065,
+      "leaf": "cbaad6fb279b2d368c76d40d641b2fe4c3e37632d25732c9a9d4306a777653cd"
+    }
+  ]
+}

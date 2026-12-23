@@ -1,0 +1,4629 @@
+{
+  "campaign_id": "20261124T145334Z_64e59302",
+  "config_fingerprint": "64e593022434fa5622634aa77628a21f3acb82316c9ed81acc541f8ec1dfd1f1",
+  "config": {
+    "experiment_name": "expanded_space",
+    "data": {
+      "raw_dir": "data",
+      "processed_dir": "data/processed",
+      "exchange": "Binance",
+      "quote": "USDT",
+      "assets": [
+        "BTC",
+        "ETH",
+        "BNB",
+        "LTC",
+        "NEO",
+        "QTUM",
+        "ADA",
+        "XRP",
+        "EOS",
+        "XLM",
+        "TRX",
+        "VET"
+      ],
+      "bar": "1h",
+      "start": "2018-10-01T00:00:00Z",
+      "end": "2024-04-01T00:00:00Z"
+    },
+    "walk_forward": {
+      "scheme": "rolling",
+      "first_train_start": "2019-01-01T00:00:00Z",
+      "train_months": 12,
+      "test_months": 3,
+      "step_months": 3,
+      "last_test_end": "2024-04-01T00:00:00Z"
+    },
+    "backtest": {
+      "initial_capital": 1.0,
+      "commission_per_side": 0.001,
+      "slippage_per_side": 0.0005,
+      "execution": "next_open",
+      "periods_per_year": 8760,
+      "flat_at_window_start": true,
+      "close_at_window_end": true
+    },
+    "optimization": {
+      "objective": "sharpe",
+      "n_trials": 100,
+      "budget_checkpoints": [
+        25,
+        50,
+        100
+      ],
+      "n_seeds": 10,
+      "seed_offset": 0,
+      "methods": [
+        "random",
+        "bayes",
+        "cmaes"
+      ],
+      "tpe_n_startup_trials": 10,
+      "benchmarks": []
+    },
+    "strategies": [
+      "bollingerx",
+      "macdx",
+      "emax"
+    ],
+    "statistics": {
+      "bootstrap_resamples": 5000,
+      "block_bootstrap_mean_block_days": 20,
+      "alpha": 0.05,
+      "pbo_partitions": 16
+    },
+    "runtime": {
+      "n_workers": 11,
+      "results_dir": "results"
+    }
+  },
+  "git": {
+    "commit": "bccffe7feb7f31625b858be408c2d6985846e7d2",
+    "dirty": true
+  },
+  "created_utc": "2026-11-24T14:53:35.598135+00:00",
+  "n_experiments": 36,
+  "n_tasks": 1080,
+  "n_folds": 17,
+  "n_trials_per_optimizer_fold": 100,
+  "expected_optimizer_runs": 18360,
+  "expected_training_backtests_by_optimizers": 1836000,
+  "experiments": [
+    {
+      "experiment": "bollingerx_BTC",
+      "label": "20261124T145334Z_64e59302/bollingerx_BTC",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollingerx_ETH",
+      "label": "20261124T145334Z_64e59302/bollingerx_ETH",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollingerx_BNB",
+      "label": "20261124T145334Z_64e59302/bollingerx_BNB",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollingerx_LTC",
+      "label": "20261124T145334Z_64e59302/bollingerx_LTC",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollingerx_NEO",
+      "label": "20261124T145334Z_64e59302/bollingerx_NEO",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollingerx_QTUM",
+      "label": "20261124T145334Z_64e59302/bollingerx_QTUM",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollingerx_ADA",
+      "label": "20261124T145334Z_64e59302/bollingerx_ADA",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollingerx_XRP",
+      "label": "20261124T145334Z_64e59302/bollingerx_XRP",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollingerx_EOS",
+      "label": "20261124T145334Z_64e59302/bollingerx_EOS",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollingerx_XLM",
+      "label": "20261124T145334Z_64e59302/bollingerx_XLM",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollingerx_TRX",
+      "label": "20261124T145334Z_64e59302/bollingerx_TRX",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollingerx_VET",
+      "label": "20261124T145334Z_64e59302/bollingerx_VET",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macdx_BTC",
+      "label": "20261124T145334Z_64e59302/macdx_BTC",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macdx_ETH",
+      "label": "20261124T145334Z_64e59302/macdx_ETH",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macdx_BNB",
+      "label": "20261124T145334Z_64e59302/macdx_BNB",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macdx_LTC",
+      "label": "20261124T145334Z_64e59302/macdx_LTC",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macdx_NEO",
+      "label": "20261124T145334Z_64e59302/macdx_NEO",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macdx_QTUM",
+      "label": "20261124T145334Z_64e59302/macdx_QTUM",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macdx_ADA",
+      "label": "20261124T145334Z_64e59302/macdx_ADA",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macdx_XRP",
+      "label": "20261124T145334Z_64e59302/macdx_XRP",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macdx_EOS",
+      "label": "20261124T145334Z_64e59302/macdx_EOS",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macdx_XLM",
+      "label": "20261124T145334Z_64e59302/macdx_XLM",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macdx_TRX",
+      "label": "20261124T145334Z_64e59302/macdx_TRX",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macdx_VET",
+      "label": "20261124T145334Z_64e59302/macdx_VET",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "emax_BTC",
+      "label": "20261124T145334Z_64e59302/emax_BTC",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "emax_ETH",
+      "label": "20261124T145334Z_64e59302/emax_ETH",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "emax_BNB",
+      "label": "20261124T145334Z_64e59302/emax_BNB",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "emax_LTC",
+      "label": "20261124T145334Z_64e59302/emax_LTC",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "emax_NEO",
+      "label": "20261124T145334Z_64e59302/emax_NEO",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "emax_QTUM",
+      "label": "20261124T145334Z_64e59302/emax_QTUM",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "emax_ADA",
+      "label": "20261124T145334Z_64e59302/emax_ADA",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "emax_XRP",
+      "label": "20261124T145334Z_64e59302/emax_XRP",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "emax_EOS",
+      "label": "20261124T145334Z_64e59302/emax_EOS",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "emax_XLM",
+      "label": "20261124T145334Z_64e59302/emax_XLM",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "emax_TRX",
+      "label": "20261124T145334Z_64e59302/emax_TRX",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "emax_VET",
+      "label": "20261124T145334Z_64e59302/emax_VET",
+      "tasks": [
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    }
+  ]
+}

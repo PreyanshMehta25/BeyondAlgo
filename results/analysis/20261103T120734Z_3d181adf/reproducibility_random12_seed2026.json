@@ -1,0 +1,174 @@
+{
+  "selection": {
+    "method": "uniform without replacement over all planned tasks",
+    "rng_seed": 2026,
+    "population": 2928,
+    "n": 12
+  },
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.2"
+  },
+  "comparison": "exact equality of every value of the selections, oos_metrics, oos_daily, trades and trials tables of each task (rows in canonical order), no tolerance",
+  "task_reruns": [
+    {
+      "task": {
+        "strategy": "bollinger",
+        "asset": "ETH",
+        "method": "random",
+        "seed": 15
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "bollinger",
+        "asset": "LTC",
+        "method": "bayes",
+        "seed": 19
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "bollinger",
+        "asset": "EOS",
+        "method": "bayes",
+        "seed": 3
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "macd",
+        "asset": "QTUM",
+        "method": "random",
+        "seed": 0
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "macd",
+        "asset": "QTUM",
+        "method": "random",
+        "seed": 29
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "macd",
+        "asset": "QTUM",
+        "method": "bayes",
+        "seed": 15
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "macd",
+        "asset": "TRX",
+        "method": "random",
+        "seed": 22
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "tsmom",
+        "asset": "ADA",
+        "method": "bayes",
+        "seed": 7
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "tsmom",
+        "asset": "ADA",
+        "method": "bayes",
+        "seed": 21
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "ema",
+        "asset": "ETH",
+        "method": "bayes",
+        "seed": 26
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "ema",
+        "asset": "LTC",
+        "method": "bayes",
+        "seed": 22
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "ema",
+        "asset": "NEO",
+        "method": "bayes",
+        "seed": 13
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    }
+  ],
+  "all_passed": true
+}

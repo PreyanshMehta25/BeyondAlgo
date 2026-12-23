@@ -1,0 +1,21 @@
+{
+  "experiment_label": "20261103T150235Z_5e0f77e4/ema_BTC",
+  "verified_utc": "2026-11-03T17:05:05.256419+00:00",
+  "leaf_count": 11,
+  "recomputed_root": "0xbe6a539d6fb73bf2a8a21ba57e61204e8f820aa1b5a726ccd5741012ab3cad23",
+  "manifest_root": "0xbe6a539d6fb73bf2a8a21ba57e61204e8f820aa1b5a726ccd5741012ab3cad23",
+  "chain": {
+    "checked": true,
+    "merkle_root": "0xbe6a539d6fb73bf2a8a21ba57e61204e8f820aa1b5a726ccd5741012ab3cad23",
+    "manifest_hash": "0x1b3cd04a97bd535b339d7cad0bc65137dfd5a84589f65a0f6b767f417d161a99",
+    "leaf_count": 11,
+    "timestamp": 1793725504,
+    "block_number": 91,
+    "submitter": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+    "onchain_inclusion_checked": 11,
+    "onchain_inclusion_failed": 0
+  },
+  "problems": [],
+  "verified": true
+}

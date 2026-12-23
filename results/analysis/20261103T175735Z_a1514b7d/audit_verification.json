@@ -1,0 +1,10 @@
+{
+  "run_dir": "results/runs/20261103T175735Z_a1514b7d",
+  "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+  "n_anchored_units": 50,
+  "n_verified": 50,
+  "n_leaves": 583,
+  "onchain_inclusion_checks": 583,
+  "failures": [],
+  "interrupted_attempts": []
+}

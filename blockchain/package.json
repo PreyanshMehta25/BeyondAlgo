@@ -1,0 +1,14 @@
+{
+  "name": "beyondalgo-audit-chain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-only Ethereum toolchain (Ganache + solc-js) for BeyondAlgo experiment anchoring",
+  "scripts": {
+    "chain": "ganache --chain.chainId 1337 --wallet.deterministic --database.dbPath chaindb --server.host 127.0.0.1 --server.port 8545 --logging.quiet",
+    "compile": "node compile.js"
+  },
+  "dependencies": {
+    "ganache": "7.9.2",
+    "solc": "0.8.24"
+  }
+}

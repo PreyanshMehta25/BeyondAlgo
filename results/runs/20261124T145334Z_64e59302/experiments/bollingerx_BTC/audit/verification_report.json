@@ -1,0 +1,21 @@
+{
+  "experiment_label": "20261124T145334Z_64e59302/bollingerx_BTC",
+  "verified_utc": "2026-11-24T15:05:35.029695+00:00",
+  "leaf_count": 11,
+  "recomputed_root": "0xba1eb98a0b8088e5016644fca965ef6364be9b3dc05616d99ef820c454650fbd",
+  "manifest_root": "0xba1eb98a0b8088e5016644fca965ef6364be9b3dc05616d99ef820c454650fbd",
+  "chain": {
+    "checked": true,
+    "merkle_root": "0xba1eb98a0b8088e5016644fca965ef6364be9b3dc05616d99ef820c454650fbd",
+    "manifest_hash": "0xa52c3807612c329a9c9e9a0aa2de7ca65ee1010d44924ee4c9771ca294083249",
+    "leaf_count": 11,
+    "timestamp": 1795532731,
+    "block_number": 255,
+    "submitter": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+    "onchain_inclusion_checked": 11,
+    "onchain_inclusion_failed": 0
+  },
+  "problems": [],
+  "verified": true
+}

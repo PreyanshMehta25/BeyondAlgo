@@ -1,0 +1,55 @@
+# Revision campaign: cost sensitivity at 0.10% per side (0.075% fee + 0.025% slippage), hourly bars.
+# Pre-registered in docs/PREREGISTRATION_REVISION.md. Otherwise identical to experiment_main.yaml.
+
+experiment_name: revision_cost_010
+
+data:
+  raw_dir: data
+  processed_dir: data/processed
+  exchange: Binance
+  quote: USDT
+  # Universe rule (fixed a priori, based only on listing date): every pair in the data folder that
+  # is listed before the warm-up start and covers the full study period.
+  assets: [BTC, ETH, BNB, LTC, NEO, QTUM, ADA, XRP, EOS, XLM, TRX, VET]
+  bar: 1h
+  start: "2018-10-01T00:00:00Z"   # warm-up begins (indicators only, never scored)
+  end: "2024-04-01T00:00:00Z"     # exclusive
+
+walk_forward:
+  scheme: rolling
+  first_train_start: "2019-01-01T00:00:00Z"
+  train_months: 12
+  test_months: 3
+  step_months: 3
+  last_test_end: "2024-04-01T00:00:00Z"
+
+backtest:
+  initial_capital: 1.0
+  commission_per_side: 0.00075    # Binance spot fee with BNB discount (0.075%)
+  slippage_per_side: 0.00025      # assumed half-spread / impact (0.025%)
+  execution: next_open            # signal at close of bar t, fill at open of bar t+1
+  periods_per_year: 8760          # 24/7 hourly bars
+  flat_at_window_start: true
+  close_at_window_end: true
+
+optimization:
+  objective: sharpe               # annualised Sharpe of hourly net returns on the training window
+  n_trials: 100
+  budget_checkpoints: [25, 50, 100]
+  n_seeds: 10
+  seed_offset: 0
+  methods: [random, bayes]
+  benchmarks: [baseline, adjusted]
+  tpe_n_startup_trials: 10
+
+strategies: [bollinger, macd, tsmom, ema]
+
+statistics:
+  bootstrap_resamples: 5000
+  block_bootstrap_mean_block_days: 20
+  alpha: 0.05
+  pbo_partitions: 16
+
+runtime:
+  n_workers: 11
+  results_dir: results

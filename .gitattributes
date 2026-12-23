@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.parquet binary
+*.pdf binary
+*.png binary
+# anchored / hashed artifacts must be stored byte-exact (their SHA-256 is committed on chain)
+results/** -text
+data/processed/** -text
+blockchain/deployment.json -text
+blockchain/build/** -text
+data/processed_daily/** -text

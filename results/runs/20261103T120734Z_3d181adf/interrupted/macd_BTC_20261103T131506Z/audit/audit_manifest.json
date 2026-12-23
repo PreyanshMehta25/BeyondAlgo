@@ -1,0 +1,77 @@
+{
+  "experiment_label": "20261103T120734Z_3d181adf/macd_BTC",
+  "experiment_id": "0x1c81c120b35172887d825b30ac5ecb796482316044bebf6737a34fcfa5feb955",
+  "created_utc": "2026-11-03T13:14:28.569628+00:00",
+  "hash_algorithm": "SHA-256",
+  "merkle_convention": "leaf=H(0x00||path||0x00||digest); node=H(0x01||min||max); odd node promoted",
+  "leaf_count": 11,
+  "merkle_root": "0x824fd7dc7b3a2c38ebe59263b38a0cf03803fd8105eb2016a5e9330ee34fbe45",
+  "artifacts": [
+    {
+      "path": "data/OHLCV_Binance_BTC-USDT_D20170817T040000UTC-D20240404T115959UTC_1min.csv",
+      "sha256": "f3be9a9dee3a20fbb725bcc7df94eb6b774bf65a17f876a130e0e518f5d5c682",
+      "bytes": 188054763,
+      "leaf": "99ff0fef0a6a559979d06b6d68ce449d15b250db805341e9653f851a91b909ba"
+    },
+    {
+      "path": "data/processed/BTC_USDT_1h.parquet",
+      "sha256": "64dea1378543e0c4833003a03d31266c26bb16796fd7b3ebd86eeaeb289ca69e",
+      "bytes": 2129389,
+      "leaf": "d4ea2df854dac5456cd5ec9b8ab91edd89e133bfed998cb497fa73b331c28da0"
+    },
+    {
+      "path": "data/processed/data_manifest.json",
+      "sha256": "e91d747ce4b68486a8603bd5c382c093f5c9bfaf9a6a5e302cde94e7667b537e",
+      "bytes": 14954,
+      "leaf": "33f9c5b9d3034b8686d0c870e436eaa144e4113e7fc3744a4852149d7aae0d68"
+    },
+    {
+      "path": "results/runs/20261103T120734Z_3d181adf/config_snapshot.yaml",
+      "sha256": "7cd8bbcf732ffa7be67723cca31afa1d21dd6366ccfdd5187c1db7e4b062bfb2",
+      "bytes": 1799,
+      "leaf": "9704ff5ad1e30f4797f2f8a0558c1830c6f49c3b33bcf06e3272513afce3406d"
+    },
+    {
+      "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/oos_daily.parquet",
+      "sha256": "4c15ce293db1b9643a5df9e6d19983b8101d0a1dfb7839f4b80f79cc59c1f35d",
+      "bytes": 285253,
+      "leaf": "8d9be60dc59dac6a37c8bf3f5ae37402f79b7ad0873347ac944b53e41693d4fc"
+    },
+    {
+      "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/oos_metrics.parquet",
+      "sha256": "d3156368833d5e12fa8b07f90aa122b84270eb75f74c920950f345787ca50aa7",
+      "bytes": 28455,
+      "leaf": "ce9fd604a683db6a9e237d3cd2408408729fccc0c0da27bf593d58f9f43ecedd"
+    },
+    {
+      "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/positions.parquet",
+      "sha256": "737c218e6cca2bd1444e5c203606d86b9707a86badc5583b8e13b69bf40c8d8f",
+      "bytes": 4799556,
+      "leaf": "12efa19b2a5ce77130df76999536c42b8d8bd9c7b5c617a349c313ea917ba840"
+    },
+    {
+      "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/selections.parquet",
+      "sha256": "6ff26725ffc9402b11ef88ce1cb2b5e12cb19b6f7af45e4feb01440fded5409b",
+      "bytes": 72965,
+      "leaf": "4edd01a1549dae6e4ecf4f15f8eb81772d908a38dfdbe4748756c319419edfa3"
+    },
+    {
+      "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/trades.parquet",
+      "sha256": "b597cbf09235c01e7094dc47245b5fd1d888a3eafbee616c76612a71719836de",
+      "bytes": 497933,
+      "leaf": "4a19c1fa12bd9d1ec68fbf6d8b79dbf6557f3c084efffbf77057aec453a6be76"
+    },
+    {
+      "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/trials.parquet",
+      "sha256": "026d76356724da70586a1e4bdcd804b119f2b6e4e3dce0065bffceb867f57f46",
+      "bytes": 828012,
+      "leaf": "fc740cdfe42616ded307bbab23f49c18761a2587b2fae5183586da2815913847"
+    },
+    {
+      "path": "results/runs/20261103T120734Z_3d181adf/manifest.json",
+      "sha256": "95e2ee3e5248b5eaf8af42477a36cd0a82d976c0d569738c9d0b56bedd5d58b6",
+      "bytes": 7035,
+      "leaf": "5496eeef6c64ffd88791dabc9f323b41b5da1106263ef08faaf7798f0709d21c"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "experiment_label": "20261103T120734Z_3d181adf/macd_BTC/attempt-20261103T131638Z",
+  "verified_utc": "2026-11-03T13:16:41.321114+00:00",
+  "leaf_count": 11,
+  "recomputed_root": "0x0757b6cf9e701e61fac0c01138d56ac17906173d64936e03cfff430ae16eec33",
+  "manifest_root": "0x0757b6cf9e701e61fac0c01138d56ac17906173d64936e03cfff430ae16eec33",
+  "chain": {
+    "checked": true,
+    "merkle_root": "0x0757b6cf9e701e61fac0c01138d56ac17906173d64936e03cfff430ae16eec33",
+    "manifest_hash": "0xb29d3c0dd4826a2bae4c3770b4a074af345760e4ecd329df695faeb62477c725",
+    "leaf_count": 11,
+    "timestamp": 1793711799,
+    "block_number": 18,
+    "submitter": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+    "onchain_inclusion_checked": 11,
+    "onchain_inclusion_failed": 0
+  },
+  "problems": [],
+  "verified": true
+}

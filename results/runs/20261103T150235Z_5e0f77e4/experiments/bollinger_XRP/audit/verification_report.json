@@ -1,0 +1,21 @@
+{
+  "experiment_label": "20261103T150235Z_5e0f77e4/bollinger_XRP",
+  "verified_utc": "2026-11-03T15:07:22.476181+00:00",
+  "leaf_count": 11,
+  "recomputed_root": "0x4a75b1932df285e98d9e897aaa873089b2306e32955ef3c24c323904be9a4ec3",
+  "manifest_root": "0x4a75b1932df285e98d9e897aaa873089b2306e32955ef3c24c323904be9a4ec3",
+  "chain": {
+    "checked": true,
+    "merkle_root": "0x4a75b1932df285e98d9e897aaa873089b2306e32955ef3c24c323904be9a4ec3",
+    "manifest_hash": "0xa04fb3c076ec7cf683455ac1dd3928f5f1d13bc3af510cf5c8c5a78dbf556512",
+    "leaf_count": 11,
+    "timestamp": 1793718441,
+    "block_number": 62,
+    "submitter": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+    "onchain_inclusion_checked": 11,
+    "onchain_inclusion_failed": 0
+  },
+  "problems": [],
+  "verified": true
+}

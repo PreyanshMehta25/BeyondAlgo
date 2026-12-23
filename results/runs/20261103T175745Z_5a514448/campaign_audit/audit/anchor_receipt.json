@@ -1,0 +1,14 @@
+{
+  "tx_hash": "506c751a2ad1ee040b39429373b899ee177eccf8647ac451401fa9582e80be74",
+  "block_number": 253,
+  "block_hash": "ccca597f9f8e5306c5f90901f04726f217d36d37f1da753ef376eff1ce7f1302",
+  "block_timestamp": 1793736938,
+  "gas_used": 141728,
+  "status": 1,
+  "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+  "chain_id": 1337,
+  "from": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+  "experiment_id": "0x119c41064796ecd465bd60a57c0f64d9e4bc3b6b6646063c8395010b66ed5249",
+  "merkle_root": "0x4b4c5513e35b53103d0c13766d746be2d8c8b6a25df5e506b20157c6505c6f2b",
+  "manifest_sha256": "0xbfd55fd3f0f29e43d60f880d31165f98614bab8ad6ad794a99eeb7f3f1c23981"
+}

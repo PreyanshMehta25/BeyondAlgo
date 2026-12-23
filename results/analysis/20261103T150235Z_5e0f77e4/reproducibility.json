@@ -1,0 +1,70 @@
+{
+  "task_reruns": [
+    {
+      "task": {
+        "strategy": "bollinger",
+        "asset": "BTC",
+        "method": "bayes",
+        "seed": 5
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "bollinger",
+        "asset": "XRP",
+        "method": "random",
+        "seed": 17
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "macd",
+        "asset": "ETH",
+        "method": "bayes",
+        "seed": 2
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "ema",
+        "asset": "TRX",
+        "method": "random",
+        "seed": 29
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    },
+    {
+      "task": {
+        "strategy": "tsmom",
+        "asset": "LTC",
+        "method": "baseline",
+        "seed": -1
+      },
+      "selections": true,
+      "oos_metrics": true,
+      "oos_daily": true,
+      "trades": true,
+      "trials": true
+    }
+  ],
+  "all_passed": true
+}

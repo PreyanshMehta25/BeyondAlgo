@@ -1,0 +1,21 @@
+{
+  "experiment_label": "20261103T175735Z_a1514b7d/tsmom_BTC",
+  "verified_utc": "2026-11-03T19:05:47.335793+00:00",
+  "leaf_count": 11,
+  "recomputed_root": "0x15b26915b29a54fddf2b55b73eb571eb1e0e5dd00a44bed009fe5e6b1a59d8bd",
+  "manifest_root": "0x15b26915b29a54fddf2b55b73eb571eb1e0e5dd00a44bed009fe5e6b1a59d8bd",
+  "chain": {
+    "checked": true,
+    "merkle_root": "0x15b26915b29a54fddf2b55b73eb571eb1e0e5dd00a44bed009fe5e6b1a59d8bd",
+    "manifest_hash": "0x333cb2a7dec8172bf7fab202590f78b47874a9be9bcaae53d8f5f515690784de",
+    "leaf_count": 11,
+    "timestamp": 1793732743,
+    "block_number": 180,
+    "submitter": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+    "onchain_inclusion_checked": 11,
+    "onchain_inclusion_failed": 0
+  },
+  "problems": [],
+  "verified": true
+}

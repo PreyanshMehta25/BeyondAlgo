@@ -1,0 +1,4608 @@
+{
+  "campaign_id": "20261103T175745Z_5a514448",
+  "config_fingerprint": "5a514448732002b122d75316dec4060f37c79e63cb1cb5eb6211dae860915d10",
+  "config": {
+    "experiment_name": "revision_cost_005",
+    "data": {
+      "raw_dir": "data",
+      "processed_dir": "data/processed",
+      "exchange": "Binance",
+      "quote": "USDT",
+      "assets": [
+        "BTC",
+        "ETH",
+        "BNB",
+        "LTC",
+        "NEO",
+        "QTUM",
+        "ADA",
+        "XRP",
+        "EOS",
+        "XLM",
+        "TRX",
+        "VET"
+      ],
+      "bar": "1h",
+      "start": "2018-10-01T00:00:00Z",
+      "end": "2024-04-01T00:00:00Z"
+    },
+    "walk_forward": {
+      "scheme": "rolling",
+      "first_train_start": "2019-01-01T00:00:00Z",
+      "train_months": 12,
+      "test_months": 3,
+      "step_months": 3,
+      "last_test_end": "2024-04-01T00:00:00Z"
+    },
+    "backtest": {
+      "initial_capital": 1.0,
+      "commission_per_side": 0.0004,
+      "slippage_per_side": 0.0001,
+      "execution": "next_open",
+      "periods_per_year": 8760,
+      "flat_at_window_start": true,
+      "close_at_window_end": true
+    },
+    "optimization": {
+      "objective": "sharpe",
+      "n_trials": 100,
+      "budget_checkpoints": [
+        25,
+        50,
+        100
+      ],
+      "n_seeds": 10,
+      "seed_offset": 0,
+      "methods": [
+        "random",
+        "bayes"
+      ],
+      "tpe_n_startup_trials": 10,
+      "benchmarks": [
+        "baseline",
+        "adjusted"
+      ]
+    },
+    "strategies": [
+      "bollinger",
+      "macd",
+      "tsmom",
+      "ema"
+    ],
+    "statistics": {
+      "bootstrap_resamples": 5000,
+      "block_bootstrap_mean_block_days": 20,
+      "alpha": 0.05,
+      "pbo_partitions": 16
+    },
+    "runtime": {
+      "n_workers": 11,
+      "results_dir": "results"
+    }
+  },
+  "git": {
+    "commit": "77d9d315c3d35623dcb3bdcd13ef5871fb23a59d",
+    "dirty": true
+  },
+  "created_utc": "2026-11-03T17:57:45.662864+00:00",
+  "n_experiments": 48,
+  "n_tasks": 1056,
+  "n_folds": 17,
+  "n_trials_per_optimizer_fold": 100,
+  "expected_optimizer_runs": 16320,
+  "expected_training_backtests_by_optimizers": 1632000,
+  "experiments": [
+    {
+      "experiment": "bollinger_BTC",
+      "label": "20261103T175745Z_5a514448/bollinger_BTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_ETH",
+      "label": "20261103T175745Z_5a514448/bollinger_ETH",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_BNB",
+      "label": "20261103T175745Z_5a514448/bollinger_BNB",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_LTC",
+      "label": "20261103T175745Z_5a514448/bollinger_LTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_NEO",
+      "label": "20261103T175745Z_5a514448/bollinger_NEO",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_QTUM",
+      "label": "20261103T175745Z_5a514448/bollinger_QTUM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_ADA",
+      "label": "20261103T175745Z_5a514448/bollinger_ADA",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_XRP",
+      "label": "20261103T175745Z_5a514448/bollinger_XRP",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_EOS",
+      "label": "20261103T175745Z_5a514448/bollinger_EOS",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_XLM",
+      "label": "20261103T175745Z_5a514448/bollinger_XLM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_TRX",
+      "label": "20261103T175745Z_5a514448/bollinger_TRX",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_VET",
+      "label": "20261103T175745Z_5a514448/bollinger_VET",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_BTC",
+      "label": "20261103T175745Z_5a514448/macd_BTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_ETH",
+      "label": "20261103T175745Z_5a514448/macd_ETH",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_BNB",
+      "label": "20261103T175745Z_5a514448/macd_BNB",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_LTC",
+      "label": "20261103T175745Z_5a514448/macd_LTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_NEO",
+      "label": "20261103T175745Z_5a514448/macd_NEO",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_QTUM",
+      "label": "20261103T175745Z_5a514448/macd_QTUM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_ADA",
+      "label": "20261103T175745Z_5a514448/macd_ADA",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_XRP",
+      "label": "20261103T175745Z_5a514448/macd_XRP",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_EOS",
+      "label": "20261103T175745Z_5a514448/macd_EOS",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_XLM",
+      "label": "20261103T175745Z_5a514448/macd_XLM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_TRX",
+      "label": "20261103T175745Z_5a514448/macd_TRX",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_VET",
+      "label": "20261103T175745Z_5a514448/macd_VET",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_BTC",
+      "label": "20261103T175745Z_5a514448/tsmom_BTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_ETH",
+      "label": "20261103T175745Z_5a514448/tsmom_ETH",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_BNB",
+      "label": "20261103T175745Z_5a514448/tsmom_BNB",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_LTC",
+      "label": "20261103T175745Z_5a514448/tsmom_LTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_NEO",
+      "label": "20261103T175745Z_5a514448/tsmom_NEO",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_QTUM",
+      "label": "20261103T175745Z_5a514448/tsmom_QTUM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_ADA",
+      "label": "20261103T175745Z_5a514448/tsmom_ADA",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_XRP",
+      "label": "20261103T175745Z_5a514448/tsmom_XRP",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_EOS",
+      "label": "20261103T175745Z_5a514448/tsmom_EOS",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_XLM",
+      "label": "20261103T175745Z_5a514448/tsmom_XLM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_TRX",
+      "label": "20261103T175745Z_5a514448/tsmom_TRX",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_VET",
+      "label": "20261103T175745Z_5a514448/tsmom_VET",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_BTC",
+      "label": "20261103T175745Z_5a514448/ema_BTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_ETH",
+      "label": "20261103T175745Z_5a514448/ema_ETH",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_BNB",
+      "label": "20261103T175745Z_5a514448/ema_BNB",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_LTC",
+      "label": "20261103T175745Z_5a514448/ema_LTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_NEO",
+      "label": "20261103T175745Z_5a514448/ema_NEO",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_QTUM",
+      "label": "20261103T175745Z_5a514448/ema_QTUM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_ADA",
+      "label": "20261103T175745Z_5a514448/ema_ADA",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_XRP",
+      "label": "20261103T175745Z_5a514448/ema_XRP",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_EOS",
+      "label": "20261103T175745Z_5a514448/ema_EOS",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_XLM",
+      "label": "20261103T175745Z_5a514448/ema_XLM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_TRX",
+      "label": "20261103T175745Z_5a514448/ema_TRX",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_VET",
+      "label": "20261103T175745Z_5a514448/ema_VET",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "random",
+          "seed": 0
+        },
+        {
+          "method": "random",
+          "seed": 1
+        },
+        {
+          "method": "random",
+          "seed": 2
+        },
+        {
+          "method": "random",
+          "seed": 3
+        },
+        {
+          "method": "random",
+          "seed": 4
+        },
+        {
+          "method": "random",
+          "seed": 5
+        },
+        {
+          "method": "random",
+          "seed": 6
+        },
+        {
+          "method": "random",
+          "seed": 7
+        },
+        {
+          "method": "random",
+          "seed": 8
+        },
+        {
+          "method": "random",
+          "seed": 9
+        },
+        {
+          "method": "bayes",
+          "seed": 0
+        },
+        {
+          "method": "bayes",
+          "seed": 1
+        },
+        {
+          "method": "bayes",
+          "seed": 2
+        },
+        {
+          "method": "bayes",
+          "seed": 3
+        },
+        {
+          "method": "bayes",
+          "seed": 4
+        },
+        {
+          "method": "bayes",
+          "seed": 5
+        },
+        {
+          "method": "bayes",
+          "seed": 6
+        },
+        {
+          "method": "bayes",
+          "seed": 7
+        },
+        {
+          "method": "bayes",
+          "seed": 8
+        },
+        {
+          "method": "bayes",
+          "seed": 9
+        }
+      ]
+    }
+  ]
+}

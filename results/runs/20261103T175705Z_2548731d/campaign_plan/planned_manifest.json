@@ -1,0 +1,3073 @@
+{
+  "campaign_id": "20261103T175705Z_2548731d",
+  "config_fingerprint": "2548731d6862bec66be6e5d6a8de2c285c67ffa15d6e108ee7d77c78f98e6cb8",
+  "config": {
+    "experiment_name": "revision_benchmarks",
+    "data": {
+      "raw_dir": "data",
+      "processed_dir": "data/processed",
+      "exchange": "Binance",
+      "quote": "USDT",
+      "assets": [
+        "BTC",
+        "ETH",
+        "BNB",
+        "LTC",
+        "NEO",
+        "QTUM",
+        "ADA",
+        "XRP",
+        "EOS",
+        "XLM",
+        "TRX",
+        "VET"
+      ],
+      "bar": "1h",
+      "start": "2018-10-01T00:00:00Z",
+      "end": "2024-04-01T00:00:00Z"
+    },
+    "walk_forward": {
+      "scheme": "rolling",
+      "first_train_start": "2019-01-01T00:00:00Z",
+      "train_months": 12,
+      "test_months": 3,
+      "step_months": 3,
+      "last_test_end": "2024-04-01T00:00:00Z"
+    },
+    "backtest": {
+      "initial_capital": 1.0,
+      "commission_per_side": 0.001,
+      "slippage_per_side": 0.0005,
+      "execution": "next_open",
+      "periods_per_year": 8760,
+      "flat_at_window_start": true,
+      "close_at_window_end": true
+    },
+    "optimization": {
+      "objective": "sharpe",
+      "n_trials": 100,
+      "budget_checkpoints": [
+        25,
+        50,
+        100
+      ],
+      "n_seeds": 10,
+      "seed_offset": 0,
+      "methods": [
+        "cmaes"
+      ],
+      "tpe_n_startup_trials": 10,
+      "benchmarks": [
+        "baseline",
+        "adjusted",
+        "center",
+        "grid"
+      ]
+    },
+    "strategies": [
+      "bollinger",
+      "macd",
+      "tsmom",
+      "ema"
+    ],
+    "statistics": {
+      "bootstrap_resamples": 5000,
+      "block_bootstrap_mean_block_days": 20,
+      "alpha": 0.05,
+      "pbo_partitions": 16
+    },
+    "runtime": {
+      "n_workers": 11,
+      "results_dir": "results"
+    }
+  },
+  "git": {
+    "commit": "a071d1fb9e579baeb94e087288a14fad3248e26e",
+    "dirty": true
+  },
+  "created_utc": "2026-11-03T17:57:06.755667+00:00",
+  "n_experiments": 48,
+  "n_tasks": 672,
+  "n_folds": 17,
+  "n_trials_per_optimizer_fold": 100,
+  "expected_optimizer_runs": 8160,
+  "expected_training_backtests_by_optimizers": 816000,
+  "experiments": [
+    {
+      "experiment": "bollinger_BTC",
+      "label": "20261103T175705Z_2548731d/bollinger_BTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_ETH",
+      "label": "20261103T175705Z_2548731d/bollinger_ETH",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_BNB",
+      "label": "20261103T175705Z_2548731d/bollinger_BNB",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_LTC",
+      "label": "20261103T175705Z_2548731d/bollinger_LTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_NEO",
+      "label": "20261103T175705Z_2548731d/bollinger_NEO",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_QTUM",
+      "label": "20261103T175705Z_2548731d/bollinger_QTUM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_ADA",
+      "label": "20261103T175705Z_2548731d/bollinger_ADA",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_XRP",
+      "label": "20261103T175705Z_2548731d/bollinger_XRP",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_EOS",
+      "label": "20261103T175705Z_2548731d/bollinger_EOS",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_XLM",
+      "label": "20261103T175705Z_2548731d/bollinger_XLM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_TRX",
+      "label": "20261103T175705Z_2548731d/bollinger_TRX",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "bollinger_VET",
+      "label": "20261103T175705Z_2548731d/bollinger_VET",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_BTC",
+      "label": "20261103T175705Z_2548731d/macd_BTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_ETH",
+      "label": "20261103T175705Z_2548731d/macd_ETH",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_BNB",
+      "label": "20261103T175705Z_2548731d/macd_BNB",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_LTC",
+      "label": "20261103T175705Z_2548731d/macd_LTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_NEO",
+      "label": "20261103T175705Z_2548731d/macd_NEO",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_QTUM",
+      "label": "20261103T175705Z_2548731d/macd_QTUM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_ADA",
+      "label": "20261103T175705Z_2548731d/macd_ADA",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_XRP",
+      "label": "20261103T175705Z_2548731d/macd_XRP",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_EOS",
+      "label": "20261103T175705Z_2548731d/macd_EOS",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_XLM",
+      "label": "20261103T175705Z_2548731d/macd_XLM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_TRX",
+      "label": "20261103T175705Z_2548731d/macd_TRX",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "macd_VET",
+      "label": "20261103T175705Z_2548731d/macd_VET",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_BTC",
+      "label": "20261103T175705Z_2548731d/tsmom_BTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_ETH",
+      "label": "20261103T175705Z_2548731d/tsmom_ETH",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_BNB",
+      "label": "20261103T175705Z_2548731d/tsmom_BNB",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_LTC",
+      "label": "20261103T175705Z_2548731d/tsmom_LTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_NEO",
+      "label": "20261103T175705Z_2548731d/tsmom_NEO",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_QTUM",
+      "label": "20261103T175705Z_2548731d/tsmom_QTUM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_ADA",
+      "label": "20261103T175705Z_2548731d/tsmom_ADA",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_XRP",
+      "label": "20261103T175705Z_2548731d/tsmom_XRP",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_EOS",
+      "label": "20261103T175705Z_2548731d/tsmom_EOS",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_XLM",
+      "label": "20261103T175705Z_2548731d/tsmom_XLM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_TRX",
+      "label": "20261103T175705Z_2548731d/tsmom_TRX",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "tsmom_VET",
+      "label": "20261103T175705Z_2548731d/tsmom_VET",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_BTC",
+      "label": "20261103T175705Z_2548731d/ema_BTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_ETH",
+      "label": "20261103T175705Z_2548731d/ema_ETH",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_BNB",
+      "label": "20261103T175705Z_2548731d/ema_BNB",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_LTC",
+      "label": "20261103T175705Z_2548731d/ema_LTC",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_NEO",
+      "label": "20261103T175705Z_2548731d/ema_NEO",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_QTUM",
+      "label": "20261103T175705Z_2548731d/ema_QTUM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_ADA",
+      "label": "20261103T175705Z_2548731d/ema_ADA",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_XRP",
+      "label": "20261103T175705Z_2548731d/ema_XRP",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_EOS",
+      "label": "20261103T175705Z_2548731d/ema_EOS",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_XLM",
+      "label": "20261103T175705Z_2548731d/ema_XLM",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_TRX",
+      "label": "20261103T175705Z_2548731d/ema_TRX",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    },
+    {
+      "experiment": "ema_VET",
+      "label": "20261103T175705Z_2548731d/ema_VET",
+      "tasks": [
+        {
+          "method": "baseline",
+          "seed": -1
+        },
+        {
+          "method": "adjusted",
+          "seed": -1
+        },
+        {
+          "method": "center",
+          "seed": -1
+        },
+        {
+          "method": "grid",
+          "seed": -1
+        },
+        {
+          "method": "cmaes",
+          "seed": 0
+        },
+        {
+          "method": "cmaes",
+          "seed": 1
+        },
+        {
+          "method": "cmaes",
+          "seed": 2
+        },
+        {
+          "method": "cmaes",
+          "seed": 3
+        },
+        {
+          "method": "cmaes",
+          "seed": 4
+        },
+        {
+          "method": "cmaes",
+          "seed": 5
+        },
+        {
+          "method": "cmaes",
+          "seed": 6
+        },
+        {
+          "method": "cmaes",
+          "seed": 7
+        },
+        {
+          "method": "cmaes",
+          "seed": 8
+        },
+        {
+          "method": "cmaes",
+          "seed": 9
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "experiment_label": "20261103T175745Z_5a514448/tsmom_QTUM",
+  "experiment_id": "0xc6db11c001cf44661e02c2c67e5e736c6f24074b38f2dafeb4f020d8d412da9a",
+  "created_utc": "2026-11-03T19:54:49.114176+00:00",
+  "hash_algorithm": "SHA-256",
+  "merkle_convention": "leaf=H(0x00||path||0x00||digest); node=H(0x01||min||max); odd node promoted",
+  "leaf_count": 11,
+  "merkle_root": "0xbd6b42152b4fd0691d9d0cacd09cb15294e0ae0007a438492ac819d9323e68a8",
+  "artifacts": [
+    {
+      "path": "data/OHLCV_Binance_QTUM-USDT_D20180319T084800UTC-D20240404T115959UTC_1min.csv",
+      "sha256": "58254f85d93ff3ed92ec2cfffe9999a79fd9fdd7c96136f4ac995ea4041387a2",
+      "bytes": 131433174,
+      "leaf": "0810ea211ba870a1c16dbdeb1530d84a0fcf612d0f95f5b30338b5549dc127aa"
+    },
+    {
+      "path": "data/processed/QTUM_USDT_1h.parquet",
+      "sha256": "8bf15027545517fbf96b7a9ca6c002f6fc0a1e659486462451e89ee149a79717",
+      "bytes": 1266752,
+      "leaf": "8a663cbb21a4a6cc3c383479983b50a0e38107527e43fbd15bcacd64eb60317a"
+    },
+    {
+      "path": "data/processed/data_manifest.json",
+      "sha256": "e91d747ce4b68486a8603bd5c382c093f5c9bfaf9a6a5e302cde94e7667b537e",
+      "bytes": 14954,
+      "leaf": "33f9c5b9d3034b8686d0c870e436eaa144e4113e7fc3744a4852149d7aae0d68"
+    },
+    {
+      "path": "results/runs/20261103T175745Z_5a514448/config_snapshot.yaml",
+      "sha256": "cea9c9bc2a17a4dfe5e8acb549612b0614da180d7c6563285cf37ccbd336c354",
+      "bytes": 1741,
+      "leaf": "6a7be22f1fb5b6d7e35b59afa052795632da9aaff69fd04bec2aff1cdf679a7e"
+    },
+    {
+      "path": "results/runs/20261103T175745Z_5a514448/experiments/tsmom_QTUM/oos_daily.parquet",
+      "sha256": "3aae20f10f78d67d67644ac55a430bc2e232f9a106343126263c6909385270bf",
+      "bytes": 142666,
+      "leaf": "7b0c3566d9687ad6fc190cd1aa64d5ccd059533ec5440394431e3098abed5676"
+    },
+    {
+      "path": "results/runs/20261103T175745Z_5a514448/experiments/tsmom_QTUM/oos_metrics.parquet",
+      "sha256": "bcf6b5f35095dd96bd3cf45e7e7aeba26b533deb29ccf572e951b447e90399c0",
+      "bytes": 17233,
+      "leaf": "3ef12c7fdfcacbf24a7f274cbaf5d2901042f7b1cb215437309d55fd6bc7100b"
+    },
+    {
+      "path": "results/runs/20261103T175745Z_5a514448/experiments/tsmom_QTUM/positions.parquet",
+      "sha256": "d29281f3145a6ff8e07bf551cb74e5dbbf1664511f22a58b4d305331afda94aa",
+      "bytes": 1694602,
+      "leaf": "6754351423d0ab987065c6f60bb5cb246624e978e99b0059a1889da4b3ad5437"
+    },
+    {
+      "path": "results/runs/20261103T175745Z_5a514448/experiments/tsmom_QTUM/selections.parquet",
+      "sha256": "edf487f82fe0279d0ed0ee38e0ebe99825f4176c7fc570e3c1fcf92ec9bd62b8",
+      "bytes": 43595,
+      "leaf": "5c4a0f231fec67fbf326ffda5ae36cd9de453050c72740509f5a31d945b63246"
+    },
+    {
+      "path": "results/runs/20261103T175745Z_5a514448/experiments/tsmom_QTUM/trades.parquet",
+      "sha256": "d285e16cc9273a3bf75be9ce0fcc9a4c5f3f77e128844e62f5265bafde74f6e6",
+      "bytes": 258693,
+      "leaf": "118d0e6432df35122de6bf8ad3c526659e41d35ccde487043e48c460d4830c1f"
+    },
+    {
+      "path": "results/runs/20261103T175745Z_5a514448/experiments/tsmom_QTUM/trials.parquet",
+      "sha256": "e55ce3f452a008bf3f27661f28da0ccc391270d06f16bad7849abc37d76f72e9",
+      "bytes": 673206,
+      "leaf": "892baaa5d51a4402fd0b667d69feba41c0892dda7ffec4678134a93749414655"
+    },
+    {
+      "path": "results/runs/20261103T175745Z_5a514448/manifest.json",
+      "sha256": "4ed348b226944eb15774e6dbf45fe5336da4195d1d92b0ede9795d53c0469db7",
+      "bytes": 7116,
+      "leaf": "d125a0f670544dbd870c1c00cad07d6278786e4fb1d1e3aaa05992d31d768412"
+    }
+  ]
+}

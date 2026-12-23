@@ -1,0 +1,200 @@
+{
+  "campaign_id": "20261103T175705Z_2548731d",
+  "created_utc": "2026-11-03T17:57:05.756880+00:00",
+  "config": {
+    "experiment_name": "revision_benchmarks",
+    "data": {
+      "raw_dir": "data",
+      "processed_dir": "data/processed",
+      "exchange": "Binance",
+      "quote": "USDT",
+      "assets": [
+        "BTC",
+        "ETH",
+        "BNB",
+        "LTC",
+        "NEO",
+        "QTUM",
+        "ADA",
+        "XRP",
+        "EOS",
+        "XLM",
+        "TRX",
+        "VET"
+      ],
+      "bar": "1h",
+      "start": "2018-10-01T00:00:00Z",
+      "end": "2024-04-01T00:00:00Z"
+    },
+    "walk_forward": {
+      "scheme": "rolling",
+      "first_train_start": "2019-01-01T00:00:00Z",
+      "train_months": 12,
+      "test_months": 3,
+      "step_months": 3,
+      "last_test_end": "2024-04-01T00:00:00Z"
+    },
+    "backtest": {
+      "initial_capital": 1.0,
+      "commission_per_side": 0.001,
+      "slippage_per_side": 0.0005,
+      "execution": "next_open",
+      "periods_per_year": 8760,
+      "flat_at_window_start": true,
+      "close_at_window_end": true
+    },
+    "optimization": {
+      "objective": "sharpe",
+      "n_trials": 100,
+      "budget_checkpoints": [
+        25,
+        50,
+        100
+      ],
+      "n_seeds": 10,
+      "seed_offset": 0,
+      "methods": [
+        "cmaes"
+      ],
+      "tpe_n_startup_trials": 10,
+      "benchmarks": [
+        "baseline",
+        "adjusted",
+        "center",
+        "grid"
+      ]
+    },
+    "strategies": [
+      "bollinger",
+      "macd",
+      "tsmom",
+      "ema"
+    ],
+    "statistics": {
+      "bootstrap_resamples": 5000,
+      "block_bootstrap_mean_block_days": 20,
+      "alpha": 0.05,
+      "pbo_partitions": 16
+    },
+    "runtime": {
+      "n_workers": 11,
+      "results_dir": "results"
+    }
+  },
+  "config_fingerprint": "2548731d6862bec66be6e5d6a8de2c285c67ffa15d6e108ee7d77c78f98e6cb8",
+  "config_file": "configs\\revision_benchmarks.yaml",
+  "git": {
+    "commit": "a071d1fb9e579baeb94e087288a14fad3248e26e",
+    "dirty": false
+  },
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 12,
+    "packages": {
+      "numpy": "2.2.6",
+      "pandas": "2.3.2",
+      "pyarrow": "26.0.0",
+      "numba": "0.61.2",
+      "scipy": "1.17.1",
+      "optuna": "4.7.0",
+      "matplotlib": "3.10.6",
+      "web3": "7.16.0",
+      "PyYAML": "6.0.3"
+    },
+    "node": "v22.17.0",
+    "chain_toolchain": {
+      "ganache": "7.9.2",
+      "solc": "0.8.24"
+    }
+  },
+  "data": {
+    "manifest_file_sha256": "e91d747ce4b68486a8603bd5c382c093f5c9bfaf9a6a5e302cde94e7667b537e",
+    "assets": {
+      "BTC": {
+        "raw_file": "OHLCV_Binance_BTC-USDT_D20170817T040000UTC-D20240404T115959UTC_1min.csv",
+        "raw_sha256": "f3be9a9dee3a20fbb725bcc7df94eb6b774bf65a17f876a130e0e518f5d5c682",
+        "processed_sha256": "05e3e9db8714839a59ea331952174f21d064189b1bf578e5fac632dbff02d1e4",
+        "n_bars": 48216,
+        "n_filled_bars": 70
+      },
+      "ETH": {
+        "raw_file": "OHLCV_Binance_ETH-USDT_D20170817T040000UTC-D20240404T115959UTC_1min.csv",
+        "raw_sha256": "e21a1acc829a6460297d1ca5eb5af86ce2805245d304d5b5c18503c70522bd62",
+        "processed_sha256": "c83208fc7dbef094dc9a6c3a9c2cbef4a3d31e78893c7acee4f71c9c64cb1fa4",
+        "n_bars": 48216,
+        "n_filled_bars": 70
+      },
+      "BNB": {
+        "raw_file": "OHLCV_Binance_BNB-USDT_D20171106T035400UTC-D20240404T115959UTC_1min.csv",
+        "raw_sha256": "7bdf5c6e1fe2ba18dcb35957431ff21539658b9829984c93668f13b1b935790b",
+        "processed_sha256": "543cb441157f739ecc565ee6fe887e81479d6cf8cc94f95eb49d4d5177121baf",
+        "n_bars": 48216,
+        "n_filled_bars": 70
+      },
+      "LTC": {
+        "raw_file": "OHLCV_Binance_LTC-USDT_D20171213T033200UTC-D20240404T115959UTC_1min.csv",
+        "raw_sha256": "eb061bc28f6275d55408449a03ac96b81f6c902ff58fe847e51dca9cca9dd864",
+        "processed_sha256": "19b404ad5bcd43b7687a64d24c14b24a74d409e3c98e7c11551e0ef859ff8724",
+        "n_bars": 48216,
+        "n_filled_bars": 70
+      },
+      "NEO": {
+        "raw_file": "OHLCV_Binance_NEO-USDT_D20171120T034200UTC-D20240404T115959UTC_1min.csv",
+        "raw_sha256": "f0e423fcf4b169800dcc722524cdd85b1702d7fe845b30114b26adc0a02b0688",
+        "processed_sha256": "8a3679898e3fcf2073434477407a1b211ee20add116eb4567c740b120f00e4bc",
+        "n_bars": 48216,
+        "n_filled_bars": 70
+      },
+      "QTUM": {
+        "raw_file": "OHLCV_Binance_QTUM-USDT_D20180319T084800UTC-D20240404T115959UTC_1min.csv",
+        "raw_sha256": "58254f85d93ff3ed92ec2cfffe9999a79fd9fdd7c96136f4ac995ea4041387a2",
+        "processed_sha256": "9202f3f6b79687ced0c0685b8d8db1876e2ef9825cd8379d794d1625fa052e3f",
+        "n_bars": 48216,
+        "n_filled_bars": 70
+      },
+      "ADA": {
+        "raw_file": "OHLCV_Binance_ADA-USDT_D20180417T040200UTC-D20240404T115959UTC_1min.csv",
+        "raw_sha256": "ebc4c6603bdcd969c36d74a919425fb0510dca1ed136a2f02afed3c34fb78329",
+        "processed_sha256": "13551938cce5c75e102ed233250d387d825648001bcf94650de6396454b5ae3f",
+        "n_bars": 48216,
+        "n_filled_bars": 70
+      },
+      "XRP": {
+        "raw_file": "OHLCV_Binance_XRP-USDT_D20180504T081100UTC-D20240404T115959UTC_1min.csv",
+        "raw_sha256": "5bf4e58bce3b54516a1806d07e432c5f1c1108ed451a33098afbcf6cd3c89daf",
+        "processed_sha256": "7e9fbf51e59f6d4edc55a0c30b8e2db875c903f3f0f902bd3f1ccc55fe908554",
+        "n_bars": 48216,
+        "n_filled_bars": 70
+      },
+      "EOS": {
+        "raw_file": "OHLCV_Binance_EOS-USDT_D20180528T050000UTC-D20240404T115959UTC_1min.csv",
+        "raw_sha256": "cc1e86c56a257f60ea95132a98720d60db5f14f27c7acdfaeef0d839e7135658",
+        "processed_sha256": "5eeccc9b1f34e15cd5c50043a1643c02df3580cab992115d5badebf04f442255",
+        "n_bars": 48216,
+        "n_filled_bars": 70
+      },
+      "XLM": {
+        "raw_file": "OHLCV_Binance_XLM-USDT_D20180531T093000UTC-D20240404T115959UTC_1min.csv",
+        "raw_sha256": "4bb1ee41c4e840d932bf93c7377a346065db6a0bb46f540ee7792225b5f925e6",
+        "processed_sha256": "d6843e4928c9c1f8b4f0c26f42283dac9aa0ce80e0fc8f3ec86674594cb9479d",
+        "n_bars": 48216,
+        "n_filled_bars": 70
+      },
+      "TRX": {
+        "raw_file": "OHLCV_Binance_TRX-USDT_D20180611T113000UTC-D20240404T115959UTC_1min.csv",
+        "raw_sha256": "f0dc62d16f11a86d76a3906ae468c3f6b38eb278954303f12cca57d2a17e03b3",
+        "processed_sha256": "60a227916cf3412b2a980528897fe9040dd073f1fb00605482ee019a1ebef46f",
+        "n_bars": 48216,
+        "n_filled_bars": 70
+      },
+      "VET": {
+        "raw_file": "OHLCV_Binance_VET-USDT_D20180725T040000UTC-D20240404T115959UTC_1min.csv",
+        "raw_sha256": "9a2309eb809d9070b389967c35d69f8efe054c0c7d813282017675c91992eb5c",
+        "processed_sha256": "ef18d218efaba13ef8b06ef0cfd7b3751ac4798a6ac59ff5dc477f25696ec3a6",
+        "n_bars": 48216,
+        "n_filled_bars": 70
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# raw market data (3.9 GB) is not versioned; provenance is recorded via SHA-256 in data/processed/manifest
+data/*.csv
+data/processed/*.parquet
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+blockchain/node_modules/
+blockchain/chaindb/
+tools/
+results/**/positions.parquet
+results/logs/
+results/pilot/
+results/_test_audit/
+results/exports/
+data/processed_daily/*.parquet

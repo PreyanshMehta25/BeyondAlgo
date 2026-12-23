@@ -1,0 +1,171 @@
+{
+  "run_dir": "results/runs/20261103T120734Z_3d181adf",
+  "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+  "n_anchored_units": 51,
+  "n_verified": 49,
+  "n_leaves": 602,
+  "onchain_inclusion_checks": 602,
+  "failures": [
+    {
+      "experiment": "20261103T120734Z_3d181adf/macd_BTC",
+      "problems": [
+        {
+          "type": "missing",
+          "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/INCOMPLETE"
+        },
+        {
+          "type": "modified",
+          "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/oos_daily.parquet",
+          "expected": "de9ae560498a723bfcabd96d2eb89f63915ce3a3fd7b11817415d28e2b60bf2d",
+          "actual": "8c011f220a92cee080e63a0e14b78a16b76a186f873279e733b7e8efd30d6363"
+        },
+        {
+          "type": "modified",
+          "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/oos_metrics.parquet",
+          "expected": "107fbfce580eb9fbf7914e89bec9343afeee4ac9860daa7aa8f5f590fa7926a4",
+          "actual": "036c6ce2373271a77be6bfdb15af975f914ff30b79aa4bba048b66ac0ff403d0"
+        },
+        {
+          "type": "modified",
+          "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/positions.parquet",
+          "expected": "889c69b8d13b08edbbede601449f293b90c48a319a643d21f5fa08bd87fe9f8b",
+          "actual": "2bd15c7bbd5a11dd01ec61c07cad8457f708b0886a963a2e1044ecda2603fc77"
+        },
+        {
+          "type": "modified",
+          "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/selections.parquet",
+          "expected": "8ce52f318113edf1630d6f8311805b4024bf269ab70734278101b3a8048565e3",
+          "actual": "7fe1ecb6fa0c67881fef87043722cb26115ab6abb723924e06be6f572b6101ec"
+        },
+        {
+          "type": "modified",
+          "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/trades.parquet",
+          "expected": "a6a012f6fe7c18922d74c04c65ac00a566c840160d0be8e14761aa9e3b01dbdc",
+          "actual": "0155c069036d1a0d97ef66bf22f18a023a0837a80026d0210c0782d54ea57313"
+        },
+        {
+          "type": "modified",
+          "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/trials.parquet",
+          "expected": "eed4d602ac9810468381ea25978b677d1a59c589584826078dfa61cc62ac75ed",
+          "actual": "00f6cf859f3b9bae071494ece3c3237ecbd72628099bd423a2eeb87f4d07d1f6"
+        },
+        {
+          "type": "unanchored",
+          "path": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131206Z/INCOMPLETE"
+        },
+        {
+          "type": "unanchored",
+          "path": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131206Z/oos_daily.parquet"
+        },
+        {
+          "type": "unanchored",
+          "path": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131206Z/oos_metrics.parquet"
+        },
+        {
+          "type": "unanchored",
+          "path": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131206Z/positions.parquet"
+        },
+        {
+          "type": "unanchored",
+          "path": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131206Z/selections.parquet"
+        },
+        {
+          "type": "unanchored",
+          "path": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131206Z/trades.parquet"
+        },
+        {
+          "type": "unanchored",
+          "path": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131206Z/trials.parquet"
+        },
+        {
+          "type": "root_mismatch_with_manifest",
+          "manifest": "0x1ae7fa722afab47127dc02989568c1055033c0962e896fcbceef8390fddc21a5",
+          "recomputed": "0xcb475c7bf402a275d4a08c0529b337feb671ec1582a39132b5e75b6716f4a5f8"
+        },
+        {
+          "type": "root_mismatch_with_chain",
+          "chain": "0x1ae7fa722afab47127dc02989568c1055033c0962e896fcbceef8390fddc21a5",
+          "recomputed": "0xcb475c7bf402a275d4a08c0529b337feb671ec1582a39132b5e75b6716f4a5f8"
+        }
+      ]
+    },
+    {
+      "experiment": "20261103T120734Z_3d181adf/macd_BTC",
+      "problems": [
+        {
+          "type": "modified",
+          "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/oos_daily.parquet",
+          "expected": "4c15ce293db1b9643a5df9e6d19983b8101d0a1dfb7839f4b80f79cc59c1f35d",
+          "actual": "8c011f220a92cee080e63a0e14b78a16b76a186f873279e733b7e8efd30d6363"
+        },
+        {
+          "type": "modified",
+          "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/oos_metrics.parquet",
+          "expected": "d3156368833d5e12fa8b07f90aa122b84270eb75f74c920950f345787ca50aa7",
+          "actual": "036c6ce2373271a77be6bfdb15af975f914ff30b79aa4bba048b66ac0ff403d0"
+        },
+        {
+          "type": "modified",
+          "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/positions.parquet",
+          "expected": "737c218e6cca2bd1444e5c203606d86b9707a86badc5583b8e13b69bf40c8d8f",
+          "actual": "2bd15c7bbd5a11dd01ec61c07cad8457f708b0886a963a2e1044ecda2603fc77"
+        },
+        {
+          "type": "modified",
+          "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/selections.parquet",
+          "expected": "6ff26725ffc9402b11ef88ce1cb2b5e12cb19b6f7af45e4feb01440fded5409b",
+          "actual": "7fe1ecb6fa0c67881fef87043722cb26115ab6abb723924e06be6f572b6101ec"
+        },
+        {
+          "type": "modified",
+          "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/trades.parquet",
+          "expected": "b597cbf09235c01e7094dc47245b5fd1d888a3eafbee616c76612a71719836de",
+          "actual": "0155c069036d1a0d97ef66bf22f18a023a0837a80026d0210c0782d54ea57313"
+        },
+        {
+          "type": "modified",
+          "path": "results/runs/20261103T120734Z_3d181adf/experiments/macd_BTC/trials.parquet",
+          "expected": "026d76356724da70586a1e4bdcd804b119f2b6e4e3dce0065bffceb867f57f46",
+          "actual": "00f6cf859f3b9bae071494ece3c3237ecbd72628099bd423a2eeb87f4d07d1f6"
+        },
+        {
+          "type": "unanchored",
+          "path": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131506Z/oos_daily.parquet"
+        },
+        {
+          "type": "unanchored",
+          "path": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131506Z/oos_metrics.parquet"
+        },
+        {
+          "type": "unanchored",
+          "path": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131506Z/positions.parquet"
+        },
+        {
+          "type": "unanchored",
+          "path": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131506Z/selections.parquet"
+        },
+        {
+          "type": "unanchored",
+          "path": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131506Z/trades.parquet"
+        },
+        {
+          "type": "unanchored",
+          "path": "results/runs/20261103T120734Z_3d181adf/interrupted/macd_BTC_20261103T131506Z/trials.parquet"
+        },
+        {
+          "type": "root_mismatch_with_manifest",
+          "manifest": "0x824fd7dc7b3a2c38ebe59263b38a0cf03803fd8105eb2016a5e9330ee34fbe45",
+          "recomputed": "0x0757b6cf9e701e61fac0c01138d56ac17906173d64936e03cfff430ae16eec33"
+        },
+        {
+          "type": "root_mismatch_with_chain",
+          "chain": "0x1ae7fa722afab47127dc02989568c1055033c0962e896fcbceef8390fddc21a5",
+          "recomputed": "0x0757b6cf9e701e61fac0c01138d56ac17906173d64936e03cfff430ae16eec33"
+        },
+        {
+          "type": "manifest_hash_mismatch_with_chain"
+        }
+      ]
+    }
+  ]
+}

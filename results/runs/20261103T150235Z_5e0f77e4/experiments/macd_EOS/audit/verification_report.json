@@ -1,0 +1,21 @@
+{
+  "experiment_label": "20261103T150235Z_5e0f77e4/macd_EOS",
+  "verified_utc": "2026-11-03T15:17:13.152930+00:00",
+  "leaf_count": 11,
+  "recomputed_root": "0x34148d25318b34a79547867cb757353649f5b75845f053873686bbbc3f68481a",
+  "manifest_root": "0x34148d25318b34a79547867cb757353649f5b75845f053873686bbbc3f68481a",
+  "chain": {
+    "checked": true,
+    "merkle_root": "0x34148d25318b34a79547867cb757353649f5b75845f053873686bbbc3f68481a",
+    "manifest_hash": "0xa1e5e1c5be52098b23cd23a625b636c320e6b1d312d8d55cd51f9a54078987d5",
+    "leaf_count": 11,
+    "timestamp": 1793719032,
+    "block_number": 75,
+    "submitter": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+    "onchain_inclusion_checked": 11,
+    "onchain_inclusion_failed": 0
+  },
+  "problems": [],
+  "verified": true
+}

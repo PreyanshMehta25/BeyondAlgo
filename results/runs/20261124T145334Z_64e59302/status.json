@@ -1,0 +1,57 @@
+{
+  "campaign_id": "20261124T145334Z_64e59302",
+  "sessions": [
+    {
+      "utc": "2026-11-24T14:54:01.706617+00:00",
+      "git": {
+        "commit": "318133e8d05577344aaa0306fc462a1a33d16e24",
+        "dirty": true
+      },
+      "experiments_requested": 36,
+      "experiments_started": [
+        "bollingerx_BTC",
+        "bollingerx_ETH",
+        "bollingerx_BNB",
+        "bollingerx_LTC",
+        "bollingerx_NEO",
+        "bollingerx_QTUM",
+        "bollingerx_ADA",
+        "bollingerx_XRP",
+        "bollingerx_EOS",
+        "bollingerx_XLM",
+        "bollingerx_TRX",
+        "bollingerx_VET",
+        "macdx_BTC",
+        "macdx_ETH",
+        "macdx_BNB",
+        "macdx_LTC",
+        "macdx_NEO",
+        "macdx_QTUM",
+        "macdx_ADA",
+        "macdx_XRP",
+        "macdx_EOS",
+        "macdx_XLM",
+        "macdx_TRX",
+        "macdx_VET",
+        "emax_BTC",
+        "emax_ETH",
+        "emax_BNB",
+        "emax_LTC",
+        "emax_NEO",
+        "emax_QTUM",
+        "emax_ADA",
+        "emax_XRP",
+        "emax_EOS",
+        "emax_XLM",
+        "emax_TRX",
+        "emax_VET"
+      ]
+    }
+  ],
+  "experiments_total": 36,
+  "experiments_completed": 36,
+  "failed_tasks": 0,
+  "finished_utc": "2026-11-24T16:52:16.056194+00:00",
+  "incomplete_experiments": [],
+  "complete": true
+}

@@ -1,0 +1,21 @@
+{
+  "experiment_label": "20261124T145334Z_64e59302/emax_TRX",
+  "verified_utc": "2026-11-24T16:51:47.868838+00:00",
+  "leaf_count": 11,
+  "recomputed_root": "0x98efa0a5fc508c746e43eeb7d4d78f4197aa8518e7445bed26a6716affb27a99",
+  "manifest_root": "0x98efa0a5fc508c746e43eeb7d4d78f4197aa8518e7445bed26a6716affb27a99",
+  "chain": {
+    "checked": true,
+    "merkle_root": "0x98efa0a5fc508c746e43eeb7d4d78f4197aa8518e7445bed26a6716affb27a99",
+    "manifest_hash": "0x7015337e97986130fb4db68eb6b818762cdd75f2445cf6b1e00ec47b63d97386",
+    "leaf_count": 11,
+    "timestamp": 1795539107,
+    "block_number": 289,
+    "submitter": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+    "onchain_inclusion_checked": 11,
+    "onchain_inclusion_failed": 0
+  },
+  "problems": [],
+  "verified": true
+}

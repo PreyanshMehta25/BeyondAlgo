@@ -1,0 +1,67 @@
+{
+  "campaign_id": "20261103T150235Z_5e0f77e4",
+  "sessions": [
+    {
+      "utc": "2026-11-03T15:02:38.669142+00:00",
+      "git": {
+        "commit": "5708e5fef51d390e331a766c699bba4291851309",
+        "dirty": true
+      },
+      "experiments_requested": 6
+    },
+    {
+      "utc": "2026-11-03T15:06:06.102442+00:00",
+      "git": {
+        "commit": "5708e5fef51d390e331a766c699bba4291851309",
+        "dirty": true
+      },
+      "experiments_requested": 14
+    },
+    {
+      "utc": "2026-11-03T15:16:04.169410+00:00",
+      "git": {
+        "commit": "5708e5fef51d390e331a766c699bba4291851309",
+        "dirty": true
+      },
+      "experiments_requested": 8
+    },
+    {
+      "utc": "2026-11-03T16:49:32.838941+00:00",
+      "git": {
+        "commit": "5708e5fef51d390e331a766c699bba4291851309",
+        "dirty": true
+      },
+      "experiments_requested": 8
+    },
+    {
+      "utc": "2026-11-03T16:58:50.511252+00:00",
+      "git": {
+        "commit": "5708e5fef51d390e331a766c699bba4291851309",
+        "dirty": true
+      },
+      "experiments_requested": 6
+    },
+    {
+      "utc": "2026-11-03T17:03:16.587772+00:00",
+      "git": {
+        "commit": "5708e5fef51d390e331a766c699bba4291851309",
+        "dirty": true
+      },
+      "experiments_requested": 8
+    },
+    {
+      "utc": "2026-11-03T17:07:13.913351+00:00",
+      "git": {
+        "commit": "5708e5fef51d390e331a766c699bba4291851309",
+        "dirty": true
+      },
+      "experiments_requested": 48
+    }
+  ],
+  "experiments_total": 48,
+  "experiments_completed": 48,
+  "failed_tasks": 0,
+  "finished_utc": "2026-11-03T17:10:31.856251+00:00",
+  "incomplete_experiments": [],
+  "complete": true
+}

@@ -1,0 +1,21 @@
+{
+  "experiment_label": "20261103T120734Z_3d181adf/tsmom_ADA",
+  "verified_utc": "2026-11-03T13:46:47.091387+00:00",
+  "leaf_count": 11,
+  "recomputed_root": "0x303e8e2380a7fab91f9d771154d74d1cc14765a91bf8b45d55ce3a06ad3235df",
+  "manifest_root": "0x303e8e2380a7fab91f9d771154d74d1cc14765a91bf8b45d55ce3a06ad3235df",
+  "chain": {
+    "checked": true,
+    "merkle_root": "0x303e8e2380a7fab91f9d771154d74d1cc14765a91bf8b45d55ce3a06ad3235df",
+    "manifest_hash": "0x7bd2c71a95199a5afa9f441ada664946c783fa46e34bdb86639807286fcc5fcd",
+    "leaf_count": 11,
+    "timestamp": 1793713605,
+    "block_number": 36,
+    "submitter": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+    "onchain_inclusion_checked": 11,
+    "onchain_inclusion_failed": 0
+  },
+  "problems": [],
+  "verified": true
+}

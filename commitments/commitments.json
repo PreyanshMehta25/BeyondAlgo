@@ -1,0 +1,2918 @@
+{
+  "campaigns": [
+    {
+      "anchored_units": [
+        {
+          "block_number": 54,
+          "experiment_id": "0x61ad5c57a5aa0b8f40555b1eaa67498dfd76c0739b2f671de14664edb0fdac37",
+          "label": "20261103T120734Z_3d181adf/campaign",
+          "leaf_count": 51,
+          "manifest_sha256": "0x10518dc49554edb6e72e51f57f265d9f13746a679abca0f10df31ea952718835",
+          "merkle_root": "0xf71b4792ee7a83dc70d8d2b601ce1347b612cdf92e3f62ba8070baa8ea9a5bc1",
+          "tx_hash": "22b70819b7b9c0be007c4f4fd5fc7e4bc0cc0e82b959892bb0df3ffb43a5d43b",
+          "unit": "campaign_audit"
+        },
+        {
+          "block_number": 11,
+          "experiment_id": "0x6d8167e06842dd1eaa0d45a0014bf81fefbf911fdbb06ae04e735caac679df35",
+          "label": "20261103T120734Z_3d181adf/bollinger_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb33126c89b400c5265a149aad79063ab36be4e106ffc1fbdeebdecb6d2bde3b4",
+          "merkle_root": "0xe5f79732dd011ce074a00a02b8ea34dd601878247d12983d3a7d5f8fe7baa46a",
+          "tx_hash": "057670183b292df805017ba91d97effa54ca796f4680c3a06dda406b189ffc23",
+          "unit": "experiments/bollinger_ADA"
+        },
+        {
+          "block_number": 7,
+          "experiment_id": "0x77c708d5529a9f0f20c1c76ab6e5a62403d2827c6a8525878e43cb2bc783bb16",
+          "label": "20261103T120734Z_3d181adf/bollinger_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0x8fb114b942c19f13deaab67e5eb272741e266aa3181c79715fa6874a3e7aa536",
+          "merkle_root": "0x6cc84b226143cae5bcf562cc644159c3fd06f8c6e0a026b93c67867b34c9dc4f",
+          "tx_hash": "c0db4272bbeb01a8f850d4fa1a9274a0f78116822bff0450f160b5d802487afb",
+          "unit": "experiments/bollinger_BNB"
+        },
+        {
+          "block_number": 5,
+          "experiment_id": "0x867c1bd3802090b44cfc62bc29ce03d7db57e313f8d0f7ee4a7be46ccf5943f2",
+          "label": "20261103T120734Z_3d181adf/bollinger_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb46db65925c7c59b0763f9e79ff4908cb44afb0cedeb2b64927e3350ee18967f",
+          "merkle_root": "0x475227ee0cacfec53ad66783465d59b07338cfc42aaf04ebf9b2cc5126dcea94",
+          "tx_hash": "6ddb7795b91cc49408a9b2be4127d26025a4179547d26c22d190470deef6a982",
+          "unit": "experiments/bollinger_BTC"
+        },
+        {
+          "block_number": 13,
+          "experiment_id": "0x96e84425c70392628db156d2fa77067504008ae74f27ca886c82386f3f0c9bd1",
+          "label": "20261103T120734Z_3d181adf/bollinger_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0xbe5b1f7d9d1a4ec95a3513975d03028a258da826f594f25671cea390ea23cb38",
+          "merkle_root": "0xcf6f8099b0e309f1ea1a7b8ebbbff08e66cb8bc5be1ec56bf245c4e0059d8789",
+          "tx_hash": "8c574b6838ece44f0221df79fd4a75307bb4b737a4b031e43fd61f5c547cffe1",
+          "unit": "experiments/bollinger_EOS"
+        },
+        {
+          "block_number": 6,
+          "experiment_id": "0x667ab4f4f025c124ab5931999f1a151e285ced848219e0be3313d7f2d0c5afc3",
+          "label": "20261103T120734Z_3d181adf/bollinger_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x06a837563c4d852e41be482f386274204cbfde25d6dbe5c57dddfe760243ea47",
+          "merkle_root": "0x0414fa5c249d26470d7ad1a1697fac12b8673f927a7f101d1cd92861b2c3d56b",
+          "tx_hash": "c1d03e25dc00a3b65120521343e062193e57da1c30ae3b0c1628d07ca2a84733",
+          "unit": "experiments/bollinger_ETH"
+        },
+        {
+          "block_number": 8,
+          "experiment_id": "0xa85aa78d38e5ed3be794dac846f27e38362c407ac6ad0e7562bde97389da9c78",
+          "label": "20261103T120734Z_3d181adf/bollinger_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xef4c3dd09181d866452c4a26b5ca51bfc976b0af68fec5137673658d8decc240",
+          "merkle_root": "0x597701e78eda9bf05f495fdf62cfb5f04c67b9eb37a2743bbf1a2a95fcf017bd",
+          "tx_hash": "8b665c747c3f9096ecb060748479aa852671089b6f266eefda152c8c60de2838",
+          "unit": "experiments/bollinger_LTC"
+        },
+        {
+          "block_number": 9,
+          "experiment_id": "0x39843d34f465e77e299cc5b637fdd3a8c6240491c2618c7d283d64ec0e23e4ea",
+          "label": "20261103T120734Z_3d181adf/bollinger_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0x159525f1d20659bb4e48e92b2b9575e57d58819629c00924b002d53a41686763",
+          "merkle_root": "0x82b20e398c77cbbfa0c1e4075d31ce88e1e05125a6177dd0e6e5cef8a6c3f004",
+          "tx_hash": "04478f157b155b81ac695e2d2708aac68592bc1a5ea3773dd647e2ee620d4bc1",
+          "unit": "experiments/bollinger_NEO"
+        },
+        {
+          "block_number": 10,
+          "experiment_id": "0xaca5c45ceb25c7e8a5f389fe410968ebe434c33d826abf1a9de808f1242206d8",
+          "label": "20261103T120734Z_3d181adf/bollinger_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x8efc02d2a097564367da18080ca4fa0da6a68f039b39c08fd6a92fcc0b4c7832",
+          "merkle_root": "0x3c4f8f7ef9b125a5a0a32074b28affb5885d07349be1bac682d1fbe675956fca",
+          "tx_hash": "0925ce0af72fcd61553ab10e9cd823e95acd2fc17614c362e7e0958d2ed11c54",
+          "unit": "experiments/bollinger_QTUM"
+        },
+        {
+          "block_number": 15,
+          "experiment_id": "0x244e20e28f93073cf01dcfe0104a5dd93f8974d3e268ca2bb50eab5803c38d82",
+          "label": "20261103T120734Z_3d181adf/bollinger_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc8921ca75454148548c613272e1a17ee06eeb7600657082158403edc98fb13a4",
+          "merkle_root": "0x9588b0cbefab996216fc1f37218c65b8d48b783b97d7a83fcc07dfdc6bab27bb",
+          "tx_hash": "a6d0649abdacf9d218e6009ee709774db07efa9ce80b4e552212b8a3147bf962",
+          "unit": "experiments/bollinger_TRX"
+        },
+        {
+          "block_number": 16,
+          "experiment_id": "0xc8428704ad078f3aa3feb1d4e8db624f9c073f9c037f15f5dae79e6d4eda446b",
+          "label": "20261103T120734Z_3d181adf/bollinger_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb83a427001a1ad6b563bec3c1477fd452b626337ae4683a29b5db5c66970af8a",
+          "merkle_root": "0x005694a8c6f0b0e6028884885d6fa9c86042db7f96d99616eb156ba1d04eee8e",
+          "tx_hash": "5ecb7a8af5bcee854f4174dd70f5af29dca18b527d6780dc813850ab32526f2b",
+          "unit": "experiments/bollinger_VET"
+        },
+        {
+          "block_number": 14,
+          "experiment_id": "0x8a2a696ebeb96600b5f87acd4538b4baf534b160621347811db63501933652b2",
+          "label": "20261103T120734Z_3d181adf/bollinger_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xead14d311ff15a01352721a90768642bf8984b698ca4cb757decf7bc08ae865a",
+          "merkle_root": "0xb28e644a3bd64503792ec9cc8708aea3c015f7b92f8394fa5ab0948649104fbf",
+          "tx_hash": "0c943f1b0e059ac629311e0363530709ae3f0e619616d8b5a457b923c9517b48",
+          "unit": "experiments/bollinger_XLM"
+        },
+        {
+          "block_number": 12,
+          "experiment_id": "0x450f07391c4ce9466d15087f88d67256cc7c4090c7942651ef0fa5c38296f5b9",
+          "label": "20261103T120734Z_3d181adf/bollinger_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc5bb7b84ffdc8ee257d28ecc1f6835c1f1053c7d82323ad6fedc81748a38b215",
+          "merkle_root": "0xd5ff0b1453261da54ccccfacf00dbd0ac5f3df6a772c3c3419ea3c74e648ef06",
+          "tx_hash": "216684e35afc61936960e2fe21c57c722ec21a188ef12b411c95ea835919a1dc",
+          "unit": "experiments/bollinger_XRP"
+        },
+        {
+          "block_number": 48,
+          "experiment_id": "0x89a9398b945e1052835cbe337b0dcc57039683b3115b1bd1cb5c55d56b57177f",
+          "label": "20261103T120734Z_3d181adf/ema_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x96d67c5aa6f5645f9529d60397664f3f594e21fc963ae880bf767709ba42e0a0",
+          "merkle_root": "0x2174721bab1419b2ef3e03b04db73e1177312085d1ac1b23e472f129417bc274",
+          "tx_hash": "ef79968982d30f2b83d3a189cb0599569e7fddaee289ee9d2197c43bd2029402",
+          "unit": "experiments/ema_ADA"
+        },
+        {
+          "block_number": 44,
+          "experiment_id": "0x180d55e3685fb02b57b4f2d797a61343ebc5a7d25cef88e81816d4adfa04d5ff",
+          "label": "20261103T120734Z_3d181adf/ema_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0x924a52c6d9ca142b956a422fee84126b0f3e7ae26492acc961cc26f23cd2d8ec",
+          "merkle_root": "0x275ae9171cfee678655a6a7431d6a6a8d6b53418b1f3845945204f29ccf54167",
+          "tx_hash": "81975b29d534f8c67b618b995e3ecf44b046d2f6742bfb9376022c0c86687e42",
+          "unit": "experiments/ema_BNB"
+        },
+        {
+          "block_number": 42,
+          "experiment_id": "0x6f584bc5a0af7342df9716437f8135abf932657f2fca6a574d5f0a4b04aebb0d",
+          "label": "20261103T120734Z_3d181adf/ema_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe67a36741036a514cecb73740abd3aeb1f332f2b98537e1311edb82cd6759fb1",
+          "merkle_root": "0x99ecf6b3b72eb39f56ada0cd0f7af871cc7c336721aa3c0d7088fbdbc7578d2b",
+          "tx_hash": "9bf11e2b2215daccca39ed25b2593d3d419fe23b1e3dda5fdd48b3c08aa79d5c",
+          "unit": "experiments/ema_BTC"
+        },
+        {
+          "block_number": 50,
+          "experiment_id": "0x58796e279abd98e987a3104c782983587e758d5d8bdf0aaa5c367d475a5433e4",
+          "label": "20261103T120734Z_3d181adf/ema_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0xa50d9471d97503bc6d8a137f4f34043f53816b1abbccf7dca2ab64bb72f7f421",
+          "merkle_root": "0x6948d556fb26270c0abf6817c34feca907c895549f9f33efd7d994dd685fccc3",
+          "tx_hash": "5d1ad25c62e54e4b23a16f887dc7a3d428929596f34d3d182a4507e2de7d2c07",
+          "unit": "experiments/ema_EOS"
+        },
+        {
+          "block_number": 43,
+          "experiment_id": "0x0f5848adcb4169e54326a83adcde566ab1490c1ef62c9cb3e1ab93fd0a971983",
+          "label": "20261103T120734Z_3d181adf/ema_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd8ebe4e3ab6a9d38c9d75bc77d81314ae008efe75120d1de72aad1b2fb69e498",
+          "merkle_root": "0x3288be9abc72c15fac313d67b0d6f1566d817bd047bf394fb55819d9f09877e7",
+          "tx_hash": "074edf83b9f46d9cb21128028e5063aacbdb0b3d1b0be2396824d47edf616b5b",
+          "unit": "experiments/ema_ETH"
+        },
+        {
+          "block_number": 45,
+          "experiment_id": "0x10a01ad6a2f0801b5cab0831fdac61238deb1fd4a362fc0fcf795a7c2d09d066",
+          "label": "20261103T120734Z_3d181adf/ema_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xa1bb4abecfaf25603e62f31fe2efd1c57a7fac09dc5c0c6d953d5f44ab836c65",
+          "merkle_root": "0x37327cd9cc53d16d8f27d07ab177d67c6f3eadf6f70f6d02af5f35f08223de00",
+          "tx_hash": "af80f21f982c6c98e053e003bfaac7d134200d582a4d95f56f0a8f58f21ec2c7",
+          "unit": "experiments/ema_LTC"
+        },
+        {
+          "block_number": 46,
+          "experiment_id": "0x9edaf0de4daef4c713b79e3fe880c9f55bed385b7e123b321b0de3db782a259b",
+          "label": "20261103T120734Z_3d181adf/ema_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0x9c576af9ec9cac27b2e5f3e8776a986f45807eb2f6e94210f14587c1c9128865",
+          "merkle_root": "0xf5b18643a005b00cbe5924daab4de25b86a4de3c755233cf600461edaa86b724",
+          "tx_hash": "109e0aa2420c7c787adde45ac98be17681272812807a3ee659cec0b31aa55493",
+          "unit": "experiments/ema_NEO"
+        },
+        {
+          "block_number": 47,
+          "experiment_id": "0xbf0a852497211ad0dfa8248334c0335a17f4f98a9fa4d2a3a5268e58a726be7c",
+          "label": "20261103T120734Z_3d181adf/ema_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd0975e04d88913b47fa7964f3421956c37731b4cfe1faa1930ff0008873780e9",
+          "merkle_root": "0x7dff6d89a80cdfd0efca9111c45bc2c520884af8490936bf5cccef6708f2b7d1",
+          "tx_hash": "ffa3eefcdba72a18ce6a3158c605b560705712be731d5af331ab6f377e3a8ba4",
+          "unit": "experiments/ema_QTUM"
+        },
+        {
+          "block_number": 52,
+          "experiment_id": "0x55e3c4cd7e89f9b30658e4cae73294410e367d2a80f6fff3a6ed34a1edbf9e07",
+          "label": "20261103T120734Z_3d181adf/ema_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0x68ad89e1698a17aecf2a291ce2ea63528ccca8a90c60ed8371681947976f2833",
+          "merkle_root": "0xf0827021b684890c73b232921a321f88238189bf34f19bdfd4988148c11b71fa",
+          "tx_hash": "e71936b9bb1068c991251ed7808ace66d5da5537f836b2ba66720b6aa05e94fc",
+          "unit": "experiments/ema_TRX"
+        },
+        {
+          "block_number": 53,
+          "experiment_id": "0x015eee1e9441810d5576d34c8123ff52e0f9b86909d498abad8ee6f17ab43d1b",
+          "label": "20261103T120734Z_3d181adf/ema_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x3a5211541310b62def88281652ab966f3c40dad690fa477109556d0a3656c60a",
+          "merkle_root": "0x401b6141a481b1cd6f13eaf6e0705a3b7c01c549c279eb5226754fda78567810",
+          "tx_hash": "8bad388a2bd0797573681e4d45d24e495918df90961cc6ace7df4c71e2aae9fb",
+          "unit": "experiments/ema_VET"
+        },
+        {
+          "block_number": 51,
+          "experiment_id": "0x083230dfe85c66741cfd6e0a21eef4001fa18782884f69896746d76379770033",
+          "label": "20261103T120734Z_3d181adf/ema_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd210a400c098246d11cb7b9e05a9015a980e9eee1ea247ebd008499908bbaf74",
+          "merkle_root": "0x9cfa0777c26aa37f6787efcaf3b11cb34aabfce0b03e91308d2d3132f6d3dedc",
+          "tx_hash": "a5286babf79a4863c8bf4da9a769788be73018cebcaffb4b18e16c0567960308",
+          "unit": "experiments/ema_XLM"
+        },
+        {
+          "block_number": 49,
+          "experiment_id": "0x92214649cbb7efead2ce08b925770cac70fc7ba00ef2f11cb606a1ee05075dde",
+          "label": "20261103T120734Z_3d181adf/ema_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0xf08c8f47c9bd07b384b33123bf70fc9c9a7e321ddd733378d85a724ff4709418",
+          "merkle_root": "0xeac7dd07c4d2805027dd062ea52a2227af63ea033e2dd3d54463552610a2b49f",
+          "tx_hash": "35c151931422392363e348166c300aed38b579b620dd5d735fea9600be614105",
+          "unit": "experiments/ema_XRP"
+        },
+        {
+          "block_number": 24,
+          "experiment_id": "0xe1f73cbab7c4b18c0f28b256d95e0cd3b6cf19cb1eef41837cf89c52a2eac088",
+          "label": "20261103T120734Z_3d181adf/macd_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x51e345af7bb115e6cde1024f28727ca4fe9a1de0f51209607b26db7f470fee3e",
+          "merkle_root": "0xf0a780140bca98d9832d909881a42ec41b38b2d8c0d8cdb5bb3a29e7adf57229",
+          "tx_hash": "8f43dff87502cbca5cba25badb9d43e14192b46673ca7d46b7c140b6982188ea",
+          "unit": "experiments/macd_ADA"
+        },
+        {
+          "block_number": 20,
+          "experiment_id": "0xb8924f6784bd005624cf425725bac5fb21cd5e1c768ebc96629ce5979af877a2",
+          "label": "20261103T120734Z_3d181adf/macd_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0x49233cc61c266dd2e072c149d3310f43360d8925d4ad245a808b782115f50064",
+          "merkle_root": "0x00100aa475101941af01becd6aeccf847ad94ae58c227f5851ed655b756219a1",
+          "tx_hash": "445e7e4216644d41dfb68cbe7b88aa23a4d9aea433c7296e34d1233580370ae0",
+          "unit": "experiments/macd_BNB"
+        },
+        {
+          "block_number": 18,
+          "experiment_id": "0xe96049850323f9c9e8ced621778814bfdb85ec1769e599fc3f56f7f1fa39537d",
+          "label": "20261103T120734Z_3d181adf/macd_BTC/attempt-20261103T131638Z",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb29d3c0dd4826a2bae4c3770b4a074af345760e4ecd329df695faeb62477c725",
+          "merkle_root": "0x0757b6cf9e701e61fac0c01138d56ac17906173d64936e03cfff430ae16eec33",
+          "tx_hash": "a389be0c352001e3ff97cc588a9a28178461ffa8e83a17c382e2ecea83101997",
+          "unit": "experiments/macd_BTC"
+        },
+        {
+          "block_number": 26,
+          "experiment_id": "0x0422746e0550793fe90bc11252124338e6044d2ab48574146b16b27382556bec",
+          "label": "20261103T120734Z_3d181adf/macd_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0x9aee8e81a1d7ec1910371cd646a620ae21a57aca84be5a9bbeb834add1dfdcba",
+          "merkle_root": "0xc19e928c5c8ee574bca630a48fcbda04f36da0209ea189068c464bbf182f395d",
+          "tx_hash": "27afb5cefa895904bb6ffb1b49f0233f9512d1bc395be8faee4b0564b53c6463",
+          "unit": "experiments/macd_EOS"
+        },
+        {
+          "block_number": 19,
+          "experiment_id": "0x66707c3aca5b632c2b8a13f8e9c21cc2ae56bcbe6779f8bcc6855da017dccc13",
+          "label": "20261103T120734Z_3d181adf/macd_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0xf20c7d98e7668ff15e5a17044ff3ecd24747dbde4d780a33748ad5ab3db7b863",
+          "merkle_root": "0xa87cb39c6c0f2aee925aec984555b5fb22086740c36780b823ffc0be760a703b",
+          "tx_hash": "34794cc4281a6f128b3aeb95efc5d8b52ded4e6843f21fd84efb684f316a44f1",
+          "unit": "experiments/macd_ETH"
+        },
+        {
+          "block_number": 21,
+          "experiment_id": "0x8d6a3e0cf6b0a4d039123bab3382203978e4c3783c8fac073b844315e7e48c03",
+          "label": "20261103T120734Z_3d181adf/macd_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x1671b32fea84f554abe7638fca17f3013e3d153fe7512d57fc67ff5f605d6c3e",
+          "merkle_root": "0xb88e5c839cdab7514c2644dab12d740649f4b1aad8dc2276a754c973d1fede42",
+          "tx_hash": "0f182dc1ea92e0dc2688c1b65df05fff1eee73382a553bdb1f2d9b2ffc43a379",
+          "unit": "experiments/macd_LTC"
+        },
+        {
+          "block_number": 22,
+          "experiment_id": "0x9d8d371a07680ea95a49aeccb8b4727f1fd703c33d99e0dbbd7915a86d4af7de",
+          "label": "20261103T120734Z_3d181adf/macd_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0xfee7015fc116b859fc1db25dca3d77a415e2c506796c89ff0a9cd0f611bc0a41",
+          "merkle_root": "0x495182955c4854ee758970b1c042345a9df8926f5ff352f6ff3dd4fd0c773cd6",
+          "tx_hash": "17ae3bbc2f84e7089a0a63b68bc88753a474bfb56dea7b009e787e177efa13bf",
+          "unit": "experiments/macd_NEO"
+        },
+        {
+          "block_number": 23,
+          "experiment_id": "0xfca358dc91f2fd7fc1a4844a609694a993d95ab2cfb79f6fb2ff22519ae98dbe",
+          "label": "20261103T120734Z_3d181adf/macd_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xbc1ba6bed3eda9f712735e9980820cccb9ade7ff5830cce0d7aca4da3de74d60",
+          "merkle_root": "0x991457957a90a78890cc942772da05f13a3c5617a68e549a0bc7f566656836e4",
+          "tx_hash": "695028af8e0ca46a0018d5a01da00c465982f963070964f97a099dcf5501eba3",
+          "unit": "experiments/macd_QTUM"
+        },
+        {
+          "block_number": 28,
+          "experiment_id": "0x5b3eebd0e6ef09efbdb7989cdd15a749644cb331ced1e4bdc911a4fc2d910204",
+          "label": "20261103T120734Z_3d181adf/macd_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0x9cfdbf0a5d4da2bee1da0df2f147de7b2807d08e44996d6a80ce836ab853c144",
+          "merkle_root": "0x2f1ae41efa0eed80d845da7c4c7e73f192a47394b6dfab46b9451cdc2349b9ec",
+          "tx_hash": "d228c0ace08b508d7e86c63bccc0eb1e217767f12e419aa8e0fab73b57eab6e9",
+          "unit": "experiments/macd_TRX"
+        },
+        {
+          "block_number": 29,
+          "experiment_id": "0x14275c1dbcba5ad922c0815bf0b4fe34ef76e0fc73aa2129357f565c4be3df97",
+          "label": "20261103T120734Z_3d181adf/macd_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x9ee3ab380bd3d66206c1b7bb07cdce231b682c14fcb5a59270eef568cde85611",
+          "merkle_root": "0xd63b58ab0fe8d887524df56488cf2ce7850c3ac74ae27af829fc6c65c6a119f0",
+          "tx_hash": "d49ba440e09fee768236c695598057ba66f48c8b8866ea02185f2ed5ba45f097",
+          "unit": "experiments/macd_VET"
+        },
+        {
+          "block_number": 27,
+          "experiment_id": "0xbcdd3f25af0d97bff3b989b31b79e4f5b926571c3497ba3604d250bfbb6c3e8f",
+          "label": "20261103T120734Z_3d181adf/macd_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x11c54d8483bbfae07a7d5f8bc1816e6242d2ebec705bce5c4db906dc7238750e",
+          "merkle_root": "0x2454afb5154cdf3fbf53c531ee27882d275203228d2b0f0c40b716f52184b017",
+          "tx_hash": "3a6187d84a088973b2b71118891a45da73cd8936176c7e559cfb7278b8701190",
+          "unit": "experiments/macd_XLM"
+        },
+        {
+          "block_number": 25,
+          "experiment_id": "0xd1e26c066df2a08e0c3dfa02590e2b69b9b25ff26bf2bbe0784b890b45760a04",
+          "label": "20261103T120734Z_3d181adf/macd_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0x16cc06207de389dab56b9e1f395f840dfe869661a438fabc7259409192470609",
+          "merkle_root": "0x52c672e8e55a6a31ef65da96750cefc71e4d7c208839f5f9826b64bdc81f618e",
+          "tx_hash": "3cb2abba5f555523fb29f851290857c6fd4e75a79c2ba207038c9733e4fcd592",
+          "unit": "experiments/macd_XRP"
+        },
+        {
+          "block_number": 36,
+          "experiment_id": "0x19c8e3a81f2afde4f35ad67084dabe35e3f888dca71cd1d5c2dc34df583d28c4",
+          "label": "20261103T120734Z_3d181adf/tsmom_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x7bd2c71a95199a5afa9f441ada664946c783fa46e34bdb86639807286fcc5fcd",
+          "merkle_root": "0x303e8e2380a7fab91f9d771154d74d1cc14765a91bf8b45d55ce3a06ad3235df",
+          "tx_hash": "0d8f28211ad1ebf5538365d38d07f387641686717e20cc9796499d522a380131",
+          "unit": "experiments/tsmom_ADA"
+        },
+        {
+          "block_number": 32,
+          "experiment_id": "0x910a65bca59b17af70a9e728ceaae76250073cad6876b597296b84de7ed60f7b",
+          "label": "20261103T120734Z_3d181adf/tsmom_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0xed6ce160638e1c4ef2bb90e079006c88fe1858f6116f10750267c2fb79527ee3",
+          "merkle_root": "0x2b7bb28b369c34d63238d3f16eafbe7cae28a4cfd9b90d692f045a75220f303c",
+          "tx_hash": "1300f0cb40bde15e5ccb2292bce78b0354770e219a4e4560d0024df68da069fe",
+          "unit": "experiments/tsmom_BNB"
+        },
+        {
+          "block_number": 30,
+          "experiment_id": "0xbed76e1590b5625bf70922b072c5e78a610cc6666471a2ed2497fe29a153f17d",
+          "label": "20261103T120734Z_3d181adf/tsmom_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xff3770a60ad51c07053bf2b9a870ecd429cd3356876d5e928c36e89b04490834",
+          "merkle_root": "0x072ed79bd257c0c3d1d55ad54e014a5d4efae205b39921db55cb94c9f9e90da6",
+          "tx_hash": "47553cef5e19478477b82a70cc1dcd801bed2ae44ce90246b974ade5fc5ee050",
+          "unit": "experiments/tsmom_BTC"
+        },
+        {
+          "block_number": 38,
+          "experiment_id": "0x13cb7710ff21b328feba3b569010187853d416d60916498a9f27effeb5f6ba1c",
+          "label": "20261103T120734Z_3d181adf/tsmom_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0xf680a1bdb31be8a6aa48954d2ebc2f7489df99d09a851a1296787b85f53a66cd",
+          "merkle_root": "0x5e2d01f988b127240675c0262ba5357841fdf51003c0a81bf56d74f889d8ee68",
+          "tx_hash": "896f1c7e1b735c4d64dfaf20b51a9614b2e4710640a63121449f6069841ff9ec",
+          "unit": "experiments/tsmom_EOS"
+        },
+        {
+          "block_number": 31,
+          "experiment_id": "0x697e96adc3b3eb74fe5d87ff3f75167dfae84ecef3a270ff5069568581aff395",
+          "label": "20261103T120734Z_3d181adf/tsmom_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x77ea5521fcc7d6afd5735ed83c0d4cf8ea597f12c1334431617e094e8121d361",
+          "merkle_root": "0xbd255c7531bf4a1289dfb93e625c0514d298b2f3136d543b2f921b79ec2bb885",
+          "tx_hash": "0911dcf770261574750324fa481368d6091890ba9c193aea3d2adaecc6a731be",
+          "unit": "experiments/tsmom_ETH"
+        },
+        {
+          "block_number": 33,
+          "experiment_id": "0xb67e1331230212bbad69f40b857b0c023197b6478db87a53538f5fe0544dd20c",
+          "label": "20261103T120734Z_3d181adf/tsmom_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x70c33e6d0b539e95edd6d65d8dfaefb84d01640e6488f079a8f55cd33b5ac36b",
+          "merkle_root": "0x7be652eaf6412eb4396ec9aa21158452af4cc627d723fd9d85efe573ff93cb05",
+          "tx_hash": "5f981971813db0e9ac18795c4eec0ee89701628beb52ebb31daf9150556ba376",
+          "unit": "experiments/tsmom_LTC"
+        },
+        {
+          "block_number": 34,
+          "experiment_id": "0x9324e7a2f5d9694446889094ea6e5b069043520e0a52867639fd3a9efdb7df21",
+          "label": "20261103T120734Z_3d181adf/tsmom_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0x88822253925daca44ce12e351cc4c2aa17f6f3b7fb7a3e7c5cea081d05536621",
+          "merkle_root": "0x3bde55552ee1bebcd6bf857db061a2f16b5fbc7222624fd89ef214623452b579",
+          "tx_hash": "d267ef76352ca92df024628c7ece60f5285f7ec948ba7ba26cea247b9f6244da",
+          "unit": "experiments/tsmom_NEO"
+        },
+        {
+          "block_number": 35,
+          "experiment_id": "0xa3dbb59a260ceff53967b210a1b58e3d8dbf1e0b7a5c5a74d3d6aee30e6fbfbf",
+          "label": "20261103T120734Z_3d181adf/tsmom_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc43b54f8a6680eaf004fcfea7b4b63c4dcad299130902ed93df22b6d94da4f0b",
+          "merkle_root": "0xcc03f299f653dde4239392fa1fbec937e2a2dc77e4f76cc789cf7fb38b169f59",
+          "tx_hash": "52c096943a8c1900f7b03b007d243294f6ff60b5f126eb41b536d9618bb5c148",
+          "unit": "experiments/tsmom_QTUM"
+        },
+        {
+          "block_number": 40,
+          "experiment_id": "0xb21cb64ba3871c0e26aff0f07f7f4e2be886da27127ef177dcb31d44dc5cc81d",
+          "label": "20261103T120734Z_3d181adf/tsmom_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0xf4d9909b7f82e0340eb6fa9139f2def53e6e1b727399476d5f6a8b9525d0c5d8",
+          "merkle_root": "0xb63e57ada263c91e8be91a86412841edbbe5ed611d6e94cd6e76752617422e48",
+          "tx_hash": "93e14df776a1f5fbdd3d8d9a5b4f8fc3cb3dcc47bf768ec92caf3c4abd30ca40",
+          "unit": "experiments/tsmom_TRX"
+        },
+        {
+          "block_number": 41,
+          "experiment_id": "0xbed4ed5d4d7359c67ea86bdd871347e7921406c6574206dc165aaedfc951d4bf",
+          "label": "20261103T120734Z_3d181adf/tsmom_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x2dfa955cf591889965873403ef90ba0ab76c8b13b984737f06dd5024a7521e74",
+          "merkle_root": "0x7a13ef2443760480eeb26b2ea7dec2a3927412b85bf24ecba549d262c9ece7f2",
+          "tx_hash": "77c74137cf8b5c9d8bc2d70c803a8872409ca0b41c69a87328c0d27058dc964e",
+          "unit": "experiments/tsmom_VET"
+        },
+        {
+          "block_number": 39,
+          "experiment_id": "0xd1657bf01a9b22b2ffcee4326894b420d5ce9c2f06dfaef5177d92014f16209c",
+          "label": "20261103T120734Z_3d181adf/tsmom_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x9bb1face5b505051dd6ad22243b9e5fb0d96c136fb1b91738159c180e2b4a0f8",
+          "merkle_root": "0x23998337781cd1939b2810f1238fbab178eab7512a2d4c7b95e9c8ccea87b083",
+          "tx_hash": "b98ffdf6700b1159724ebc6247089f0651d0a0ea4ef89c9b4d9b240c3108bb7c",
+          "unit": "experiments/tsmom_XLM"
+        },
+        {
+          "block_number": 37,
+          "experiment_id": "0x2db28b11d17bb953df45f96df56b521a62841c7ef7cbdf6a34a28e2b96f1eb58",
+          "label": "20261103T120734Z_3d181adf/tsmom_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0x992f517af4c94d34f0c5ce8666a611e63958b16d5c4a6de394bacb03594202dc",
+          "merkle_root": "0x0d3900c60485afd9ccf6efab657e415f2cddadf7f0ba57965da759e3d01c3b4d",
+          "tx_hash": "947557af79d8bad3095ebaba5122064a06cae038e7505f951ae037c9178c6578",
+          "unit": "experiments/tsmom_XRP"
+        }
+      ],
+      "campaign_id": "20261103T120734Z_3d181adf",
+      "config_fingerprint": "3d181adf0ddfc857eab76e0b492b6418c09efa6dc48463c8f00a9164bb1f1481",
+      "experiment_name": "main_campaign",
+      "git_commit": "6d5193711de6667d1009928bb7f4bcaf898abb67"
+    },
+    {
+      "anchored_units": [
+        {
+          "block_number": 103,
+          "experiment_id": "0x9b7e73050edb0874ead3a5aeadb5f8787629543c18663e2a4866c46dd9874969",
+          "label": "20261103T150235Z_5e0f77e4/campaign",
+          "leaf_count": 51,
+          "manifest_sha256": "0xc637122c21dfea36adc7603a207d66203e9fd7bd39435986114696230e29b554",
+          "merkle_root": "0xbe264f8a1256cc58c625e8d197943bce47248717a9e644a96ff452b1a520b2d7",
+          "tx_hash": "34c03d627759e9892e93d487dd6409b4238156d273ccf7c3755814a10c05e030",
+          "unit": "campaign_audit"
+        },
+        {
+          "block_number": 61,
+          "experiment_id": "0x52a8993aa19d53881b3013716c6c4d247ed686edf1aaaaeca6cb10657cefb6fa",
+          "label": "20261103T150235Z_5e0f77e4/bollinger_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0xf3e44c7ccdde2af1cc75d3294783da39fc46e2f8222bf2ca8b066c4f56e6a028",
+          "merkle_root": "0x440a44880725a6d6f46cd1d9fe34f0c534e83228bcad15d11c2d42f700c31b14",
+          "tx_hash": "3fa9bea71c3b315d23eaf428000c2b31037134c3687646b85b18ab61640b21bb",
+          "unit": "experiments/bollinger_ADA"
+        },
+        {
+          "block_number": 57,
+          "experiment_id": "0x4c18a79f887fe035134bdfcc98275827a10bb5b222f7e0efaf783ea54a2550ae",
+          "label": "20261103T150235Z_5e0f77e4/bollinger_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd41654eb8906b26c14ec77acf83044a7e1860abf05e5be15beee836fda3661db",
+          "merkle_root": "0x75526b9873f99d514e2601b2fcae8d22476721d8434b69e313703265a4a08f44",
+          "tx_hash": "5a7a3937d2918fc9e01561f1781fa25bcede4bcea02345bc8df476bc90d63722",
+          "unit": "experiments/bollinger_BNB"
+        },
+        {
+          "block_number": 55,
+          "experiment_id": "0x48b1d081a45b665db3a9575c8180e39552e926913b9346073a347376535bc2c9",
+          "label": "20261103T150235Z_5e0f77e4/bollinger_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xce03dcea20792bc2391a7a1630a4f971871c8adc1b621975c892b9381ea529ef",
+          "merkle_root": "0xaafc938e633c026949219bd670426c851905b682894826af13df2898cf6bacec",
+          "tx_hash": "161b9c9bcd443e7ef6964be2e6029f37672a92d741d2ea44bbd5a186f103713b",
+          "unit": "experiments/bollinger_BTC"
+        },
+        {
+          "block_number": 63,
+          "experiment_id": "0xcc740013141ef1fc5da984cdd2865ab17adbc56ec6d354c4ae4231332bced215",
+          "label": "20261103T150235Z_5e0f77e4/bollinger_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0xbb320da376bf96b641c10468ac927f34d02e81a5e8f048378027d178e9abaa92",
+          "merkle_root": "0x635469e727e0bc0a614169a04a0856972ed1e0b3411dc11680255fede804f9d4",
+          "tx_hash": "4cdb22aae44adb74ff8964f15ddb5ab433436319e4a6e2e41e95f0ae5cf3623c",
+          "unit": "experiments/bollinger_EOS"
+        },
+        {
+          "block_number": 56,
+          "experiment_id": "0xf9f124dafa7a0d181efe08aec0c4f812c54f73c7068b97d7dd4bc3ca1fb4b510",
+          "label": "20261103T150235Z_5e0f77e4/bollinger_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x29e386c835645aa69ca7989ac29cea2e78b1497e7ac1a4fc6cd963f5e355e96b",
+          "merkle_root": "0x929e98b6cb055d893949799e43c1c94ae5cf53682c44ba1d895833859436e316",
+          "tx_hash": "8f0df3348d34f9504a00b6be39c6b3e52d32c6d52d9f712da850dd7f1b009589",
+          "unit": "experiments/bollinger_ETH"
+        },
+        {
+          "block_number": 58,
+          "experiment_id": "0x82b4e1553b16c231e0a6ca4d3cb1f52624b66712b31e3a6be3d210c2f3723ef1",
+          "label": "20261103T150235Z_5e0f77e4/bollinger_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xfa9284879d1052597e0c2244754535bf57475ac3ecf88fdb78813bae70b9fce2",
+          "merkle_root": "0x3ec7c35866f02b3373c08db2465ea834d8636fd46befc0c9252e1ae54ecfb8ea",
+          "tx_hash": "d2fb6a35a5964061f7702edcdb98d3bc11429765a545cdc3d421214bdff6d1e2",
+          "unit": "experiments/bollinger_LTC"
+        },
+        {
+          "block_number": 59,
+          "experiment_id": "0x87634d000ea32d4cc158d65b463e451705bfb4aa3de02a1d0ddc89a277507538",
+          "label": "20261103T150235Z_5e0f77e4/bollinger_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0x5a666a7c5ddcb22836221a17e593f371bc20c96e31aee98b72d874a990cdf4ac",
+          "merkle_root": "0xf41fdd3157ad7f64d18512a7f191aef49cafd59bd4aee56005ebb76fbc1dc916",
+          "tx_hash": "e032228ade8043c224e55b8936ac0dfa5f2ff9cf5652b7b1a58b647303bb39c7",
+          "unit": "experiments/bollinger_NEO"
+        },
+        {
+          "block_number": 60,
+          "experiment_id": "0x79074bfd19f70d5a14dc006534fc8eb3bedb726b6b4fd1f5c0348ec3bfc2b04d",
+          "label": "20261103T150235Z_5e0f77e4/bollinger_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd4fb4bfb9444829ac43c372cce511f819be23200336065d7d85dddee0fc75282",
+          "merkle_root": "0x46771d5b7dea58e8b1a882535fac7c4dd228de369e46f1062dff57faf4d4d944",
+          "tx_hash": "d46b7d86d3440cb9f57af79cbfeb2e103aa01555cd5b0df210fa57682195095e",
+          "unit": "experiments/bollinger_QTUM"
+        },
+        {
+          "block_number": 65,
+          "experiment_id": "0x9daac51a04e455bfea8af4157c5987868dd62e5d9570c5449899889591ddf0ee",
+          "label": "20261103T150235Z_5e0f77e4/bollinger_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0x1686d1a968c9d5c0d78408a43d0d6521e474b23153e52d5f12f70aa52dca386b",
+          "merkle_root": "0xa6a9bbca1b49893f647ed9e529205820063a9af4e826e00d4b3c1d914e40ce93",
+          "tx_hash": "f431929132da8c0287a992d84ce346b28f8fabd83e704f4f3210b130f6d6f9db",
+          "unit": "experiments/bollinger_TRX"
+        },
+        {
+          "block_number": 66,
+          "experiment_id": "0x7e526580ab684d43e3bb8e847ff365a26929d983bcb6a418a0abcddd362ede5d",
+          "label": "20261103T150235Z_5e0f77e4/bollinger_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x29071f07c4eddd2844fd40b564203e292806f44c2b5e4d9e61af85107264c17d",
+          "merkle_root": "0x6b52c3f17893227e1ab3702a59cd254e760a0d6daa1134420a8c63286c134749",
+          "tx_hash": "392f95c8e5956230042d672b4d429cd4805ecd769cecfbbba5863b4449085a12",
+          "unit": "experiments/bollinger_VET"
+        },
+        {
+          "block_number": 64,
+          "experiment_id": "0x639bf37e5fa4cf6efbd084b827e64a949f511ba32f74242df7f4ba3465953c2c",
+          "label": "20261103T150235Z_5e0f77e4/bollinger_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x8b29c014881ae3ff7a38ba84fc303b063d16b813245c788fec84a8219fe1e2e7",
+          "merkle_root": "0x98d4717f0e2d2b09b2337161cc93a747b70d05d7c57c7da72a54178191581c1f",
+          "tx_hash": "cc2286ffd953afe67a23986baac7abf00163c57ef220c7628b98284eb4cd9035",
+          "unit": "experiments/bollinger_XLM"
+        },
+        {
+          "block_number": 62,
+          "experiment_id": "0x77acc2d58fa17b4af8ace81cd5a700235b3958b37822dfd0dbe55fc443f5ea3f",
+          "label": "20261103T150235Z_5e0f77e4/bollinger_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0xa04fb3c076ec7cf683455ac1dd3928f5f1d13bc3af510cf5c8c5a78dbf556512",
+          "merkle_root": "0x4a75b1932df285e98d9e897aaa873089b2306e32955ef3c24c323904be9a4ec3",
+          "tx_hash": "747ab7f4c5654158addae0016ce2b9d2fafe22ea963a88952806dd57bc1ac31a",
+          "unit": "experiments/bollinger_XRP"
+        },
+        {
+          "block_number": 97,
+          "experiment_id": "0x51d415b222ce59d8d35a6f50b74327ad0b01a55a845b60f008c321de958bdfd6",
+          "label": "20261103T150235Z_5e0f77e4/ema_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x43f05ca7137e2b900cf5c69773e862f625c0b7e9017a4b6e5040e764f0df7e73",
+          "merkle_root": "0xcba46d9712c3d2d9cfa0319bc2da977d427f5cb58b6f512e6e27dfcab4b233a4",
+          "tx_hash": "2e4dcd5865eb7ea80f52f2da82bae5cc6379f84d5784dc4f68bae17cada0cc62",
+          "unit": "experiments/ema_ADA"
+        },
+        {
+          "block_number": 93,
+          "experiment_id": "0xf2bb7c98a32804f64f2e311796db0f65f8762462d25e4079e099956b7416a5af",
+          "label": "20261103T150235Z_5e0f77e4/ema_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0x7d8382c8dfbfcf471c456781b5df5b068e624404e0a29a55b5a6810154f88b35",
+          "merkle_root": "0xd307614dbd5a6c667993ba639f3468a860fc2bdb8a8174f82362a734379e7e12",
+          "tx_hash": "76b0c31aaadfbe4e9136f9d1efef8779c837aadb43e3908e7108ae764000bbaf",
+          "unit": "experiments/ema_BNB"
+        },
+        {
+          "block_number": 91,
+          "experiment_id": "0x532030a2a629a7e4086f3d90922cddf613f733b7386398d88fd6f5dd3447f719",
+          "label": "20261103T150235Z_5e0f77e4/ema_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x1b3cd04a97bd535b339d7cad0bc65137dfd5a84589f65a0f6b767f417d161a99",
+          "merkle_root": "0xbe6a539d6fb73bf2a8a21ba57e61204e8f820aa1b5a726ccd5741012ab3cad23",
+          "tx_hash": "d52a40f3c310fca8db2f8c7381b69b9b6bbec312070b1384f91f3b369d47e0d7",
+          "unit": "experiments/ema_BTC"
+        },
+        {
+          "block_number": 99,
+          "experiment_id": "0xaeecab1e9ac81472d78bec3ccef254363e9087618322ac58e076e1e68c744a14",
+          "label": "20261103T150235Z_5e0f77e4/ema_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0x2a8dcadd14f24a08a4e9ec656a1aa99f32f5750964523f4521152a46614433b0",
+          "merkle_root": "0xfc3259daf842586c009be9a6c2eae33d5ee58c4df1cf2c8044e7ae887815c182",
+          "tx_hash": "211a6071b4ebe6df70ac130bc89a81cf3aa680312ae1436d684a7d003efa20e9",
+          "unit": "experiments/ema_EOS"
+        },
+        {
+          "block_number": 92,
+          "experiment_id": "0x41e545cf8bdf62088f687ca3d228645bcf72c30adb49d9465deaceba4d515c63",
+          "label": "20261103T150235Z_5e0f77e4/ema_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0xa062f37329536d070edc7e5be75c75b49647e54dffb3c24c0bb2b8b46d81f390",
+          "merkle_root": "0x9816fb5f661ec7c6b014ea50fb2d062ca8806a0e5012a090055e2ddf266197e0",
+          "tx_hash": "6d081239c832df90e124a18da8d4ca58cfc711643ccd3485f1cb9e6b71ffea88",
+          "unit": "experiments/ema_ETH"
+        },
+        {
+          "block_number": 94,
+          "experiment_id": "0x2aa9db0a1904b546ed8973e638e9eea0446d6acaa0513291a6855f97c5bf10cb",
+          "label": "20261103T150235Z_5e0f77e4/ema_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd5f2b28b75819936ff2b6e410699c2219af10f64b20b70ff0f4d7e2ab5c0c1c7",
+          "merkle_root": "0xc83eaa842b2a08dd9b09c6f61fdc9ebeb2bbfaac6582a252d9dab268ed486326",
+          "tx_hash": "ceb58b1fabeaddbe611c1db91320bfdbc714e746e9bd6f397494aa322cc514f7",
+          "unit": "experiments/ema_LTC"
+        },
+        {
+          "block_number": 95,
+          "experiment_id": "0x1206161a7f429849a37f3865002435734dffb011ead285e703a8644bbabfcc36",
+          "label": "20261103T150235Z_5e0f77e4/ema_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0x491cbe7a2c3c709438c50c6ee9b0b9781eaa37fd47c414482cc8277fbf5cf2e1",
+          "merkle_root": "0xa2d1198eb7d3ff096b5b9fc405e5f8154a4e10632f8d4a5b4a268073158741fb",
+          "tx_hash": "77b6e96775d55d470ae78da06434cb9c89acf7dc738ecacee12d752a2888b816",
+          "unit": "experiments/ema_NEO"
+        },
+        {
+          "block_number": 96,
+          "experiment_id": "0xe4e177a5eb6f55bc27be6f0caba7db91110ec0f9ba82f0a477e8f1d24c796aee",
+          "label": "20261103T150235Z_5e0f77e4/ema_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc6d5603294c07ecf83610b1068457f4299e0eb5479a17f74cd23422a5dd7b0d4",
+          "merkle_root": "0x14a5c6c44ccd3e9eb9c9183416ee40a0757ea2b864e6fe22bc534b29b92efe92",
+          "tx_hash": "fd3bc1d77b8982b447df3cbbe75c61c5d4d42ea7ee4ed57f36c497edbc6fc8c1",
+          "unit": "experiments/ema_QTUM"
+        },
+        {
+          "block_number": 101,
+          "experiment_id": "0x2d8fe8af1bd7d2ad75ab1b4c1a5f37ed9d1cb2a203f2c892d5692e786941807c",
+          "label": "20261103T150235Z_5e0f77e4/ema_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0xab8d8432b3e811977883aa5b360c2ad3da41259cb3f6a334033d617bf6ef1c2e",
+          "merkle_root": "0xfc061dd20ede1dc5bab469937bf124434e5d12f3f8666822e8a491bc65f746b7",
+          "tx_hash": "7fe85d6859cc98c0df597fc64d7d6d13e4188fa2cf94628dd1789ed4c2575902",
+          "unit": "experiments/ema_TRX"
+        },
+        {
+          "block_number": 102,
+          "experiment_id": "0xefdf13f153575a3456235d2769024ae2ecea398f1abd89ec5dc54cc30e96ae28",
+          "label": "20261103T150235Z_5e0f77e4/ema_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb66a3392fe41ace032e661e41879ed449a73e4feeb3481c4c31b290e4bf13459",
+          "merkle_root": "0xa16dc6bc96a01d8372118b589feaa3efd4e506e5742f0f2314c44a9a9e683ff0",
+          "tx_hash": "193cc6e2f4e1edd13f59eeda4d59d8e1afae3c7c71f44e0eaab0511aa8641e7f",
+          "unit": "experiments/ema_VET"
+        },
+        {
+          "block_number": 100,
+          "experiment_id": "0x0af85eb11a7d2a1e7ea64925277b35742e323599772c2d31442b6a5ed514b557",
+          "label": "20261103T150235Z_5e0f77e4/ema_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd52432db600223cfe76fca8249c1c80f142b9a0ba27797cba26d34cbcfe5973f",
+          "merkle_root": "0xfaf69f441633f0c4c52c592fcf94ea60f9b3054159b9ba067a6c2393ab435310",
+          "tx_hash": "2559d120d07c1602836be39738e133f9ccae340297fce4365ab3bcbb111829fb",
+          "unit": "experiments/ema_XLM"
+        },
+        {
+          "block_number": 98,
+          "experiment_id": "0x606992139cb7857ac2dba48cc901f126c3096649e6e78829026f1fb51e5e634a",
+          "label": "20261103T150235Z_5e0f77e4/ema_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0xff96056fd937b0a315785b0531092f4f271707c16803fe52cc1e08abdc19b3ce",
+          "merkle_root": "0xfbf276f625fcb3a0176ead2f02d5a2377c8349fdc08d17bd1f404209bf45a654",
+          "tx_hash": "a338513f9d3df3e34b7f2dd929ef4a5c2ffda62bf225a63b245158b5dc96f524",
+          "unit": "experiments/ema_XRP"
+        },
+        {
+          "block_number": 73,
+          "experiment_id": "0x71ed6345950d23a6f2f1beb352edc195df2d8e2d77aa284ffbe77f04aa0c4891",
+          "label": "20261103T150235Z_5e0f77e4/macd_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x268da0891ca7e152789966662e09386ebf42fa0bda8765f1c0e97d1423272761",
+          "merkle_root": "0x443ad4648763e8bb335a230e76e1c953b0513dc5bb198765a464bd8c8fed49a1",
+          "tx_hash": "a20dad00cb90c19e0caafe374d71e126d02d17ea09b5deced2adf05c44152e79",
+          "unit": "experiments/macd_ADA"
+        },
+        {
+          "block_number": 69,
+          "experiment_id": "0x35dcda0f95a832687e86293235695f00dd670e01c216b4f0f01a5e7d8e32ae0e",
+          "label": "20261103T150235Z_5e0f77e4/macd_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc4ec0a44b5161fb495e8f374f93cb1b22f4ce987b741140d5628a893b743a5c4",
+          "merkle_root": "0xccba46e058cabb4b3071138d04469895c62f43535c3be59749f0eea071e08913",
+          "tx_hash": "91b959de2a1d551dfb230980ce142959d73d177cea2857113bf450db6d4dfafb",
+          "unit": "experiments/macd_BNB"
+        },
+        {
+          "block_number": 67,
+          "experiment_id": "0x9e4843b99ca752e2c793a9b3558c9bf8ee84898909c08415168bbbfe4789ee30",
+          "label": "20261103T150235Z_5e0f77e4/macd_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x41c90661d7069d64cb7cfc02becd433998ffa6ac44a816daa0765f2a25b2ee92",
+          "merkle_root": "0x3276c42b90a7082af6ec314f41987cd590b03e00f3226b4e758e5494af7cc22e",
+          "tx_hash": "63e9d007dee9c14d203a6c86fafe58575157ac078889ad9c767e63c30a09617c",
+          "unit": "experiments/macd_BTC"
+        },
+        {
+          "block_number": 75,
+          "experiment_id": "0x22c718e805fa5737f2fe61051a8d5f85ed0f6d726a4ca8cf5e2a02098d1f6586",
+          "label": "20261103T150235Z_5e0f77e4/macd_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0xa1e5e1c5be52098b23cd23a625b636c320e6b1d312d8d55cd51f9a54078987d5",
+          "merkle_root": "0x34148d25318b34a79547867cb757353649f5b75845f053873686bbbc3f68481a",
+          "tx_hash": "2ed373f7dca08050ae136323e3cf605cfa53d895fad198bb30c2cb1f4ca190ce",
+          "unit": "experiments/macd_EOS"
+        },
+        {
+          "block_number": 68,
+          "experiment_id": "0xbf05435584fa5d2d352dd48d19ca6854aeafe495c0e0025cc0b14f381c8903c4",
+          "label": "20261103T150235Z_5e0f77e4/macd_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x8c03fa61aa2d04e28104bee24d1031586a31131dd38fe7a63e820de5dcc5d6e8",
+          "merkle_root": "0x1f7bfcf52a6b48d1ee3511889cf6c8f0fd6c6577856d8380f3635d3c313af8fa",
+          "tx_hash": "fa092efb946b33465fb2a0db7e715034081785311400d6b2541d7b7bd99025b0",
+          "unit": "experiments/macd_ETH"
+        },
+        {
+          "block_number": 70,
+          "experiment_id": "0x80598e0d428e35a44eeb9190380b4f7fdb75613c6b33cfc16806775650a5ed47",
+          "label": "20261103T150235Z_5e0f77e4/macd_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd89d812a476103f2bd8aa0826f04ae48aa9d392435c861495bebffac84c882a9",
+          "merkle_root": "0x9cee5d1b47332cff764daa86e1737a79c7eacc29f0974d39dfe658090deadd1a",
+          "tx_hash": "db63692db405b8d66877953744a7501bab86bd9285bb67e8f91963434916dddc",
+          "unit": "experiments/macd_LTC"
+        },
+        {
+          "block_number": 71,
+          "experiment_id": "0xfc51c07eadc1bf4eb672873830fbdd74fcc9ff5615bc286f28f8a2e999f8a39d",
+          "label": "20261103T150235Z_5e0f77e4/macd_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0xbca4a3e3a51a11544d40fbb83de6b64249b6a7005074832af9932a9fcd9f7c05",
+          "merkle_root": "0x6acde349e21e85c6b556f76b4ffb5e1eada646e1c33525de06d480d8de100e8e",
+          "tx_hash": "a74fa7e03e2105d0155118de7888a495b3ea7920cfadd20f43d5e954f9d0510d",
+          "unit": "experiments/macd_NEO"
+        },
+        {
+          "block_number": 72,
+          "experiment_id": "0xc103053008205ea37680d08be52d79f5b017707a7a2b573cfa365f297be33eec",
+          "label": "20261103T150235Z_5e0f77e4/macd_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb651117738ec865a6dde74c7e8986f5ccf35f61a4dac70529be821c256989346",
+          "merkle_root": "0xbbac7386aec2f870a8dbcdf9650e08942adc8749ad421a3da939bf2349562259",
+          "tx_hash": "e18644882cc84a67e7ca34d3d714136608f9c5d9dec7dcd0a5eed854eb327f00",
+          "unit": "experiments/macd_QTUM"
+        },
+        {
+          "block_number": 77,
+          "experiment_id": "0xcf6e857c7b824efc36b673e82689ef505ab0d05b54e2b57a0aba1cc9095a889d",
+          "label": "20261103T150235Z_5e0f77e4/macd_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc4868baa62babf797b91fd3b01bdf3704d72c3253d31febf77d4925b192d83db",
+          "merkle_root": "0xd70f134e7da24603d26a2e169f4478428bba44832c5a883afc8ab10fa22ac068",
+          "tx_hash": "6b700cce658c862c32fd46c66cbc1d55ab698b73391369d3576bb8695945f775",
+          "unit": "experiments/macd_TRX"
+        },
+        {
+          "block_number": 78,
+          "experiment_id": "0x2ab3079b4c5de85a3f4b839d0f13a9168af550199bf8f6b853ba827e31045f30",
+          "label": "20261103T150235Z_5e0f77e4/macd_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc58216ce971d2075c69411d80bf2a4431036556d4a67d61017e0598f43215f36",
+          "merkle_root": "0x4251908936fcc43f9c2073781681e6ca0167716030708450b493074570abd73a",
+          "tx_hash": "999cbb2ad9c04468d3a0c3a4005fc5b84f955a09c33da9f0ce46d7deeb364e54",
+          "unit": "experiments/macd_VET"
+        },
+        {
+          "block_number": 76,
+          "experiment_id": "0x3f455065a1ef981cab7cbbc2bbb755275f99be4aa1f93e403ae38aff850cb7e3",
+          "label": "20261103T150235Z_5e0f77e4/macd_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x62a58251c7ecf2d7cfdc6df0b486942a9f1ab7efad48b21f55d03f51c23ef6d4",
+          "merkle_root": "0xde522bf46149f7ffab38ab8bd69655663489524be72fd1f78057e32fab64d43b",
+          "tx_hash": "8072d2452c894a064dfe21ff31cbc50c0eaf7bbd7b6483ddb04d37639a42f846",
+          "unit": "experiments/macd_XLM"
+        },
+        {
+          "block_number": 74,
+          "experiment_id": "0x346babf0d8b430694e9ccc8dcef13c9e2e18486dcfaffce1b2c8dd67fbcade67",
+          "label": "20261103T150235Z_5e0f77e4/macd_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb4c919efa6c33f7f0ce536b73ce9eb62058462bfb4f60d4ce087f293926405b2",
+          "merkle_root": "0x9bd25bda924819c16c66cfe854a564efbebd39bbd6f68008c81b4f88665bd9a2",
+          "tx_hash": "48fc24a9b26a4e713d5ceae3d8e7a09c10b554e9c453a40c41c5c1f127cfada4",
+          "unit": "experiments/macd_XRP"
+        },
+        {
+          "block_number": 85,
+          "experiment_id": "0x9dcd5566d4ede97bf06f586e670016ca6ca07ead9052de20775793daee04b480",
+          "label": "20261103T150235Z_5e0f77e4/tsmom_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x34b66978a51c8187130f67428d7142b3dc8e5b70ee476746515fbd60b5622e5f",
+          "merkle_root": "0xb6037233dd3b5e3754e05246b9d506da943630f10c0a88377b70c1e7dd63fbc1",
+          "tx_hash": "f20dee0ec1e0451c7942fd2d4b8bff4d68c0f8d782b1ecacedd5eebeb94ca526",
+          "unit": "experiments/tsmom_ADA"
+        },
+        {
+          "block_number": 81,
+          "experiment_id": "0x9e07e4830df78103042085bab6b2b57af3ea9a7bb7be30049dbd23a7abeb6d86",
+          "label": "20261103T150235Z_5e0f77e4/tsmom_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0x751d0f89c5b733ad501373cef16ba17091ff877c0d95bce24c041d9bd4b58ef2",
+          "merkle_root": "0x8b04b7b05745ca2e74bb8d8a8aad9ec5dd9fbcd8902efdaabcdded6488ef759d",
+          "tx_hash": "91f97be7aa3c205dbb64ff4df092926e088e8963abef4a3d931f19b5b0811303",
+          "unit": "experiments/tsmom_BNB"
+        },
+        {
+          "block_number": 79,
+          "experiment_id": "0x05f114fb9e23ac6fd53040912be78f172407adc09b7926cd0c8df20008a82650",
+          "label": "20261103T150235Z_5e0f77e4/tsmom_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x03b7926228f75ffacf0aebd6c506701c490d62943411a3559ac438bae0581922",
+          "merkle_root": "0x9b96e2f2d0c36141d3d563eb3f9593f6c67eb384c380a8fdd51b9075334aafb4",
+          "tx_hash": "381712aefe7d03031c535740b3c0b27a08f2cfde50fc098063b8870d9b3419dd",
+          "unit": "experiments/tsmom_BTC"
+        },
+        {
+          "block_number": 87,
+          "experiment_id": "0xe4b08753aab5d9b77b074a06dc42583965b259d4a6dde260599e6ac694131f06",
+          "label": "20261103T150235Z_5e0f77e4/tsmom_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe25900ebbf3f9f8dcddc1d15d3f671ed56a66099ce36b72d91f5a55a0618c1e1",
+          "merkle_root": "0xb7f295783a7dbef9deaf5b1954fb166975317135272b766c8b8d7fe347ba1b5f",
+          "tx_hash": "d3fa09a79986efc893124cf43e7d2e69bb8283fe378543c8af98934f8a9941eb",
+          "unit": "experiments/tsmom_EOS"
+        },
+        {
+          "block_number": 80,
+          "experiment_id": "0x586a117c45a9bcf1b94e964472738c1854f146ae6a2ca9559a2c283f0cffeece",
+          "label": "20261103T150235Z_5e0f77e4/tsmom_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x1cab6a711adcb1bbf2c3314271d21f17bc1bbe8ae891decc1364d1b4c11cd9f5",
+          "merkle_root": "0xfcdb56f1c5ed1f8c0daf887b51b6b51ca8dc5085079593f00beec7d6eb6c9cbf",
+          "tx_hash": "81f536f9bcb9ddbdfe57ec88cbe7f5f60c7a6f7084372d195dfdc0e80187661e",
+          "unit": "experiments/tsmom_ETH"
+        },
+        {
+          "block_number": 82,
+          "experiment_id": "0x7e1d90fc254f54e7ba527a1e157fc35d0038efcbbab2988385deab7121e7913d",
+          "label": "20261103T150235Z_5e0f77e4/tsmom_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xac3627b118a86b1b479619c81e1f28ac60cd0decbc0466d5179695551db129d4",
+          "merkle_root": "0xad2bb290a75daa3226bce466a5cd21c08188d103d28eefa827a086b28aa7f489",
+          "tx_hash": "3cb417af21334521e522c14ec274bf559b5a3203ce0d8ed1da489f3dddb63a84",
+          "unit": "experiments/tsmom_LTC"
+        },
+        {
+          "block_number": 83,
+          "experiment_id": "0x8a9cfcd26b0f5551ca6ec58c9b73f66e88841c0f3f107af3e521aa11e01875a7",
+          "label": "20261103T150235Z_5e0f77e4/tsmom_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0x66d6c557dd7f70c55fe3cc24af5134884228962de4ca67b1bfece0cc84cd43a3",
+          "merkle_root": "0x584e2a256d380e532f9587b028a04c5929d2fdb185b081553194b5c40b2e61c6",
+          "tx_hash": "01ca277a014f3864d3701472a81f47c9ef3375d8a070c9e05a1a0cae82acacc0",
+          "unit": "experiments/tsmom_NEO"
+        },
+        {
+          "block_number": 84,
+          "experiment_id": "0x2144d09d1e3eb85c64b93d808ada0b73d48fc2a6ed00b105c8f068ce35aa63d8",
+          "label": "20261103T150235Z_5e0f77e4/tsmom_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x4a5f22bcc8a58e5f1069f8cc934939e2dae566dbd2e25b954a3751b4ea545d27",
+          "merkle_root": "0xba3cd2cb31d92beebd0935756d635cff64828745eb79db88a3cc180cb8bb2252",
+          "tx_hash": "3341ef44059a50e0a1f5a42388556e24a2cf8f6fd7b57033d092eab3a41a8504",
+          "unit": "experiments/tsmom_QTUM"
+        },
+        {
+          "block_number": 89,
+          "experiment_id": "0xa319ba43c16ce8064ad610a78676b5c23dae3fcc6ab338b880635f6c461e502d",
+          "label": "20261103T150235Z_5e0f77e4/tsmom_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0x701bb275655559bb8a8d4ec336c82ad0aa82e84582d2465a9f8c85861c28b38f",
+          "merkle_root": "0x7634d4e5bb045f48ba1ed3cf5b037db701124ddee8925f291fad72c7790ef673",
+          "tx_hash": "1897b6ce26f87e26113b82976dce8e2ec0cb2fae16312ccbe1aed455e51b014e",
+          "unit": "experiments/tsmom_TRX"
+        },
+        {
+          "block_number": 90,
+          "experiment_id": "0xb110d77a37e4458e144430580ca271b2905e1b479163f0f7be7ed2e4dff3ae15",
+          "label": "20261103T150235Z_5e0f77e4/tsmom_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x6f1d6c6d91f22178d6b7286f60c728bef9016ee8ba0f5b6f33af55a4ba501e88",
+          "merkle_root": "0xedf18a7a7729e3ecd0e143334f95c1b91c45eb8de198003e13633dd79c6948b1",
+          "tx_hash": "d49b898838677fb69f79a32a062c61e758d714fe1d13cb8e5d0f8e201567e8f1",
+          "unit": "experiments/tsmom_VET"
+        },
+        {
+          "block_number": 88,
+          "experiment_id": "0x209f23724e0048024fe845d2929621facccc057446727775230ee370471a069f",
+          "label": "20261103T150235Z_5e0f77e4/tsmom_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc290fa18a7aecb9034834182bac23848e6d8652cf8a18b497eda2a3f42a47d0a",
+          "merkle_root": "0x99d57c5b1459e6f1ad2f016527ceb107647df6ef4dbce283f04870d197df3f68",
+          "tx_hash": "1bc7388a9c452a56ace4068443d0f08d75c8e84422f5fd7c1039a3bd29171b02",
+          "unit": "experiments/tsmom_XLM"
+        },
+        {
+          "block_number": 86,
+          "experiment_id": "0x4c4c5fbf173d81e25173cf684b29a6444055d782ce4a8e63c99846ac5ed767ce",
+          "label": "20261103T150235Z_5e0f77e4/tsmom_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0xac815a75b9c2713d73ca95d215b5c09790b2f6c28fd2a6ecb2c05c1f950f82a0",
+          "merkle_root": "0xe341288dc42a88d4cab99ab461534e7019c1c16becb45ebabd5487c12a386d5c",
+          "tx_hash": "f09904faf8a24b714c20d5784dbcf3c603725ef3f25c5d1db482de2001aca748",
+          "unit": "experiments/tsmom_XRP"
+        }
+      ],
+      "campaign_id": "20261103T150235Z_5e0f77e4",
+      "config_fingerprint": "5e0f77e4fc93348ae50c8655d976c941d69f747a05717a2b39edf44f17749359",
+      "experiment_name": "daily_bar_campaign",
+      "git_commit": "5708e5fef51d390e331a766c699bba4291851309"
+    },
+    {
+      "anchored_units": [
+        {
+          "block_number": 155,
+          "experiment_id": "0x4486c897c94683f166fd5638e0b82b56f93a4bbd001fc2f904829aea7ea8425b",
+          "label": "20261103T175705Z_2548731d/campaign",
+          "leaf_count": 52,
+          "manifest_sha256": "0x07c1c2233ff23450eda0dcf79fb0a226329ac15785f2b89afd3f60d2fca4e24e",
+          "merkle_root": "0x495b90898f3437fc8d3de92cb94f6af2bd185a4d6c523cb83d630ed7cbabf42f",
+          "tx_hash": "eaa1b0c4e2dc13febd899da8362d9ca215103d8d53e1f95db92c4938e3435f97",
+          "unit": "campaign_audit"
+        },
+        {
+          "block_number": 104,
+          "experiment_id": "0xb20bbd0b375598d1788d32fe7fda1f82f6106f6ee82ef8b83ff5c7e9b73c1513",
+          "label": "20261103T175705Z_2548731d/plan",
+          "leaf_count": 3,
+          "manifest_sha256": "0xe5279f418e62fbb11a7b6e56db22bb41f456e952d7deac213092f91f44bfe0cf",
+          "merkle_root": "0x421940e23f489c80026186cdb48eac91f1f4c844f2081adc19700e2da20bdc68",
+          "tx_hash": "521229fd33ab133ab4a5b7eee8bdda3abd090d4f832716fbe26f1cd06740ab32",
+          "unit": "campaign_plan"
+        },
+        {
+          "block_number": 113,
+          "experiment_id": "0xc9ae61f3e890c795ce9589c78191f1503e246abc486b68619582f495f6dc678a",
+          "label": "20261103T175705Z_2548731d/bollinger_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x3c076c4df3f78330d0882fcb57dbab1c0d3b38140a521de319b8bab787fa193f",
+          "merkle_root": "0xbc7ec8042bc01a06a50b67054cb242b684c464505a241d17c5ea0f9bc792a19c",
+          "tx_hash": "49f443c485594d18ca4e0c74c419381985c69deb80f0a07fef1ed4d398d83809",
+          "unit": "experiments/bollinger_ADA"
+        },
+        {
+          "block_number": 109,
+          "experiment_id": "0xeb340e9cb156d3c10a3feb199025ba59fbf68c1037c33e546628c0b9457dedcd",
+          "label": "20261103T175705Z_2548731d/bollinger_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc1b3936ea61462fa7be61a4fa64ac6b3b23d43a522ffea5c91df497136a42055",
+          "merkle_root": "0xd9231261c8cf68bee4c0b0487fcfa9c60363d5a0a1b9f1f34850941ac41771c2",
+          "tx_hash": "c6cbce3ef39ef601f2ef74408825ef0452fa61ed8f6b955a1dda4f02bda70173",
+          "unit": "experiments/bollinger_BNB"
+        },
+        {
+          "block_number": 107,
+          "experiment_id": "0x6bf8b1ab3082c1c819f49a7c5b1e636ecaeb8a105a43b54c28b49112b4632958",
+          "label": "20261103T175705Z_2548731d/bollinger_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x0ef42e9c806fa1899f133148df5c3ad54bfa13b42b64fce44839ed8f7a06a9c1",
+          "merkle_root": "0x2691a6c5bd73e36baf79fd8b1382fc1d0a9f73f7713a7b2f494d3501659f4cfb",
+          "tx_hash": "da38dc0e09dc226a13728cbb5651708f3cfeaeb3b829cc689d017a0a7895c910",
+          "unit": "experiments/bollinger_BTC"
+        },
+        {
+          "block_number": 115,
+          "experiment_id": "0x9c81c5a1f92e5b125eb4e04bae10ed9a4e360f4c8b090fece5b43c2d8041de05",
+          "label": "20261103T175705Z_2548731d/bollinger_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0xefb21ab10e794f959b664ab87fc7eb22e3f51d49d846386d9b7a66567bf03b4d",
+          "merkle_root": "0x7fb0d8ad117db88297083501fd91e67dc12a4795ed783f2225c01858c3a01409",
+          "tx_hash": "e62d94cfed997baa54ff1e55f7e053b6487eaec5dd2a9a69f6347a87e80f6e3f",
+          "unit": "experiments/bollinger_EOS"
+        },
+        {
+          "block_number": 108,
+          "experiment_id": "0xea20678ea25b1e200815d17bed6324467f3ad29701d44336eff0dd3810dd9c19",
+          "label": "20261103T175705Z_2548731d/bollinger_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x7b4fa4756aafaf980239a41542ccfabdab63eb3572b6643958841c086f800fe3",
+          "merkle_root": "0x6d74c607b95677657357949e21c2ab3514995d8ce57052a60af62f96d8b82de9",
+          "tx_hash": "a990acf7760b0ae668b6eee6559e5d714d6e2f42d14e1cbb644ae2ed6afc9ee8",
+          "unit": "experiments/bollinger_ETH"
+        },
+        {
+          "block_number": 110,
+          "experiment_id": "0x670b1af26b6d88e7d0a51c765d17ab06da1e8d6128fbe5a10f2e91d2efbf89a7",
+          "label": "20261103T175705Z_2548731d/bollinger_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x07bb888f90f22e60d10e24011996d387e0bed1248c229816489a3998089b2d82",
+          "merkle_root": "0xa95997336495fee465f4d2a419c890f5c6ff883a0d27b890acbf47163e80ddac",
+          "tx_hash": "68de3f5aabd67007a6507219dbc3053d406c670feee8406b2d3530c902140918",
+          "unit": "experiments/bollinger_LTC"
+        },
+        {
+          "block_number": 111,
+          "experiment_id": "0x71587f93eee55ca1a89a67f4c3461bd9a1b2ebac26afb4fc829466ebe7be2ed8",
+          "label": "20261103T175705Z_2548731d/bollinger_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0x46eaf98cd8675ad4353ae3d73b56f537b07ebec5c5e09191f84a9edb1df1e81f",
+          "merkle_root": "0x5814ef0187afd48843ef8223749c40bbd4cd665607e2a1723f96b464b11c8355",
+          "tx_hash": "52670a817cc1a4acc48841546c4c61509ee3dd23a5641638b436cfac798a135a",
+          "unit": "experiments/bollinger_NEO"
+        },
+        {
+          "block_number": 112,
+          "experiment_id": "0xbf58af694da08118a2da255bdd42d2f7e62ef9b39d1274dcb4b7b2e7eb055265",
+          "label": "20261103T175705Z_2548731d/bollinger_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x30d5a30650b62d8695bebbf278d15d829b367748f71a9b80dca3a43e36f44d18",
+          "merkle_root": "0xc3a3a4899ae0b8706f86eb6d38a897fb03e206e28b52cf7b7de89b6503243082",
+          "tx_hash": "62df9c24c733e4f306945efe771ae96453d16aadd8ca0a3f9ff67a4fa13b6e54",
+          "unit": "experiments/bollinger_QTUM"
+        },
+        {
+          "block_number": 117,
+          "experiment_id": "0x88dc64e438ac8b6c7177eb41cedb53d067ce868211c1cd9589fecf48ceca2c28",
+          "label": "20261103T175705Z_2548731d/bollinger_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0xeca8857596e30aeb0098bf5fea91a6314a4e85b2b0becb3b7a70488c682a6d9a",
+          "merkle_root": "0x6d1559ec02ee89dc335e00d5ec07be758c157953b0b89dc58bc09a3dd9894531",
+          "tx_hash": "4d739595ef9422fffa8c7a67193c2247b39a7d1e806901880c76780fefefa2c5",
+          "unit": "experiments/bollinger_TRX"
+        },
+        {
+          "block_number": 118,
+          "experiment_id": "0x4e79fbe5fe7f1201991620c632a9aac96cb5ec22e0bef3bce1de98d6ee0bece8",
+          "label": "20261103T175705Z_2548731d/bollinger_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x25ab1cc054b76a1001bad3e5bff963d4a50b9535bbeb04f27f2922cf3925ee90",
+          "merkle_root": "0x0cfa82599bfb6785f7963a7c76f71c744bc6e6444135d3f6cb9a8d74083e6c03",
+          "tx_hash": "237aadebe7e2e1063fbad824392e6eb059545601406fbf0c567d80675fbca9df",
+          "unit": "experiments/bollinger_VET"
+        },
+        {
+          "block_number": 116,
+          "experiment_id": "0x1eab153f2e06978cdf4e49aadc0d90d205b393c76b3befadf7d8fd4c91975a0e",
+          "label": "20261103T175705Z_2548731d/bollinger_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x8ee9b13af1734808c4dbd0b11466307ada85529695b37243cec6b62c2cbc7715",
+          "merkle_root": "0xa8a172d1e8f67c66928194ff0fe1e84e957184c29711927df723188ea647ddd3",
+          "tx_hash": "0a97e7a6c2380fabb993c09d166a1f69194483c03f2b2de2466830ece3c79435",
+          "unit": "experiments/bollinger_XLM"
+        },
+        {
+          "block_number": 114,
+          "experiment_id": "0x52a1d45edb561dc9012bfec848afb1ff071f95c03a8c94eea70eba749b5418ca",
+          "label": "20261103T175705Z_2548731d/bollinger_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0x243ad6f70a0a606fc1e2cf88bd4b2c49c8f47ed23cc86b4e356a91702f87fec0",
+          "merkle_root": "0xa37c456d1710ff176ebca60a2e673a8075025082d68346deacd775a1c4056dca",
+          "tx_hash": "90eb48fa418451651ed3114a550a882194479397c190cb9ceb3056f7f0e12db5",
+          "unit": "experiments/bollinger_XRP"
+        },
+        {
+          "block_number": 149,
+          "experiment_id": "0x902c886e94102581fe53793ee36caa07621bb9621d187e1f9e294b814ed3b90c",
+          "label": "20261103T175705Z_2548731d/ema_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc185977c97b65b88dc09cf825c7eab798b5a856a8336759403a47b9129f816b5",
+          "merkle_root": "0x5977f3b38d381ccf08ba1cbd7e3d94e07d5dfb80979d7504b41ae7429b632522",
+          "tx_hash": "06bcfd475e218b00ec834edfe4f32a5a2f67d3176665f5e0758caf2cb2efd53c",
+          "unit": "experiments/ema_ADA"
+        },
+        {
+          "block_number": 145,
+          "experiment_id": "0x9fecf207538d801ff0807778d6cbacc44a51ee427d420b31d99ca21aa5fa9dbd",
+          "label": "20261103T175705Z_2548731d/ema_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0xa3332eb979b86162163c4a759b5a4f23a706f1b8a17458e7dade842878a2a4d9",
+          "merkle_root": "0x2aff9d0150dcae98b069f147b1131b51f8b4943e2630146d30a9e8a78c2be9da",
+          "tx_hash": "ccbc60e8e628ad3431daa4b1b46f061a213c5bb73d1ada5325bde2c68c1ed7b0",
+          "unit": "experiments/ema_BNB"
+        },
+        {
+          "block_number": 143,
+          "experiment_id": "0x53221ac9aeb0f0e37812c37d3191c1903030b2a39c5f4dc6df3355da41153713",
+          "label": "20261103T175705Z_2548731d/ema_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xce676726a82937ce5f06a249d98f73df2a72d2340bddc7fb4ef86adf7e3884d7",
+          "merkle_root": "0xe7c892c1f242d93717d5b384e4d33cf07b97c2de942dbae7bece7637c4c17c91",
+          "tx_hash": "adc0acfa182f1f61912d74a4d535824ba7867122fb49215b739110454a3c9b6f",
+          "unit": "experiments/ema_BTC"
+        },
+        {
+          "block_number": 151,
+          "experiment_id": "0x04eecabe6bbde3442b2a1b58cfd3aa2e9db6da31f7b88e4dc9ec94dffa472979",
+          "label": "20261103T175705Z_2548731d/ema_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0x207c26c02809c99312ea2b7efc9a07b1dedfa9c0ed3020fe59646c69ac450817",
+          "merkle_root": "0xaf005468b280d0b028bbf62103dbd11e01df9d2b8fc2d3af53a6462eff170075",
+          "tx_hash": "3d8f2eca5c9c40f8618969e447cdab2cdb52e4a8a54878d1279c8e82e5b616da",
+          "unit": "experiments/ema_EOS"
+        },
+        {
+          "block_number": 144,
+          "experiment_id": "0x6825a8eb7745a48af864f06b7efb8f5a6a9da506a3a83c8da9a3ac06ebed0f94",
+          "label": "20261103T175705Z_2548731d/ema_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x7e1e2c74f4bf47946545f47b7abbc7b30ecf0cc7dc1513489ce28906d33c6158",
+          "merkle_root": "0xe03d3af0016eb1c75d781f2e134fa6734d44323fd9e016063481e928ab08615f",
+          "tx_hash": "956e79d4500cb1465f5973dd6d2369a147ad5f1f3ec4271c222517b8dd432ac6",
+          "unit": "experiments/ema_ETH"
+        },
+        {
+          "block_number": 146,
+          "experiment_id": "0x38a147a1334ad9fbc51d6a5ba40890e7748f43625cfa83ba7c0cdbb47404efb7",
+          "label": "20261103T175705Z_2548731d/ema_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x745651d9411d20cd8628dc7b1dee8380877260984da4ecb1df2db85c335d6af5",
+          "merkle_root": "0x9c75c8606bf72f1e507c557e6312aca5c7822f366c0f20d838484a68ba7815cd",
+          "tx_hash": "62757d89ed9459a9746ef4830529062308c46e8b7217ee234e66628d4687d2a4",
+          "unit": "experiments/ema_LTC"
+        },
+        {
+          "block_number": 147,
+          "experiment_id": "0xe828acc2c25c940953265125f66f4e3f7ce09f52918eb0cc0976f7312068b45a",
+          "label": "20261103T175705Z_2548731d/ema_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0xded768d24eeca28a766c6f2546a07beedda883ead43d97b9c10e14f626059fd6",
+          "merkle_root": "0x7e50691763c5b3a903710348e57e0c89860a2b2a7a24cc932333024c51033d75",
+          "tx_hash": "2228495df438d67e2bed70546af5d64e171d8c31396f178fc55896760769cddc",
+          "unit": "experiments/ema_NEO"
+        },
+        {
+          "block_number": 148,
+          "experiment_id": "0x92ccdc4f937372c8ae7bedcbdead96901caa22a0ca66418d9aac1abda88247f6",
+          "label": "20261103T175705Z_2548731d/ema_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe2f6a57906a26f9ac30a96a8a707c0e44685518ac696c12bb24aaf85065469d7",
+          "merkle_root": "0x315c04107803b889c64f23fbb0fe8906a2c84bf5325d4653681a3625b06a935a",
+          "tx_hash": "01345ea7501e360ea3cd10e3b60809999976fe75899192a17d6d9c0689c80c27",
+          "unit": "experiments/ema_QTUM"
+        },
+        {
+          "block_number": 153,
+          "experiment_id": "0x4ad9c6ce25a0e9e1e7ef793f5af02ea26d9337ecbf8f77f4bad5fe073f6ac50e",
+          "label": "20261103T175705Z_2548731d/ema_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0x4f35a6fe9f52f55de858132ffd72276af72ede8362f50520ce961d19df7132a8",
+          "merkle_root": "0x28cbff2b87e7bb5f057949d07d0586cbabb0e703142fd596bdbf0b1ee1485a4d",
+          "tx_hash": "c82b344fed7db9343dc8e977ea5f364602d17de3fd6d6ef2235c5dba3e07bce5",
+          "unit": "experiments/ema_TRX"
+        },
+        {
+          "block_number": 154,
+          "experiment_id": "0x98cd6d013d7f977d492cac375994f22d147702a434d6a51fd961179a6786cd83",
+          "label": "20261103T175705Z_2548731d/ema_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x19d6ad2eb2e05e474f7341be21c9efd566eef33ceae61e20dc2faf6239392ce9",
+          "merkle_root": "0x907aac40a60e55f86adee45dc2be9cf15cfaafa8caef2c7047e52d48f9bd3ce1",
+          "tx_hash": "3d32c75f91f6db72e3d682af457abeff09c9d3af3321598efa3082e8a8a5f983",
+          "unit": "experiments/ema_VET"
+        },
+        {
+          "block_number": 152,
+          "experiment_id": "0x808bc6b3c969a91ba47ff5f421b55f666e12750d786a19ffff58000653039b6e",
+          "label": "20261103T175705Z_2548731d/ema_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x31382fca32ad0c4580d43ef7fc7f26288d811633aecc4601fd23c89fcee83443",
+          "merkle_root": "0xe270f5de81c465d71982d6e21d1612a3b4ebfefe790f2485f30df6a117c8a17f",
+          "tx_hash": "a259ca2f841216241f7ec13e159fca48c0bd716e82bb3aab941e49ce149cb2ff",
+          "unit": "experiments/ema_XLM"
+        },
+        {
+          "block_number": 150,
+          "experiment_id": "0xa7d731cf23cd5e2c9c705602c1c9b4802a23a896536757a54f4f4e8b0fa580d7",
+          "label": "20261103T175705Z_2548731d/ema_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0x1070f59a6e64e0f8e84c15c01f9f68d61a6c9a5553f076aaeb25274a637278bb",
+          "merkle_root": "0xff8dd6b684d665a797350fa02ca18022685d159946969384945168a936d1caba",
+          "tx_hash": "e2f9275da66d109449ce73cb9202f20ac058cad54f14d2d9f53485f2dd83b479",
+          "unit": "experiments/ema_XRP"
+        },
+        {
+          "block_number": 125,
+          "experiment_id": "0x2d4705fc67b57b1830a6db2d4afa8a2cf7db6ea0b7d3ba40d429285a13b0f5b1",
+          "label": "20261103T175705Z_2548731d/macd_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x855a06022914949c2fa25cfb115a104117ad07e59d47b98ad84684f1eafc3722",
+          "merkle_root": "0x6fb347ecbb26380360219c093c32704dfd1d0d101728943329a31ca2425e6807",
+          "tx_hash": "53f0aff628258275066ab2bc19c281c98335591971ebd5339afe3909372f0731",
+          "unit": "experiments/macd_ADA"
+        },
+        {
+          "block_number": 121,
+          "experiment_id": "0xd22580b5936132aa42ff4e13f907d50b40e38cb02e0368d9a8cd5f795c186865",
+          "label": "20261103T175705Z_2548731d/macd_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe103172c7d33f66a91aebdf1cbfd8a1f3756db4c0c4de424c708673188a09cd9",
+          "merkle_root": "0x6d6857c4fb62fecd42a81a60be54ff8862b418437a6a899681bdab8ae14d8fdb",
+          "tx_hash": "1cef7aa968e8a68e4aef02c18481029bf52d36bcd841385b8fee7e3f3e3936f3",
+          "unit": "experiments/macd_BNB"
+        },
+        {
+          "block_number": 119,
+          "experiment_id": "0xa1d7c8e3ebc34c8f3cb11fc0bb0900697fb48a74d93dbb98721b5a3574770329",
+          "label": "20261103T175705Z_2548731d/macd_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x352388356adb517a22dec41b0ee6c4731cf2e926969273826a90c7604a58b4bb",
+          "merkle_root": "0x162450f3fdf9e2b97c1e7126ef7f7589ca85a44cc7c92d13809a7e3174457d4d",
+          "tx_hash": "c3f9759392fa8cfb9b372853669c51f5f0b87b536589f809d1bca41c8d07e403",
+          "unit": "experiments/macd_BTC"
+        },
+        {
+          "block_number": 127,
+          "experiment_id": "0x33ffc49b6a9eee18fa987e42f8183af5e88122fd6c3400ebb79b8f5c1815bebf",
+          "label": "20261103T175705Z_2548731d/macd_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc64ba39a4d223da05640d19a45a357d2f3539c80869bb4f6a57842424042bf7b",
+          "merkle_root": "0x51570dd932a08c5fe0fabc6506338950cc3ff2983f9a7e3c7c6e49d1296c6f27",
+          "tx_hash": "c21c07c0e898e658963208ffb7835a517f2767a469cd302f24f5de51a562489d",
+          "unit": "experiments/macd_EOS"
+        },
+        {
+          "block_number": 120,
+          "experiment_id": "0x5ba5ba62abf4b8ed29fd497f304d152bab2696ff8b5b95413bf218931018eee4",
+          "label": "20261103T175705Z_2548731d/macd_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x84d478916c8c26323093c3ac07dc48c9dc41d4d4e4a7b3414b40e3475a35d336",
+          "merkle_root": "0xd0e437cc87e542c8e8e9d5f652af1f43443d949f572a0256cd8bc1e418ec5790",
+          "tx_hash": "53e4924eb35ce07b89bb32f4ffb2307c321416ea4ec3582a9bebf2abf6727a99",
+          "unit": "experiments/macd_ETH"
+        },
+        {
+          "block_number": 122,
+          "experiment_id": "0xec0adcfd579897222f749f22f542398ad256c5bfdc9499c902801eb1c81f954c",
+          "label": "20261103T175705Z_2548731d/macd_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x48ff544f3b723d3755812b6ad6f21d851c96399159c43a781011e6298a0f24ee",
+          "merkle_root": "0xb008b866b6a7d995c2ae06a89f1fa437ac6f57f5b0ddc879696d815493527ed0",
+          "tx_hash": "527f607e6227c2453999076c06370131229daa8c4cd0c23e571387703f9237e0",
+          "unit": "experiments/macd_LTC"
+        },
+        {
+          "block_number": 123,
+          "experiment_id": "0x81f60741c656b921f36e1a7fb100c2782cab9cfc693520c81de6b6656c3d9083",
+          "label": "20261103T175705Z_2548731d/macd_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd86446542c53d128db9b439b6add9143c13adbf00fb41ad714bf3c5b897f278a",
+          "merkle_root": "0x9a6a575c06e94a125c15da55c70610042f59ea6d4199e1bb069f1867b8f86c68",
+          "tx_hash": "5e0b64e9c13beeadd38fc89b25da56d7f7aa19fb8e468e37b2cb8fe4a4abe2f9",
+          "unit": "experiments/macd_NEO"
+        },
+        {
+          "block_number": 124,
+          "experiment_id": "0xfc220c3c55d8ec5c681549d2ded24e059eb5c92b68e0532f3ed5ddef25962fab",
+          "label": "20261103T175705Z_2548731d/macd_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x4e660bb58e7945a527d63176766691578964bdacfaa147323c00e80792fd0ffb",
+          "merkle_root": "0x829f0f2bbd7d6acb49dbfbb030bfaef5632a97fe9d3069dfc44b365c9337d49d",
+          "tx_hash": "e2fcf3c8f9aea2cc4c85e6fe0b7415bf45d85843e21cbb6ed875f7cdc8ff4bf2",
+          "unit": "experiments/macd_QTUM"
+        },
+        {
+          "block_number": 129,
+          "experiment_id": "0x7c9f78711c58eba4829ef2cfe1b6a11127e1e5d7af531f3b10fba276c28c6d79",
+          "label": "20261103T175705Z_2548731d/macd_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0x5256bd235cf41b2503a730b1512a9d88a172befbe37c9bc2cc73ed9cfc7979bf",
+          "merkle_root": "0x304236a9a0ddad215459d37a8960c2e3fa1145e8d50a36a0ff634f2953699bc3",
+          "tx_hash": "a23dd688a9f8f468030279fbfdd85391ac85a6fe36898ae1cc7ea426d3834d8a",
+          "unit": "experiments/macd_TRX"
+        },
+        {
+          "block_number": 130,
+          "experiment_id": "0xe53d33ec6836c27777f2ccbaba46b046d96eae56c0a9506a5e62c91c727b9a75",
+          "label": "20261103T175705Z_2548731d/macd_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x92615088d2bafd8409747f5e14a383f8da1561c0971a6b4a91aa6ff035d32209",
+          "merkle_root": "0x476070db3c41cda651a860eebf20161216e265d129ba9325ce8f9091753d9990",
+          "tx_hash": "4f767b747139041b2568349297f0c808cdb9cf5c1c19393481dd28a58d0e9bd1",
+          "unit": "experiments/macd_VET"
+        },
+        {
+          "block_number": 128,
+          "experiment_id": "0x932bbff386dc52c912fa5b20f4112160085949ed599c2a5873a9e5fa5182a8e6",
+          "label": "20261103T175705Z_2548731d/macd_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x73bbf427a75f943a256b9d23d3fc093174f26fc7917b343839472331cf5df3b5",
+          "merkle_root": "0xc0d8ef595185d2fc1b2b7ec59ee2816346462cebdcbe3a737c658da2d3aede68",
+          "tx_hash": "568432e36a042c43923b2582b17e463b8e4d6daa2c7d3c32f390d20d6c594872",
+          "unit": "experiments/macd_XLM"
+        },
+        {
+          "block_number": 126,
+          "experiment_id": "0xf213f1e32b8244b0cef6198123be2d260cc4b8d67e1df7d5fc53858b063911d6",
+          "label": "20261103T175705Z_2548731d/macd_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0xfd1017bc645ee52f1ce41d2e175e5b747cf439b4145f3df09580138d2f14b311",
+          "merkle_root": "0x6bb5e28d0f60810a567f29378545f7ee7417b1d371d311744296bf9166bec3b6",
+          "tx_hash": "e995538ce99ff97cf04f8452e0b8f49c156d15b07d80301a94e84d96d2c02ed2",
+          "unit": "experiments/macd_XRP"
+        },
+        {
+          "block_number": 137,
+          "experiment_id": "0x9c721e20d0b6c2831cf1b7b5856df737a4a3e4b183f222ed2c40406b1ae91aa8",
+          "label": "20261103T175705Z_2548731d/tsmom_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0xf6d74252997d29bee1d55e101e33abab00edd4b523518056ddf9035e4765a67e",
+          "merkle_root": "0x5aafe60c1559494b661e581743c5e2cdcd3e72cf6cd4fa5cced22f32745b9cfd",
+          "tx_hash": "da52f45ef218739bb9efad608fc0ffe4a4c243ed577a0331b88a8b1c8887733e",
+          "unit": "experiments/tsmom_ADA"
+        },
+        {
+          "block_number": 133,
+          "experiment_id": "0x8a8c8f3316ca5b075687ff8080cb48b28a31d949f4a0be92be1441a4589ca4a7",
+          "label": "20261103T175705Z_2548731d/tsmom_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0xf487a441d78dbb668674f2f4e8900aeda9a38eb87f51918323cfadf30166d12a",
+          "merkle_root": "0x23f5f8d3c34a8e42a05f38dbc74be523a793a73c996d82999b1238ad1189d404",
+          "tx_hash": "9699a7196e3e5ca6a9783dcb6734d6f19afd993f58886cbd3d498f45ed0168ad",
+          "unit": "experiments/tsmom_BNB"
+        },
+        {
+          "block_number": 131,
+          "experiment_id": "0x52e2053f54eabcfcefe651ecf94006bd9ff99feeb628388b7cf3b72c7d07a017",
+          "label": "20261103T175705Z_2548731d/tsmom_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xeaf0ec9b0a39de6454caa7dfa2926fc65b15a77c27462888dd28c8722591c0e2",
+          "merkle_root": "0x93782d5e0dd253d7c1db840b6032414d1eac8f82091f73fbd44a31f0d41eb0a3",
+          "tx_hash": "ab8c3662326746a9a4383008bdc7d3a003ace572ea8079d5736cf7f66574a055",
+          "unit": "experiments/tsmom_BTC"
+        },
+        {
+          "block_number": 139,
+          "experiment_id": "0x15de5fe23c59722ca49ea65c32681339129241664be9adf341640698a4635f20",
+          "label": "20261103T175705Z_2548731d/tsmom_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0xce2a874cec88a3c2dd85ec7a95765fa9d7786a637cf08e79b0740dc535872ba1",
+          "merkle_root": "0xdfe2982afe5402882b85c71b264f599ca9a58128b624a4e7407320bff6dab331",
+          "tx_hash": "948ba8b98e13998db449bdb0c0de6491e9544ec22866e7e990c675b1b489cd00",
+          "unit": "experiments/tsmom_EOS"
+        },
+        {
+          "block_number": 132,
+          "experiment_id": "0x716ad135013d9ebdb6fb004cee663e25f03814854492b1f339a17f70d31f278d",
+          "label": "20261103T175705Z_2548731d/tsmom_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe278ea90876de862e1633e9cc0de8675f336d918800c9530b885c3d2b0522610",
+          "merkle_root": "0xf11dad029abf99db21338973fa507da497d255298686c9ce4d794b3365c848bf",
+          "tx_hash": "4dd30ff8b7859d08b7021903219c2adba17abb88708ae107fada75777efdd8fd",
+          "unit": "experiments/tsmom_ETH"
+        },
+        {
+          "block_number": 134,
+          "experiment_id": "0x290d853fafb3ca6b4d2944eca4ed874b7981dcacbf2c9e632d3432f624bff968",
+          "label": "20261103T175705Z_2548731d/tsmom_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc33b8fd0187580edd4cca1ea42d708ff45dc1f530516f44fafe1e378d5e0022e",
+          "merkle_root": "0x27df8e22a89c4817517f6f952d841efeec80c96e64bf19657e0f5850ef2b0d29",
+          "tx_hash": "90002603b2b355d8e9918959ee77ac143b42c101ec48bfc7b689773d6ddfb5ee",
+          "unit": "experiments/tsmom_LTC"
+        },
+        {
+          "block_number": 135,
+          "experiment_id": "0x602d5e0c3d6d32d45d3418f76faa8546cec26d555f34c3500f270ba586bb6fb4",
+          "label": "20261103T175705Z_2548731d/tsmom_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe8232a88f6fcfea4c38dcc291af79bc4fea193411dca09530cf0fcaaa9b0a03f",
+          "merkle_root": "0xf3b639b7c21e84b14ffe33d9c9cb726d16e74dc9ec8b3d61bd574e11a7171661",
+          "tx_hash": "8b1d9d08c281cb4256c279e699451f52d79c9a5c432d0150d62774fc3927da7e",
+          "unit": "experiments/tsmom_NEO"
+        },
+        {
+          "block_number": 136,
+          "experiment_id": "0xfeb20bb1160f205660fe811b938b1e118cb337eeee4801818a6ac349af63f617",
+          "label": "20261103T175705Z_2548731d/tsmom_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x0dd70665a922ac1c2d4eceab90fdc4d02a5c57a9ecf14e625bc2cf7769ed5239",
+          "merkle_root": "0x81a7299ce82f66f4995fa35c731eec6c43351c628a6a0a14de3eb62ad8e5f0fa",
+          "tx_hash": "8d90389db73f12c907c87da92192387a70c3584bb37abc62859d8be0ccc7bfb1",
+          "unit": "experiments/tsmom_QTUM"
+        },
+        {
+          "block_number": 141,
+          "experiment_id": "0x3d1f91c717245229e72ede957ceaad6fb7faa90dc1d132f7ebb2cbaaac4d0966",
+          "label": "20261103T175705Z_2548731d/tsmom_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd5c43cf91df8d594f5e1872c890f9a11a9a8e2e869459ee28722ca472fba4d97",
+          "merkle_root": "0x915dbde4099408c34b82767f6b42c8d2ed61a2dcb6cc93c9aba4ed6bda68042a",
+          "tx_hash": "3b8a25b24b502021a32b3dd4d5d1a013cc41fc84f04b9d2b763970b638601ab6",
+          "unit": "experiments/tsmom_TRX"
+        },
+        {
+          "block_number": 142,
+          "experiment_id": "0x49ce95bd03f1807a77ac2002908a0e07e5a7fe2585397846a26b12d20597652e",
+          "label": "20261103T175705Z_2548731d/tsmom_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x9642058ef5bbcb84f0a0b57267495d14995ab9a5c60c4609d34403835e3f98c9",
+          "merkle_root": "0x842649a50ca7358788a1b0a52342a221878fbc77cfac4fb4b056130129bb5f94",
+          "tx_hash": "c01aa74a2ae8d0ec90169cfcdb48076d8ab3439ba2d27bfc42e36825256bf5c2",
+          "unit": "experiments/tsmom_VET"
+        },
+        {
+          "block_number": 140,
+          "experiment_id": "0xcf3f21624d2384a51bfa53f06462172f7e86413b9b5393946abe68b806f1e2db",
+          "label": "20261103T175705Z_2548731d/tsmom_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x3223d32077885708458e5da9fdefb11bee38e6e04035de7c9d4d1f228314b14d",
+          "merkle_root": "0x6515788ac50444a4827f2649d2feea90397629030cf4933a756f888f46059540",
+          "tx_hash": "afaff6ff3dff8dfeaebe16c38ced82f61e57d9b82a17d76b8c5ca3ccd2ef0dec",
+          "unit": "experiments/tsmom_XLM"
+        },
+        {
+          "block_number": 138,
+          "experiment_id": "0xee27bfca3dc74fe06c73d989f91af84f73ad1e2d8359afaefea6cb5a6da2ff77",
+          "label": "20261103T175705Z_2548731d/tsmom_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0x415a9ec413f60bfbfbc87e958af3587c87defb059f6169c25b49af36b42a3dab",
+          "merkle_root": "0x717a97e7eb159ee9ffbad63b091035d53fc1b58dd2ca87270f554e48fcd315ef",
+          "tx_hash": "48bfb4d56f1d99f969578224c5196f8f5fb5b1ffe767cfaae960230959458aac",
+          "unit": "experiments/tsmom_XRP"
+        }
+      ],
+      "campaign_id": "20261103T175705Z_2548731d",
+      "config_fingerprint": "2548731d6862bec66be6e5d6a8de2c285c67ffa15d6e108ee7d77c78f98e6cb8",
+      "experiment_name": "revision_benchmarks",
+      "git_commit": "a071d1fb9e579baeb94e087288a14fad3248e26e"
+    },
+    {
+      "anchored_units": [
+        {
+          "block_number": 204,
+          "experiment_id": "0xecb97a0ee038623e9125337fcd877e43d8f036ea30b2c8f90831f348c2fcd3d7",
+          "label": "20261103T175735Z_a1514b7d/campaign",
+          "leaf_count": 52,
+          "manifest_sha256": "0xa5c14c0edea5fcad2417858d72b6db78a318c427c5d013e1cdee51bafd12f4ef",
+          "merkle_root": "0xa7254985370468cf00f25652e8aae4b0f0b64ae72268254e6db9545ac2e72a34",
+          "tx_hash": "3c2c9111717aaba1e22b6e4c646517915925e5a1d6f199467f5e4811d4355bc5",
+          "unit": "campaign_audit"
+        },
+        {
+          "block_number": 105,
+          "experiment_id": "0x5789af329a3b386900e28d63c10bd91425b53f918c6732177e0f12cc38541202",
+          "label": "20261103T175735Z_a1514b7d/plan",
+          "leaf_count": 3,
+          "manifest_sha256": "0x4a2fd1f4709e0db54c20ba56181cb559dc3d85523089e1e6ca1aaea42fa16a32",
+          "merkle_root": "0x0f48879c6e3c2a75190ee48881e5e8401f1f341378d562dc42547c25e2be7655",
+          "tx_hash": "331970513787b6f19ec225c68923bd087a8af16814437ad584ebe97a450bc377",
+          "unit": "campaign_plan"
+        },
+        {
+          "block_number": 162,
+          "experiment_id": "0x2bf480177283412a2303623b215ba06e904c3eb16a306a82e0e31bd9a18cf68e",
+          "label": "20261103T175735Z_a1514b7d/bollinger_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb376dd2827923e1e39fb6387d18769eb83d6f04b38efbea121277584e488fec8",
+          "merkle_root": "0xf8dc372fc937305bdeda419603ef246bca0e37d2c307421d88cc8c2c5084c3c1",
+          "tx_hash": "516711b3c6bcfd21fe51886401302600a93b12a3f0f8b370e26ef1da4fc46964",
+          "unit": "experiments/bollinger_ADA"
+        },
+        {
+          "block_number": 158,
+          "experiment_id": "0x8a5a2662f9064332f2b3a0029fcd71007e315b045e4da036bd1f8529bd2f62a2",
+          "label": "20261103T175735Z_a1514b7d/bollinger_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0x99f50a6c68d782651a0bf8de39f0a37297709e40bd6305d5f1866c53af18659c",
+          "merkle_root": "0xfda245519f85bd2cd92947031af3a18f9925700488aceb07cd72d7ed91abf925",
+          "tx_hash": "685c947dd37ce5de101a107196a8cc32245ae8d79f486796ea7c196c30cf8dd0",
+          "unit": "experiments/bollinger_BNB"
+        },
+        {
+          "block_number": 156,
+          "experiment_id": "0x1f40fd65cfff1708ca15e7772ae57b8c0fb6eb8054bfc55675855a8922d858fb",
+          "label": "20261103T175735Z_a1514b7d/bollinger_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xde0cf64d3e066a6f4f8bbaf768f9de1dac442eee2fd65826d5b65e7ed8b1ea74",
+          "merkle_root": "0xa24f7d0c6bccb870ca1220a4286f3f2546c71b0fcc6bc4e4061024517f4fdacf",
+          "tx_hash": "4f79b2cf91bcaca112936faf7ff4a54bae1f0133a786f07552373904053a87c8",
+          "unit": "experiments/bollinger_BTC"
+        },
+        {
+          "block_number": 164,
+          "experiment_id": "0x42b7d1f6c1d2288c91945f2a185ab372ee9e856d61b5a62c2b7ef4a8b36052fa",
+          "label": "20261103T175735Z_a1514b7d/bollinger_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0x6db45398aa10311bee8f3e852b5a84b4b2d60c2586ff8e9ef4f9c0f554fd8f5d",
+          "merkle_root": "0xca8cc6e9417816b3c524ca89e2c286240e38cc8582847a50199107bae854b5b9",
+          "tx_hash": "e05f21cd0c29205440a84d252ceb75590ad95480215f86ef93064906bbad7893",
+          "unit": "experiments/bollinger_EOS"
+        },
+        {
+          "block_number": 157,
+          "experiment_id": "0xedc959cc89c416e52ebcb70369b4f4fc8981131853fea9a06f8c67465e513feb",
+          "label": "20261103T175735Z_a1514b7d/bollinger_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x84e07316c7895461af3cd02e7d2862e1cc3c1a286cde08d68f22553bfd9fc232",
+          "merkle_root": "0xd37fd968035ad339d1649a559670059e6a44cbf95cac658778b241026c850fad",
+          "tx_hash": "d91e01dab2ab3ff8c154e49b3a00a3ace857626121da74cd52450c2b764e4626",
+          "unit": "experiments/bollinger_ETH"
+        },
+        {
+          "block_number": 159,
+          "experiment_id": "0xa3da461f96654b637c04714acecb56d7d4e11162b314518acbd2ab49dccd7a2f",
+          "label": "20261103T175735Z_a1514b7d/bollinger_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x47fd67a73a9e636b6e2be93b01502f7c286515bb8d9ab971da760bc97191adb7",
+          "merkle_root": "0x6e1541eac631a9003a8c5651eb1df490ed54e0638ad0775f9d4200374a75e589",
+          "tx_hash": "e83c549cfabeae7b2c6575446701add5734c81a4472e43619525f48b3707efcd",
+          "unit": "experiments/bollinger_LTC"
+        },
+        {
+          "block_number": 160,
+          "experiment_id": "0x9ffa131f87e9788dbd78e84885e9227444f0629339df535abdc0e17fa0ee1d6a",
+          "label": "20261103T175735Z_a1514b7d/bollinger_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0xfa85e8545a1780975b4efd513781b1b551cb5276e37b301284c7099508109ee1",
+          "merkle_root": "0xd78f075e07835df7bc6850425f571b88aeb9c3e611d0e8aa64e702ba15f8c8e1",
+          "tx_hash": "f17d0214d39ac44bde6af76474a2814e861e30b125886d96dbb7d02ed28e01c5",
+          "unit": "experiments/bollinger_NEO"
+        },
+        {
+          "block_number": 161,
+          "experiment_id": "0x12625d1e75cfa9cb306f8df027498ced040d687794c5531d4bba757a4d470965",
+          "label": "20261103T175735Z_a1514b7d/bollinger_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x1087403237944185e6ff0ece310174094f0175e31de39a70313ffab8a5ae052a",
+          "merkle_root": "0xddaa67ffa254b62201c05d8683391f1fabeb9708b0b5a22e0e9203acc5057bfe",
+          "tx_hash": "50e82ae144c1b818c6d7db09793ea4c7ef486743a55840e1bd97efd4af5a233e",
+          "unit": "experiments/bollinger_QTUM"
+        },
+        {
+          "block_number": 166,
+          "experiment_id": "0x2c1ad9b4844737109f0f33daee51b19c079de265af51bca6c2f5840000b54c12",
+          "label": "20261103T175735Z_a1514b7d/bollinger_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0xbc8ce075684e65681fbc33e36199e98689954593b4981b8cc3ff3ffc9ae9231c",
+          "merkle_root": "0x0e5c1af05958de8a497404d51fc2a0cc2b577d2191e9f1b5f4e93f61cb23c0c4",
+          "tx_hash": "77000f4100d27328064bff754d5cc5dc886ffb708fce3e472905e1494cc6ea9f",
+          "unit": "experiments/bollinger_TRX"
+        },
+        {
+          "block_number": 167,
+          "experiment_id": "0xb4f61b4c2ae857a317528abbbc2eec06b148dc7c7440b70a207102ea2b685381",
+          "label": "20261103T175735Z_a1514b7d/bollinger_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x88bf3d7f7190243d966323eadf0a161da41d9ae5bae9168d05538cfeb5809f73",
+          "merkle_root": "0x2ecce39e2630405ff45f84035dd0b438a0306440623bb1093bcd6659e567bae1",
+          "tx_hash": "8e624739f057499df3a778d079802e923c993079a1875ef7380750046c07b617",
+          "unit": "experiments/bollinger_VET"
+        },
+        {
+          "block_number": 165,
+          "experiment_id": "0xc16b527403c1ee29d8e0fce4db1e339e1a1c68aeab72af629174214bb55bd030",
+          "label": "20261103T175735Z_a1514b7d/bollinger_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xfb37a0471e600ecaf898d974f3fc143595e38b0e18e45e8a9c88487660bdf90b",
+          "merkle_root": "0x692527860aea185da79b1af4af5f6e623f8a1c674c6959d95d52418f0cfae2c5",
+          "tx_hash": "d4fc5d2cc71392773c904a2f9e6dcb5ee8bb4f152aa9046032a214b44ee130f0",
+          "unit": "experiments/bollinger_XLM"
+        },
+        {
+          "block_number": 163,
+          "experiment_id": "0x1dd5fcd28bfaa22b5b221dd65153d69fb657c7a8e795f154226f59c56e64de6d",
+          "label": "20261103T175735Z_a1514b7d/bollinger_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0x69139e604f5a3a6b7f5064055384d0c3e92b5934925f65b533e7b3a4f468caea",
+          "merkle_root": "0x1fc54bdd19d34646f81797b83e3c68f5a1137880b940f028509ee9ecd7af5a0a",
+          "tx_hash": "2181099f284ecc9014fee3a2e21151170311c5bee6f5e15ec887e31772ebf4ec",
+          "unit": "experiments/bollinger_XRP"
+        },
+        {
+          "block_number": 198,
+          "experiment_id": "0x2dc3374468349e76a7a4378fddc56dcdc197482c52bc4381d8fc9e457682f46e",
+          "label": "20261103T175735Z_a1514b7d/ema_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x6f55fdbcf3e9f14f85223211f8791b5cc432187f870beb411b0a95890254f0db",
+          "merkle_root": "0x9c13664348fd64533c73545bfe53356f3a6dc4ae38f13a89b32d7a8bda8ebed3",
+          "tx_hash": "0170398eb7a8553acef40d1dbe4bc6441f2aac44baf2e0713247f7eff6e14f9f",
+          "unit": "experiments/ema_ADA"
+        },
+        {
+          "block_number": 194,
+          "experiment_id": "0x45822ab5524ae07ce8c1deffc241f2f0657989da24a157e34d8760241f301306",
+          "label": "20261103T175735Z_a1514b7d/ema_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0xaf393aa784430f08e231cb7d293c4c896f5ecdb56e7d465c1774d8eec77527c8",
+          "merkle_root": "0x89073b9263d6ec6d5c6a91e6f9ebbda6960984e883f2a3715219865db532e14a",
+          "tx_hash": "d806b39de50bbdd94e88d156a5a0c4f92a70f508de9f006580b3b8ab24cc3d6b",
+          "unit": "experiments/ema_BNB"
+        },
+        {
+          "block_number": 192,
+          "experiment_id": "0x976020d776358c6b2b4778289d95a0ffa5c8fde4a52a8189b767e50d82daf322",
+          "label": "20261103T175735Z_a1514b7d/ema_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x7917257ba2d551522aaad9b1224f1a4946c5064594ce522b25ffadf0987e0d84",
+          "merkle_root": "0x52c33ee13181182751631e5a8dd4e02395741e975726993f169eada2855f1d25",
+          "tx_hash": "2628da2f4c90c185007d7160f985774263cf2044568afb096856aaaf4362eb6e",
+          "unit": "experiments/ema_BTC"
+        },
+        {
+          "block_number": 200,
+          "experiment_id": "0x21c228a69cd5468da93ad5be3d2e76f45de667ec5fb95f021b79ec8d43f4b7f5",
+          "label": "20261103T175735Z_a1514b7d/ema_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0x74de86df9fe9a37bc29d9e0639598258550850e83e2694c663be6198f12cbcc0",
+          "merkle_root": "0x483775b1cb21a71589c7926f49e0b73d0f638bd396f5893efd289fd9e1ea440b",
+          "tx_hash": "9a9dab1e076b10785b6b0f9ade69657c9241a4cbf27fcfa51f2e692f0ff49038",
+          "unit": "experiments/ema_EOS"
+        },
+        {
+          "block_number": 193,
+          "experiment_id": "0x2c2025de1b4a865549fbd648bb6dfb2641c03121ff6e0cab683c65535e1b5c98",
+          "label": "20261103T175735Z_a1514b7d/ema_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe294070cb43c520393e770d72948e7bce83c5f70723fc638cba2e2e416560c51",
+          "merkle_root": "0xb95059bef9366fd6bfdc218617a376fab1f4c2f763773f566bac04e0683bd0e2",
+          "tx_hash": "99de9a807f5b2bb3240471638bc5f6d5b1910c3385084479ef03bd34a1fe1d4d",
+          "unit": "experiments/ema_ETH"
+        },
+        {
+          "block_number": 195,
+          "experiment_id": "0x2f91cf079a0cc19bade0f5277327e5e54a05e61f43a5f894760629a593a9a065",
+          "label": "20261103T175735Z_a1514b7d/ema_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x95567df825c76c3991bb0ac18f4a9442782663e91e39c1fd25c69575e2c365fa",
+          "merkle_root": "0x1ef4592a523bf7216b97ac3285783fd53955a6339564da2b307eca003b2b05e3",
+          "tx_hash": "1fbf53fb0c80df762ea8175e7fae82ba2928274abcf8cb0c05e85f9f9587675e",
+          "unit": "experiments/ema_LTC"
+        },
+        {
+          "block_number": 196,
+          "experiment_id": "0xdebc0c39976e17e96bf689b8600ad38c29ea89322bd0412cc05db5541541765b",
+          "label": "20261103T175735Z_a1514b7d/ema_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0x1539246a327fcb6cedb170884d314afa77dba6e064bc491360e30416ebcbf61b",
+          "merkle_root": "0xcffc6008a45b81d825d6e87412f3d114abe34f44ded980ef98e1c67b8fba7fb2",
+          "tx_hash": "6f640de1bd10f3535e183ba8d68dc2d7dbd93f42c7389ef59c130b0109dddc09",
+          "unit": "experiments/ema_NEO"
+        },
+        {
+          "block_number": 197,
+          "experiment_id": "0x13a55ffbb919be3efbe7d7339bd0b0d820dd4997b0934bc000c49c7e1619780d",
+          "label": "20261103T175735Z_a1514b7d/ema_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xf3f9aa1302d130fe367e6a5a756079d2089fe887a582268cd38d860169ae6711",
+          "merkle_root": "0x8a2ec4182071969e4810731a1b14a986027bf79eebd86a35dae9d796d0c63412",
+          "tx_hash": "d28d8d914516391e042951cfefc9d28da95a40d5383869d772de770b88391199",
+          "unit": "experiments/ema_QTUM"
+        },
+        {
+          "block_number": 202,
+          "experiment_id": "0x302494f4033fce4f37fa791621e03ebcbd5cea6f6bf637d04e37b5b320639fb3",
+          "label": "20261103T175735Z_a1514b7d/ema_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0x2b60156443126c145fe622e21ee2ee63ec3c8c9ec6b276213d2520bed707013d",
+          "merkle_root": "0x58958b7ab9b6fa111d0f541c9940c3e4aa85aa4cb5e313d6de7a7e3dd5eb09e9",
+          "tx_hash": "2190e7d266eea99718d25a9f17bfe12ee58ca80db4187ad54c6035097f6a317b",
+          "unit": "experiments/ema_TRX"
+        },
+        {
+          "block_number": 203,
+          "experiment_id": "0x40838c7d75a35e99565dd92c44ce954d1af67f1cce5716d315f45315edcd9e46",
+          "label": "20261103T175735Z_a1514b7d/ema_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0xbf196d9bef861bfb165668c9b1ffdf9c27a4fe126c7d9d0da5237f91c4fd7e51",
+          "merkle_root": "0x80040ba0c6bbd951ea9063467c0907689f45218dba165a133eac9844870326db",
+          "tx_hash": "64e7d9156cb5859ef34b61d6bd04a33377e7d32e7a6f7020829577b615b2194a",
+          "unit": "experiments/ema_VET"
+        },
+        {
+          "block_number": 201,
+          "experiment_id": "0x73a9046063041bf44814d53dd26383097c65a94ea80067c0a17655e3a4a77e69",
+          "label": "20261103T175735Z_a1514b7d/ema_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x67fd653c8aa1ca225ac707b2cff6d56d63c2abc8b1f03c083e771f44590da9a7",
+          "merkle_root": "0x155ba1eb7a7b9dd4003c47a5ccf1873c85dd99b3d1c0dd767226e568488d5491",
+          "tx_hash": "5794b10246f06246c275a7cb8c07e92302cc1ce39b04cee1120dc2384dc18735",
+          "unit": "experiments/ema_XLM"
+        },
+        {
+          "block_number": 199,
+          "experiment_id": "0x33577f2c09567723c3789ce273eddc7d3e9772e859c4715d0e4604c36d6224d4",
+          "label": "20261103T175735Z_a1514b7d/ema_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0xa66c86966c5fcf827b599f49b503c561147ee0447e86c35642fd99f9fb33f881",
+          "merkle_root": "0xdcd4dc8d9555966a97f4d56c09f89c75dc3e6bf9d6d7198ead374153cc550130",
+          "tx_hash": "f973231468ae6c06e346b2773a406dc798fec258942940d1dd6437c9ec73646d",
+          "unit": "experiments/ema_XRP"
+        },
+        {
+          "block_number": 174,
+          "experiment_id": "0x4e28a1a5da470500519ca2cc7581afe784fadc57693d846adfbc87423d0e39e2",
+          "label": "20261103T175735Z_a1514b7d/macd_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x7e1420f25ecc55a643005b6a991d522aa8189cb5397cfdcbafe3ef040b5ff962",
+          "merkle_root": "0x3dceb94bced0bd306d696bab871aa751f2c9dd4327326f517bcb0d9660abc7ce",
+          "tx_hash": "8c22056f45b47e0811f5bd28a31849efb41521d362d5afe39ce49e7736ca68c1",
+          "unit": "experiments/macd_ADA"
+        },
+        {
+          "block_number": 170,
+          "experiment_id": "0x2bdf98754716c7e51623fa314591fbeeceefb8f6902c3bb29d5bbf8c81094a67",
+          "label": "20261103T175735Z_a1514b7d/macd_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0x6e9120f42843282ebc1ced0cc87b86367214bc3698c8466aafdc3bdaa4baeb9b",
+          "merkle_root": "0x80efc8f596559d6cc83033c26504d2db8f71cf221623f5f3190813f3e6c0110d",
+          "tx_hash": "2792b9dc935853be9b362a063000b95ebad31ec347f8b7766db1e25b2ec5ac4c",
+          "unit": "experiments/macd_BNB"
+        },
+        {
+          "block_number": 168,
+          "experiment_id": "0x3a3107f9d2d6f698f80afa6b5bab0c343ed91361f8a33cc840b5fd58e102a1fd",
+          "label": "20261103T175735Z_a1514b7d/macd_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x4318b03cf7be8e1ccf0d74201d336b047e5c8a3812633bc89f8982c8debf5161",
+          "merkle_root": "0x8b93174bb0d54063b445ed1d5bc0e26fb0733186869bfd6c807ab7e0e90e05cf",
+          "tx_hash": "30442e2de02b088384b0100da75c1f90eb4270d48c009bb90bc5dde66b2f52d6",
+          "unit": "experiments/macd_BTC"
+        },
+        {
+          "block_number": 176,
+          "experiment_id": "0x07c990c01cb7f98181f2f65aaddaa22196efe0b87e62596947c19e2a51949b2b",
+          "label": "20261103T175735Z_a1514b7d/macd_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb32b672a435130463c750d826c54f3f95ee9cfc375bb36f06c73bf3a793226fa",
+          "merkle_root": "0x7f8046967133153d41f70b07bf98f0e145377fa4dab94188b8396e4b8cb2c21b",
+          "tx_hash": "849c37cc6b79cac97df7fa613e66e03e696da21275944dd1b7db58f7076f5594",
+          "unit": "experiments/macd_EOS"
+        },
+        {
+          "block_number": 169,
+          "experiment_id": "0x3f779c02e899b52e5b503a92e74ab9cac06cf1398a28bed1c2434bbc51709b3f",
+          "label": "20261103T175735Z_a1514b7d/macd_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x3c4ce8bed1bace27721323a740f271774f359ac2ceed325cfccfa2b3f0cdc70b",
+          "merkle_root": "0x46b4da1121b6ac50d3e967da03304c7ea17d9ea40f82bfc4a82dacd7ad6144b8",
+          "tx_hash": "57b19cb54296ed7eaa9c20d06c8cd39dd647298153739cece34b72e7a995a66d",
+          "unit": "experiments/macd_ETH"
+        },
+        {
+          "block_number": 171,
+          "experiment_id": "0xa8732416f5b5be1f059fcc67e645ead63c4ec32a64fef61f7aa03b8f618c4862",
+          "label": "20261103T175735Z_a1514b7d/macd_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x1021354b6190a06cf741e936f7972f46aa6a2805f979987b3dbb5a1cd8964a78",
+          "merkle_root": "0xb5d720137e1b1b19a0703b806afefb5759d169273a5403d3ee54c5409f3d8eda",
+          "tx_hash": "48db7272840afc92d34cf722ecef011b5196a0c2bd475ba7bd4ed80c69994e1b",
+          "unit": "experiments/macd_LTC"
+        },
+        {
+          "block_number": 172,
+          "experiment_id": "0x9bf48bae66333a46b9f4600b011b328fd809b7428765b887e26729760531dfc1",
+          "label": "20261103T175735Z_a1514b7d/macd_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe7c157ce956243d8f096c35c3fcc9e0cc1a19c19c980942f63893d154b4ea3e0",
+          "merkle_root": "0xae35a980747d659c8cd7a621f8a56309d636f49713e3519e7af10414f9c9b605",
+          "tx_hash": "0b0f9a3899b5682129d216c1c1cfcfce8f4c788e414b275d7aee77ed254b03e0",
+          "unit": "experiments/macd_NEO"
+        },
+        {
+          "block_number": 173,
+          "experiment_id": "0x9fe187a627da89dc1f62c10be9b44cf7929493ed7cc3585a748b9814b6cae7a6",
+          "label": "20261103T175735Z_a1514b7d/macd_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb9609fa03435aae04a1a0f2e15f338a1785ce54737e9bfb48bda318859905a23",
+          "merkle_root": "0x74cebd2bd8e6276123b06c0d6b3c855c8f5cd56196f83a3c20511a7a7efd3551",
+          "tx_hash": "6e94d1420f8f20555a9575e45f1c67913ceb25506cfc7df39d49246cb23efc73",
+          "unit": "experiments/macd_QTUM"
+        },
+        {
+          "block_number": 178,
+          "experiment_id": "0x42f8c0d6307e5d907cab321088cd5c594183de01471d3d9f053bc319b9a06e8b",
+          "label": "20261103T175735Z_a1514b7d/macd_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0xeaaf5f884aedf5e1d3deb958e54a3a4182163376740b0cbb99c44b4565a641c4",
+          "merkle_root": "0xa6a584660a29a193042bb8780eafd0566554df49178506c63bed6845dbab6355",
+          "tx_hash": "b5e645d1de30d5bacfa5455702bfdebeb64db64193deb07bc626bdaf7909bb3a",
+          "unit": "experiments/macd_TRX"
+        },
+        {
+          "block_number": 179,
+          "experiment_id": "0xc710304af2c845fbcde3d4b06e0aa16ba963d54f9cfef8d0b2649cf19834555d",
+          "label": "20261103T175735Z_a1514b7d/macd_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x7c1bfe375015e3e882a0edbb7a1311e511a11e2f939927cd0f2fb364388172b3",
+          "merkle_root": "0xbe2bea23fd5583d8bde853aae44d16a2dd451d36714a461ebe6f359d240e6393",
+          "tx_hash": "906b349584ccb0bc840ae6a47892c686f3207da218cef9513df634be766fa2c8",
+          "unit": "experiments/macd_VET"
+        },
+        {
+          "block_number": 177,
+          "experiment_id": "0x33b7143a4decb8ffdb97b0be3c3c83ece95210b2d2eb4472a5a2e2abc3b51bcb",
+          "label": "20261103T175735Z_a1514b7d/macd_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xf80248582df672640ec3268281701a6d9edc810340eacea4599f77f9c9414033",
+          "merkle_root": "0x24372016d6ecc1f4ee42bbfcc40e988b7f67e6a5f79d2e8a496740b81c069c23",
+          "tx_hash": "b91f5d21b42b8e44b37a4b1584820dd9445c6447a62d11df825de4d803c6ec5a",
+          "unit": "experiments/macd_XLM"
+        },
+        {
+          "block_number": 175,
+          "experiment_id": "0x081668444feb5643224599ab62507a24e913e7e2dd849c1bca13c0beb2c5f7a1",
+          "label": "20261103T175735Z_a1514b7d/macd_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0x097ff9c0f88013c66727fa5b22ba586c4f24c11aacd212b9f8362206a91f0399",
+          "merkle_root": "0x8f304e969fba48f4531bec2d36fde8f88d1a7749e9034f0a5c6bad8731eb3b9c",
+          "tx_hash": "80e8d949fa6d0e7ee6e2352020ba169bde0df7cbf2616bb211eddb2ca238f822",
+          "unit": "experiments/macd_XRP"
+        },
+        {
+          "block_number": 186,
+          "experiment_id": "0xc7807c70d723ed6bf579b0dcf3a8f8cfb29ffb0ea229ddff2248577353a0a4c8",
+          "label": "20261103T175735Z_a1514b7d/tsmom_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x03d8a7d2ed194264eee4fa7d2694e645be9a5f77e38c4110c123b988e7cbb072",
+          "merkle_root": "0x67aec71562fdccef5f7a006602203a21dec1a1787ce1d28a75deb44b5c1fc67e",
+          "tx_hash": "e0279062b3e9dbf99fd7326909de865f1b8e98d6e58a893707379e13f662e46f",
+          "unit": "experiments/tsmom_ADA"
+        },
+        {
+          "block_number": 182,
+          "experiment_id": "0x5722d98903b6917d3b172e6b801ecec92773d3585b7469eeb09c04152ade98d1",
+          "label": "20261103T175735Z_a1514b7d/tsmom_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0x674dc3b0c869ccc298133cfaa0369e1c896246855f584655f43d216bb149c170",
+          "merkle_root": "0x5245bb58e39890cdced5330e43e238353fc207704d2e98fbb28a5cc114170cf5",
+          "tx_hash": "d62444274bacc6c8cf70a72be807e48c53879ba9d8244ec968d8f5e3ab772bae",
+          "unit": "experiments/tsmom_BNB"
+        },
+        {
+          "block_number": 180,
+          "experiment_id": "0xb8b49495585968929c6f64fd064a26df080cc8f4b7dd690487cf40f5c1b8cff5",
+          "label": "20261103T175735Z_a1514b7d/tsmom_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x333cb2a7dec8172bf7fab202590f78b47874a9be9bcaae53d8f5f515690784de",
+          "merkle_root": "0x15b26915b29a54fddf2b55b73eb571eb1e0e5dd00a44bed009fe5e6b1a59d8bd",
+          "tx_hash": "483b42cef8d41ed0109f4f40e379c86cf5bde0f5b14cbd4b25f5c56f010f4e23",
+          "unit": "experiments/tsmom_BTC"
+        },
+        {
+          "block_number": 188,
+          "experiment_id": "0xe5e967c1e86bd61ec241f40abc5d2786bd70701827c3d85dd298f31abdffd46a",
+          "label": "20261103T175735Z_a1514b7d/tsmom_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0xce80ff81031f853d1baa834f632627e106aa56598d0780c8e8736da186c055ce",
+          "merkle_root": "0x45f65cb25d93ba86c9b59a1766689639b86a86cae9aa0bba0ff6e9f9c1b7f71e",
+          "tx_hash": "3a73dc5427da32015fba2b2eac95944bfceab20531d444ceeb443f9e33f42917",
+          "unit": "experiments/tsmom_EOS"
+        },
+        {
+          "block_number": 181,
+          "experiment_id": "0xfa60911cf8ed7eb16bfb6dd6e6da977e24d3881c8e4b024abe3136c1cbad07fd",
+          "label": "20261103T175735Z_a1514b7d/tsmom_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x5dd82437827856859934b16d097e7085f334e6ee92eaa80194a8f5b5db8a8a1c",
+          "merkle_root": "0x8f2cb4068e65cdaa74cebd5a5ce1cce6142eb3da4997dbc15bdde12bc6875911",
+          "tx_hash": "4992feec9bfd9b3f74e98d6baebbce786aa665d9985beec5c98ba8d689c07361",
+          "unit": "experiments/tsmom_ETH"
+        },
+        {
+          "block_number": 183,
+          "experiment_id": "0x289608498de7cc8e652a9b743f812b689a872093787ebb7b8dd0129338315e14",
+          "label": "20261103T175735Z_a1514b7d/tsmom_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe6f834f6538e90ef40cc5dbc76cca07bf2ff02637d1a56e5de545eef6eda8f80",
+          "merkle_root": "0xd7afaa4854b9f4df1425204c310600ef42635655c746b3407875433dd35a2a68",
+          "tx_hash": "27d82b7f596413b82dc7980e6b969f5931d1aeaeb2c45ba14b8b4a8f2c8b247b",
+          "unit": "experiments/tsmom_LTC"
+        },
+        {
+          "block_number": 184,
+          "experiment_id": "0xf6142d876b6059a3428f57c10b516ae7f6425f54d6d1c0e2a06e9856f03acfde",
+          "label": "20261103T175735Z_a1514b7d/tsmom_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0xdbbf46c8518e8f41214287947ce9b75ef30ef94b2e3a7308a267c0f0fa0c616d",
+          "merkle_root": "0x7ff142d7e59707b1f93a341396af1764219cd6ab4e2658a2e87fb75b2cbf8ce9",
+          "tx_hash": "12c0b4651917de2879d575759aa7b11ef08d93e61beea9390987336495e4e355",
+          "unit": "experiments/tsmom_NEO"
+        },
+        {
+          "block_number": 185,
+          "experiment_id": "0x680cbc2bad0db6409c66b26767b43a5a377c4b59b348c974387d00b7c9bcfbaa",
+          "label": "20261103T175735Z_a1514b7d/tsmom_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xbed8d1ffae02cc8923df2f925a0ca244326b413d5cfb918c62cfb8c0fb6c0b6c",
+          "merkle_root": "0x76d4e788dd74d7150ae501746a60c12137feef005376ee6dc4e3961c14156eb2",
+          "tx_hash": "895b52e811f9a205d354eadc5f24ddf08b2ce3771fbce4448b238f605ef6e9e6",
+          "unit": "experiments/tsmom_QTUM"
+        },
+        {
+          "block_number": 190,
+          "experiment_id": "0xbba504dcea83da12a0e6b42a0f1de155f1f38ee5861342e113914edcb702f7ac",
+          "label": "20261103T175735Z_a1514b7d/tsmom_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0xfb0003776d48ea20e5a8a6d2b6fb46c041df54bc5ac0541aa874ead868464eda",
+          "merkle_root": "0x18316b93596dd291a35bbfb9aeeaa7d26baa64e49bc0d7848d8bb69521ffc399",
+          "tx_hash": "6927329f7f6df78ea95cda6bf0c692c7fd42a4cffeeef071985b46bf7e245295",
+          "unit": "experiments/tsmom_TRX"
+        },
+        {
+          "block_number": 191,
+          "experiment_id": "0xf07a3420dcccb4d6c5585b055605f1d88f7e419831456bc14522b152c949132e",
+          "label": "20261103T175735Z_a1514b7d/tsmom_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x70fcfc8cc742ffae1e00dca8c27f11c7d936759dfcd2ab2fd08d4fb30a871ee1",
+          "merkle_root": "0x5fc6fd8069385ccc0e7314eb6afd063aaedb680a3ab69f0d7945a085aebe3aa3",
+          "tx_hash": "acb34d1efbad6403cb1a7aac0a2b11eec922d0fc2a8047cf48abc4faceb6ecc1",
+          "unit": "experiments/tsmom_VET"
+        },
+        {
+          "block_number": 189,
+          "experiment_id": "0xb230f51de6c30c0714b06498bdbd5b2d47690189df8298cdfeafaf4240494878",
+          "label": "20261103T175735Z_a1514b7d/tsmom_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x0cf9e8643276806f237e0f584ed99720cff635ed2fa7bf64bbda86884912da85",
+          "merkle_root": "0x7ef3d7e7f849b383ea2c6c3a22417f1c67fba2ccc4cb484a8d226dbaba72f852",
+          "tx_hash": "70fef233b158c5e2f4484a4ea508789ac0cffc12d3b134eb3c1eb528fdf35345",
+          "unit": "experiments/tsmom_XLM"
+        },
+        {
+          "block_number": 187,
+          "experiment_id": "0xaaedfeeb4ca0c7a72c4936501228cf9c86c2c3ebf2e4bb442db1d13be178a2fd",
+          "label": "20261103T175735Z_a1514b7d/tsmom_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0x9a3c8f127147e3252a9069a588de13ee181c5f477bef7b65e642f5dc2378314d",
+          "merkle_root": "0x1d2e6782a5850f66416a84b2b2a2ba29d552b3ca6df6e86a82f2de2d61bcfb0a",
+          "tx_hash": "4502b91a7b00f565224876f02679e76dc3fb407f53ba1e7fd8dba76689728c6a",
+          "unit": "experiments/tsmom_XRP"
+        }
+      ],
+      "campaign_id": "20261103T175735Z_a1514b7d",
+      "config_fingerprint": "a1514b7d1bc3a470785c41a5daa82ffb8e80b24ff24ae4ac6caafc05e1f0f8eb",
+      "experiment_name": "revision_cost_010",
+      "git_commit": "94f5a40ff82162044eb7463cd22d8a391be23807"
+    },
+    {
+      "anchored_units": [
+        {
+          "block_number": 253,
+          "experiment_id": "0x119c41064796ecd465bd60a57c0f64d9e4bc3b6b6646063c8395010b66ed5249",
+          "label": "20261103T175745Z_5a514448/campaign",
+          "leaf_count": 52,
+          "manifest_sha256": "0xbfd55fd3f0f29e43d60f880d31165f98614bab8ad6ad794a99eeb7f3f1c23981",
+          "merkle_root": "0x4b4c5513e35b53103d0c13766d746be2d8c8b6a25df5e506b20157c6505c6f2b",
+          "tx_hash": "506c751a2ad1ee040b39429373b899ee177eccf8647ac451401fa9582e80be74",
+          "unit": "campaign_audit"
+        },
+        {
+          "block_number": 106,
+          "experiment_id": "0x28e474e401d7d9f84e09691ae622ad88b7a057b1a509abc50b9363ce8115cd87",
+          "label": "20261103T175745Z_5a514448/plan",
+          "leaf_count": 3,
+          "manifest_sha256": "0x082be69695553897c52a3c7df41ddfc2e240237355423ba387a7a3b645b7ec9c",
+          "merkle_root": "0xd9e06d402eb4e900efd7ce7511deed1f75675996204018000736de6deb155dda",
+          "tx_hash": "3674f6e607b106063575aeede01dcdd163e551ba66f52de8a43aa75bc09704c3",
+          "unit": "campaign_plan"
+        },
+        {
+          "block_number": 211,
+          "experiment_id": "0x0ff78c388fff123757beeac8ec091fa76ef92c175dc553a884a4a4b009488629",
+          "label": "20261103T175745Z_5a514448/bollinger_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x40279b5ca4dd70913af584c2ffd2b3916a863b8f13f6e8025427f05f7e7f3843",
+          "merkle_root": "0x736ba40350fb19c9911f620fbe6c9612cf56e7619901006ef2588f1027b58d0d",
+          "tx_hash": "f52dc503dc33d6e1a5d85857c7568a0194e215251c11c65a19ba3006511d0d63",
+          "unit": "experiments/bollinger_ADA"
+        },
+        {
+          "block_number": 207,
+          "experiment_id": "0x8e4d1560f55d5a629dcaaebf86a1c78f5341d8a2e73b00e28919847684e92b07",
+          "label": "20261103T175745Z_5a514448/bollinger_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd38e87cded9c9507861cde18c9245b27de6e226d962cd1eca5b82b1e731401f0",
+          "merkle_root": "0xdbb0201cc731bcc473b5cc0569a7d04ebea57c8406eab75edcc6c32b5892e014",
+          "tx_hash": "b9d05fcee8d45f25dd825c850951adb844cd5c285c27ff2f68da5968400f2c01",
+          "unit": "experiments/bollinger_BNB"
+        },
+        {
+          "block_number": 205,
+          "experiment_id": "0xc9b144cafe1a08f21e84ae0249364cc36d9ab3011ac782a0095dc424c10ca0ab",
+          "label": "20261103T175745Z_5a514448/bollinger_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xda946386873e3676a72f7b9dbe0a6974d049a82a3e9a979d7546cb5fc4971dd7",
+          "merkle_root": "0xf79cbcd43eae3532e01e533686857577ed03b649b2a092445af2c512e7a02544",
+          "tx_hash": "6bf23259b120cc021a94f7057606f6e509d3177afaed19b3bdf1401e2e384abc",
+          "unit": "experiments/bollinger_BTC"
+        },
+        {
+          "block_number": 213,
+          "experiment_id": "0x457aa8650060d867e567d2ea4a25b2aceb5eee0349312ff678952728f5568a76",
+          "label": "20261103T175745Z_5a514448/bollinger_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0x5a6589ad982d838b032ef7d0e8dd19acb0a6788e44f0686cf09f8c4ac4b5714e",
+          "merkle_root": "0x089c3532e337d228ce2e4aa5bdc40231671a4c54ec9bf3652ff1e562dfe7f830",
+          "tx_hash": "45a84a6bb058ff69e9b3ee32649f3e763068fad865e86261f4feab8dbffc70f1",
+          "unit": "experiments/bollinger_EOS"
+        },
+        {
+          "block_number": 206,
+          "experiment_id": "0x9dafe084b2babed9ee8fb2358e49a3e14f15bdd9010ede056c5ea91684a66cc2",
+          "label": "20261103T175745Z_5a514448/bollinger_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb931ec4efe2253d6747524486a4f40326c14a65685499d494ce8d65d4218f7fa",
+          "merkle_root": "0xe03d4330d7bdb58f415b891e09ff5c5e3801d1bfc77c0d90fcde3ee157a22bdc",
+          "tx_hash": "f965eb8b6e979018235006c621d85989389c8bb67ad82920eb4650f98be97032",
+          "unit": "experiments/bollinger_ETH"
+        },
+        {
+          "block_number": 208,
+          "experiment_id": "0xdbb9a8f68642591deb1725fbc67f9e4db0d274bc129e6c5635229f8721e93cb9",
+          "label": "20261103T175745Z_5a514448/bollinger_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x3704b6a3747cbe30e1cfeeeb4e6b390a223790c5de5aaee9fc77d39aef6b8096",
+          "merkle_root": "0x35755fa1d3a5eaa90b544b5b9ecb8780b2a6f6d28a018db4cd7404c2d9d6754a",
+          "tx_hash": "0b05fa3ca936dca1c38ee1dbbd4d0f157dfbb4ddc2db1f2a653a1e0b20ac8252",
+          "unit": "experiments/bollinger_LTC"
+        },
+        {
+          "block_number": 209,
+          "experiment_id": "0xa8b70f7d4f9bf56bdecf05737751bf1cc7468a612d74df8d46870ffc94e7dede",
+          "label": "20261103T175745Z_5a514448/bollinger_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0x8a75791a206346ad4be00b73243f9f65b7452a4e7c459e1586bcdab17a7e1727",
+          "merkle_root": "0xcc818575c3775acc6346387ea4d9fbe728dcae528765e71d75bab3295c61d543",
+          "tx_hash": "00aa9500d465f91518e5413be04f8e556ffc6e382c2cc61e2201bd7de5565c21",
+          "unit": "experiments/bollinger_NEO"
+        },
+        {
+          "block_number": 210,
+          "experiment_id": "0xbb6245bd3d4f79fb5ee143b19019bd9928ac96c5deb3feec36180e0ff519b0c1",
+          "label": "20261103T175745Z_5a514448/bollinger_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe96ae037b7081de3ece502287890c9daf95672f5e58fbe5a36ad54c9b973517b",
+          "merkle_root": "0xbb255350106638ba4b5038bb540dd7142284321db3290e9591e23bb4e0bff78d",
+          "tx_hash": "ebeab41fed568430251d4e4ab58af2c28ef84912ffc956db134d69e7fcf894f5",
+          "unit": "experiments/bollinger_QTUM"
+        },
+        {
+          "block_number": 215,
+          "experiment_id": "0x3bf75a6898d5989e3883a52a0a8c80577cf8dbfeab9489d89ade863bb104723e",
+          "label": "20261103T175745Z_5a514448/bollinger_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0x3762fd30cc7373e1f31a6936c943038112755e18225a098b891c304ea1165b55",
+          "merkle_root": "0x4fa4a09eb1ace209dfb84a8b418fc4ebd91692769d21628196abdcd873aac801",
+          "tx_hash": "bb68dfcd4b4a3bd44e2f5c23fcda27502a519c6926fdbab8327d81e1a57e0e34",
+          "unit": "experiments/bollinger_TRX"
+        },
+        {
+          "block_number": 216,
+          "experiment_id": "0x3e4d3a6907a6d4c166c9d1be815fa796b8d1133541fe287baa3d1b5e4fa171b0",
+          "label": "20261103T175745Z_5a514448/bollinger_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x01aab91993ea25e15082bac96ef692c0d14dfc7a1d5ca9237fead34d7afd74f6",
+          "merkle_root": "0x2655a52d8586779e208faadf4e928607dfacfa3fdcf51759e4da14db3e193e08",
+          "tx_hash": "a23772cca0a9017e82fb33f9569d2d4644c4bb8d4c360a21abca6ec91a80f899",
+          "unit": "experiments/bollinger_VET"
+        },
+        {
+          "block_number": 214,
+          "experiment_id": "0x0d38b4f2b75c6251aba591bae10516fb91fda2656a9512d432b64753bed1882c",
+          "label": "20261103T175745Z_5a514448/bollinger_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x8c1f08f7bee4c01a1f0a432e68d80bf8ef789586fa7b1b1c95c123a47c9ad7f2",
+          "merkle_root": "0x9aae4a34894ad4ada62d7ac29b4627238cd3fd56c2c7228e1be4c5fa26034917",
+          "tx_hash": "9ea80f101422ea1c911f725703d6e12cce4c5c95fa6b654e2afd940769775f15",
+          "unit": "experiments/bollinger_XLM"
+        },
+        {
+          "block_number": 212,
+          "experiment_id": "0x8db046aa6822cb0e795b4b6267061940cbc01482c2ddb3269c843848a0f3fe2a",
+          "label": "20261103T175745Z_5a514448/bollinger_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0x3bb899b45fae46206cc853b7d89ee1b2a3139dc406dd4dc16b80d777f4198bbc",
+          "merkle_root": "0xd0e9c502220a8da6d96929846821ad3cd01a3cdc613dafdf6e80401134d0a6c1",
+          "tx_hash": "1b50092ad8fd8c6ea8c7d4a716ec6a9fc422215af3d1adff82c733702c46aabd",
+          "unit": "experiments/bollinger_XRP"
+        },
+        {
+          "block_number": 247,
+          "experiment_id": "0x2513fc8146a8380aa3ea28632dfe1a2f11e8b95c9affa92e1e720ae2d99505b9",
+          "label": "20261103T175745Z_5a514448/ema_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x3adb52b62cfad889c069703d81bd6e9b543f98badd6f8c5e91f61b3e6b21f463",
+          "merkle_root": "0x836c37da440b1dc83dc1f515b5c511a8cba1a210b3dfc5bbcd8702b0b4c6c1e8",
+          "tx_hash": "53ed4e162d1e57919aae57d305218dd954f0d6730cdc1cf1360ef39246042ea1",
+          "unit": "experiments/ema_ADA"
+        },
+        {
+          "block_number": 243,
+          "experiment_id": "0x34e3f4e23e2b8c3a671535f438959c5aaf0da3957fd43c933d0868572b20cef7",
+          "label": "20261103T175745Z_5a514448/ema_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe2f1596d22750cbf71b8980c217418128282333d19bba78b2c0567bf0d713916",
+          "merkle_root": "0x906053cfe19e391f3c1d550513f53ff20cc49645fc8b3600a7e4e123147f704f",
+          "tx_hash": "c14f72dae6e8da8af27c5f809128994a2e265be3de9703af0cec9036e9638225",
+          "unit": "experiments/ema_BNB"
+        },
+        {
+          "block_number": 241,
+          "experiment_id": "0x4ad62c92b39a916dbde49f4351acda11736fb812ad6a6ccab61c18ad239e5df6",
+          "label": "20261103T175745Z_5a514448/ema_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x4d458b9dd74be64aba5f2a65033244287f6d97192f12faf4c5a464744cfc548b",
+          "merkle_root": "0x0d847aae6c833678de122c7e331ac7fcd295149aab2cb72846d0bc886cec2907",
+          "tx_hash": "45e1b71ba0e21ff1c0ab9548d1de51f4522520ec774aad7ebfee446e5f982015",
+          "unit": "experiments/ema_BTC"
+        },
+        {
+          "block_number": 249,
+          "experiment_id": "0x874c80af1eb715a187be6a5a7b9331378e2dcdf3d574ca83393569c6529b0a70",
+          "label": "20261103T175745Z_5a514448/ema_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0x4c0d69fd7fe5cc14934c780d6e88777c36dcf705ba1e4c67edec00614359029f",
+          "merkle_root": "0x4c43bd646f802434c27bf8af4ce3c12fc13cb97f946ea0ac4f8390461602aa5b",
+          "tx_hash": "10cdcb7ecc7f03e90c20ef7833b9d1a40d40d33c3f99afc61f85bd02e5e14747",
+          "unit": "experiments/ema_EOS"
+        },
+        {
+          "block_number": 242,
+          "experiment_id": "0x9a9c3ec739eda5068b3dc9c69394cbe51bda3b298eee870d1759f3bdede4ec06",
+          "label": "20261103T175745Z_5a514448/ema_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x3cd657e7cc9e3662f95ce44010e70396f8420c72542298d2aef30f5f8de4ee01",
+          "merkle_root": "0x7302b00bf4dc087623c2b4aa9d2068024d5091b637911e3e1be5c0f1195c2fe5",
+          "tx_hash": "4fb4b565dc57f0bb4df09fa61f88750fec1b38e0180baf0d96b2b6eb62c8bee8",
+          "unit": "experiments/ema_ETH"
+        },
+        {
+          "block_number": 244,
+          "experiment_id": "0x547baf91086338382af24e8f7dab62c0806ec546ec52bfb17cc1514e1b3607db",
+          "label": "20261103T175745Z_5a514448/ema_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x3b1808162db345dd482eaeaf6954b9d0661c6b16af3757bdd37569a6c60fdeaa",
+          "merkle_root": "0xba70bc286c812988e2ef4ed5c0f5fed082861fc4256f22f34c8f9a24d847f362",
+          "tx_hash": "78b154cdbd1bc2cc43091b93a2249b621db5828336391d59a0b0f28b4dc5e780",
+          "unit": "experiments/ema_LTC"
+        },
+        {
+          "block_number": 245,
+          "experiment_id": "0x26c70621dd407c725cdbd5018899e1ce107ba1daa8a98be016e5ec6f02046a94",
+          "label": "20261103T175745Z_5a514448/ema_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc44ca4199b63859740f8e68423da5caf3196bab160f4c7bcecab3868e2402457",
+          "merkle_root": "0x73aeeaec6d13f9eb647a85b79380d61a0dba5a14b2f80795d4a7589a2ec677bf",
+          "tx_hash": "3c4361f497273a64350693d022c5a99b7abf831ba6228b085bc812fefd4920a8",
+          "unit": "experiments/ema_NEO"
+        },
+        {
+          "block_number": 246,
+          "experiment_id": "0xcb48b0cfd0cd9bb80debe0f4d4aa073d2544fc4f49a860eb30a63a4b0d382cde",
+          "label": "20261103T175745Z_5a514448/ema_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x217d6cbf5f9722d200332e322b72eda83e80d7530e26e120aeedc8d6bf193000",
+          "merkle_root": "0xf89e843cb100eccba158ce2dc2b21e720a394148cc9c04631f7ed8ed891820be",
+          "tx_hash": "d628d0103386da8aa1144f58dc79ef47d12e05819ec02f047cf1c2bb9c0402aa",
+          "unit": "experiments/ema_QTUM"
+        },
+        {
+          "block_number": 251,
+          "experiment_id": "0x8ba5bcb9b97555bdf2c42ed4bbc19d362dc2e464c5e32ca3a2734795ae510c1f",
+          "label": "20261103T175745Z_5a514448/ema_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc1222dfcfe6873da5bd14475b73c7c8140e68c761126be28bcb9ee34b930d244",
+          "merkle_root": "0x0a70ef1e52e6b42969c9ad4b6e30cc24aab416c9728d7589ceced5b13de51081",
+          "tx_hash": "4a72b7ae27c5b3a06ed99ea97c67d81d5d749551a5d6633531ea8646a16c697a",
+          "unit": "experiments/ema_TRX"
+        },
+        {
+          "block_number": 252,
+          "experiment_id": "0xe0eaf5e7b08384f941cc07c79a1b036da70eb571253d3be74e5104ddce931f48",
+          "label": "20261103T175745Z_5a514448/ema_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc1cffa88a956c5d9592a472fb7affbe53b7c415549c4c20c148cbf460c3dd1d5",
+          "merkle_root": "0x8b6eecc2d778039f0d8f991aa658938785f6a4368efd313f8e68ce9eb0b59390",
+          "tx_hash": "a6407566b7c4c6bc8f0a6e1b922e5a2fef4fef9002254c99207f12b6979c882d",
+          "unit": "experiments/ema_VET"
+        },
+        {
+          "block_number": 250,
+          "experiment_id": "0xc963133f6cb47d2d0cca1ebd0ca965e191563d36b8f6335e8b236703d9f72d12",
+          "label": "20261103T175745Z_5a514448/ema_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd078c5e1cedd705b6836317a00e890da043c68dabdacb7e75961104adc8d9da0",
+          "merkle_root": "0x4519176941cedd03e60098f749eb60569009c411819fb5df3afb0377950997c8",
+          "tx_hash": "52ef81009bd028b0791fda58f22983bfd4568f1541ae358868c71c8fe0c6cd58",
+          "unit": "experiments/ema_XLM"
+        },
+        {
+          "block_number": 248,
+          "experiment_id": "0x54268115f421095f46634514f985502a2ea60258cfae9822f11365434b69c20c",
+          "label": "20261103T175745Z_5a514448/ema_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0xadd902dcf5f9bbbfa990cee547cbdbfd5974dc755f25c3ea1ba26a0cbf48d2b1",
+          "merkle_root": "0xc9484915e011230dfb6a75596cd3bf9b6993424a27e6c2d05b20806d0b592cf8",
+          "tx_hash": "379effc93647a7513f126cd10fe96562ef3d10d37aab837a425e609685312914",
+          "unit": "experiments/ema_XRP"
+        },
+        {
+          "block_number": 223,
+          "experiment_id": "0xbe32890e57ba54d0682dfa242a7d83c845c6b2d15db3d1a7c22be8fcf6a02043",
+          "label": "20261103T175745Z_5a514448/macd_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x2bba35603cdf95b67363f701040bbd38f9d1ae771b9c20e0cc11e9fb625bcfa0",
+          "merkle_root": "0xbf81d433331750d3a8bd76db549924dca80dd22efc6822b7aa0d5de38cddf6a4",
+          "tx_hash": "e66f7cee931f2a89dead283a148a785edfa5b829e0b0c7f92d0b1dbdc64b535f",
+          "unit": "experiments/macd_ADA"
+        },
+        {
+          "block_number": 219,
+          "experiment_id": "0x364f5bb951525d74ff7ae546e8c2f0cf36308ce037689d4f8f2b9c2dfb346f55",
+          "label": "20261103T175745Z_5a514448/macd_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0xfaab33a45d79026f9ecfeb431b25fc51478afdc052983712968ab3380f2177e8",
+          "merkle_root": "0x901e5f04301bd85902d4ca31725c1be2c186f3139df34e5d046213ba823c47a0",
+          "tx_hash": "ff5827368c04febafa2f11991fd2b0d675d05c9dfa5c4267c05d3ea481e9e038",
+          "unit": "experiments/macd_BNB"
+        },
+        {
+          "block_number": 217,
+          "experiment_id": "0x0c5845e6614f794c7a9110e6a7be7f39641ac17e6a0a9eaeb4c7aca410c6c825",
+          "label": "20261103T175745Z_5a514448/macd_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xec758c167c98a85667f5ebfa270742a357ba8f4b6620cb90e5ada602e61a7872",
+          "merkle_root": "0x8fc48cc99bfb8b3de1203d1fd75204c85939c2cc84458adef836acfec5c658d8",
+          "tx_hash": "821871a86a2f63cc1669b027c0ea245d4060e9b47c39b663430190989192424d",
+          "unit": "experiments/macd_BTC"
+        },
+        {
+          "block_number": 225,
+          "experiment_id": "0x151c151edd1de4d013fce44cf9ba3607b15e87631dc1f00805a325996eccc035",
+          "label": "20261103T175745Z_5a514448/macd_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0xf5907c665cad94390647695abd718d4414fdedff250dc9a1908f57dd88a54b96",
+          "merkle_root": "0x6303c2d2ff7e31739d6a1efcbbf35f4d0a49d4dc1b01f7bf0c55db353faa8a17",
+          "tx_hash": "508632af87e57ed612d4ae58f63dfa6c7b6d02baf2b25437c703f40ee4ec8dfd",
+          "unit": "experiments/macd_EOS"
+        },
+        {
+          "block_number": 218,
+          "experiment_id": "0x8c208fab01267099301ad57c63c15f263a71d245b3584befa8c831a73ff581a1",
+          "label": "20261103T175745Z_5a514448/macd_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0xac0ea68ae15d01b32318e448338b8769487a1df3278ed37cfbd382d8eab9cb5d",
+          "merkle_root": "0x635a2732e10bf66fbcd714a5996479efc459908795ce3729c9737eb142e6e35c",
+          "tx_hash": "6a8b3a460c43ea2f07c0e48fe3d94003cc9c96ec12c22f74345156c1706654df",
+          "unit": "experiments/macd_ETH"
+        },
+        {
+          "block_number": 220,
+          "experiment_id": "0x1a20bc055a080baf649301f2ad1fb45ab880750fb018d4c1284f20cc6d64b5aa",
+          "label": "20261103T175745Z_5a514448/macd_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xa0d219b9928d1d7c0d4e01ef8f599eb4cc187d979ac30e1e34bd551eb2472616",
+          "merkle_root": "0xd10ca2305d5578640172252b50ecc11981e448535c74ea566cc98f6bf167696b",
+          "tx_hash": "f32c43885b3dd7743053b72e015bca97319ac3e27bc7c2a266030a46a095b7ea",
+          "unit": "experiments/macd_LTC"
+        },
+        {
+          "block_number": 221,
+          "experiment_id": "0x2fc56acdf400bb7f8441a1e601c342c31fa0f5228d8cf12cdc13832e4292f507",
+          "label": "20261103T175745Z_5a514448/macd_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd6149c1851d2c8ddbb2e8dcfdb2d3b322caa6cf5fc16aa330fcc719c472289a9",
+          "merkle_root": "0x89266519b670250d7b13c41faa9d6ba38d85f00e211c99d6f905851a60a8c1e2",
+          "tx_hash": "440f5f396659ca3764710a1a012646b5054dfcc251f1b1fe2668c696d52e9a99",
+          "unit": "experiments/macd_NEO"
+        },
+        {
+          "block_number": 222,
+          "experiment_id": "0xa45a45251690e68ef57902fb8b6d5dbd11b9c263c2b232e97563efc96b812ace",
+          "label": "20261103T175745Z_5a514448/macd_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd0795e36870f0644e4295bdc61339c33b304f5a42081c7f3c7cc0424a5289fbc",
+          "merkle_root": "0x8e0614b8cbae7d6d8b8ad15bec501dfe5018c525bca9766cae28a7585a20f4a1",
+          "tx_hash": "25ceccb7724ffc57d56b781f67391c7a4c5b71a218a29b0587d0ee11895046d9",
+          "unit": "experiments/macd_QTUM"
+        },
+        {
+          "block_number": 227,
+          "experiment_id": "0xf2137fbdbed82fb57df8d796a6c4b51c3aafe5d963fc61a69dae2f59a8bf7641",
+          "label": "20261103T175745Z_5a514448/macd_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0xac505fe340e85f2e1db7a251ea0f8e6146f2724b428eb0cc218a94646f5ad055",
+          "merkle_root": "0xad449ac5e1ca45696e6fe9dbaa77e56d5f0cd59f9e971d992cf1c922c8b35d1a",
+          "tx_hash": "b3d6e22d837d7e07214d92d92ef61e26ba2890844546cc864f2cf19523839cb0",
+          "unit": "experiments/macd_TRX"
+        },
+        {
+          "block_number": 228,
+          "experiment_id": "0x451312a39f1664aaa3cea93f27eff616c34411d83f1a06c2a4b7d51d0ffa0da7",
+          "label": "20261103T175745Z_5a514448/macd_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb7fa88837174a5bf9dae272d6ab88aecd69643a220c8562bf1540227fcdfeab3",
+          "merkle_root": "0x6781050c5ae5ad19e763f5e8385d9941ba9dd8ef705d0a5481da908af503c5ff",
+          "tx_hash": "a4d77f7908bba968afd13ab89354875079147dbd269d0416e9ea3d106c334125",
+          "unit": "experiments/macd_VET"
+        },
+        {
+          "block_number": 226,
+          "experiment_id": "0x1493b922fa32492864ba1c86d52224600a451459f7df8b2d201a75efc687f6b2",
+          "label": "20261103T175745Z_5a514448/macd_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe58d6e9cf0f936284d187c1696b98cb1e88997c43a6d652f6935f7e526f8ea13",
+          "merkle_root": "0x26b98ab798851828e62eb5706fd3f19980cd0d26fe0287265d4173d3d3571b73",
+          "tx_hash": "bff21b8d83d82dcc52998c4fe72e72744b22d001a43729a813d1b7579055ff5a",
+          "unit": "experiments/macd_XLM"
+        },
+        {
+          "block_number": 224,
+          "experiment_id": "0xe37bbc414d90adf340fff9d8c2a8e311100d6f4c924d309bbad8abf08f4abbec",
+          "label": "20261103T175745Z_5a514448/macd_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0x25fe9401c7cc91c07da3c43953e8597acf21379b51121daa4b5bf5dba15af7df",
+          "merkle_root": "0x403cfded4d233547b48c4e62f99c401622180a43791f4ed56e43ed52e7dc0148",
+          "tx_hash": "5dabf1d5d716800be019ff2ef2d6e9dc92c4b312dc35a871a75be6382e3f5031",
+          "unit": "experiments/macd_XRP"
+        },
+        {
+          "block_number": 235,
+          "experiment_id": "0x23a32ce97ecf9c35cdf4cfb13ca5573d2a15b7f47d3b0731fed2ed8de9ec8aca",
+          "label": "20261103T175745Z_5a514448/tsmom_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x6231d3a72091e240696699b9485de86e49fb57399c06cf697f4e82ccd72bf931",
+          "merkle_root": "0xc4f67bd6da70788458978ce453d557710e25e5a8986832f82027fabbfdd100eb",
+          "tx_hash": "7cc78f040a6959702fdb6f90a68c4ad79828529f4e6c8860d643d669ede39e57",
+          "unit": "experiments/tsmom_ADA"
+        },
+        {
+          "block_number": 231,
+          "experiment_id": "0xf318fa1aa2c5e3bd224009603a390b7f242bb721a57f0112e221dde40d5b6c96",
+          "label": "20261103T175745Z_5a514448/tsmom_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0x0677948b2ae11606dc0180aa41f91be91d6e440e547aeff8fc0d278a37bf9fd0",
+          "merkle_root": "0x5caf3c8ceaf5603bd102d418c91bc341053e9ed951ad85c37f98c9624ad39826",
+          "tx_hash": "2317697e8551f55b86c72e1172b8fe2e1acd884a3f2d325d99ab2f9e118675c6",
+          "unit": "experiments/tsmom_BNB"
+        },
+        {
+          "block_number": 229,
+          "experiment_id": "0xe8d4d323d1eb504c680b3e09ab4cebc11860d80aad841c5743c89e0660af5cca",
+          "label": "20261103T175745Z_5a514448/tsmom_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb30fd8e71088d29111bf26f8a8e6a59e6480d689de75dcf4f8bd09f7d31e9f9a",
+          "merkle_root": "0xbaef69a2b23865d80504b30a999f371aa8c93230474267cd56eeb27743bba7f0",
+          "tx_hash": "f640ed7258b78b8947f2bf96f959fa4021485d53b5554ec548823de3d62ae045",
+          "unit": "experiments/tsmom_BTC"
+        },
+        {
+          "block_number": 237,
+          "experiment_id": "0xc915c9bf7a1c52134e72061b9e4c379ddb1f8674efba19231da9e417fd33c380",
+          "label": "20261103T175745Z_5a514448/tsmom_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe345a693c9b35192a12ce2ff30071b61305e1843f5ac5514b76132a6b0ce9b79",
+          "merkle_root": "0x4d9b4e087ef080177da2ad34dbc839232068a081af3cae5dcc157e7f46f84f39",
+          "tx_hash": "39ba6d9bae88d1533ee825ac7d776b39ef06a73a984ad75edc3e18af43e1569b",
+          "unit": "experiments/tsmom_EOS"
+        },
+        {
+          "block_number": 230,
+          "experiment_id": "0x1d7fa430a09b52596f7f31091406fa1e0ab2ce45f3e45987b379042bd8638f2d",
+          "label": "20261103T175745Z_5a514448/tsmom_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x80d1f8f40244f1b0e8e474f46cf4eb8c650a5572804e97867f6bc026badd5789",
+          "merkle_root": "0x19b70207e73eb9c8cceda4baaad2eeded68a8e6403eff0b457d17d57ad2b56b6",
+          "tx_hash": "5fd21c87804d1b0f5770d6b94998cac7226014a06c3b685aef0e3e6c15a871f3",
+          "unit": "experiments/tsmom_ETH"
+        },
+        {
+          "block_number": 232,
+          "experiment_id": "0xe9f14cce72844d65063ee6987a3143b8669b8fd3dfaa53d17102436a29d3101e",
+          "label": "20261103T175745Z_5a514448/tsmom_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x67488972a9140dde90669ea62803184e37a332db77111fe9433921e3c18a22d7",
+          "merkle_root": "0x0bc72740794b3741063c1756701211258309cf5556fd4a6156b141bc48bb7fd9",
+          "tx_hash": "c5fecfff7cb99b13139f4fa87b038e614858275a4f17362a921b8b67865df997",
+          "unit": "experiments/tsmom_LTC"
+        },
+        {
+          "block_number": 233,
+          "experiment_id": "0x5da38fa5409aaab8031a836045beeaf0550bd044d08ea97ce79defa20cae9d77",
+          "label": "20261103T175745Z_5a514448/tsmom_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc65b3ecb46f53d5c6b180dc0bd9f51542fd041ef1ccc21b08da1f1d776853ba5",
+          "merkle_root": "0x5e65fb2044b146f4ee1dfca7bba39d84df970e1d2645fd1851609de08ad69e9f",
+          "tx_hash": "b952b4543d9e31fb47b681cd566ddbb16217d3acc9902de3470471c1dab1554a",
+          "unit": "experiments/tsmom_NEO"
+        },
+        {
+          "block_number": 234,
+          "experiment_id": "0xc6db11c001cf44661e02c2c67e5e736c6f24074b38f2dafeb4f020d8d412da9a",
+          "label": "20261103T175745Z_5a514448/tsmom_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xf7b748c8f6c9aba4fe38892b859a9d9648568137f79b485a26d8caee35e88d2b",
+          "merkle_root": "0xbd6b42152b4fd0691d9d0cacd09cb15294e0ae0007a438492ac819d9323e68a8",
+          "tx_hash": "feba55caa759efce4a8c6addf6699ac4a9739467fe93d60fc680855807366110",
+          "unit": "experiments/tsmom_QTUM"
+        },
+        {
+          "block_number": 239,
+          "experiment_id": "0x5cac4be309fda56cc6bb1e15adc4ce7d0782201dbc2715adf3d83789edf61a6c",
+          "label": "20261103T175745Z_5a514448/tsmom_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0x2f2d6ad532297a13ec6e88ba03a1af9d1501993901a4e0060b62a858b8718b08",
+          "merkle_root": "0x683c61b362e0bf4c94caabdd294577627980457863a35b33fe7ee3131d787e2d",
+          "tx_hash": "e84cbf9a309173df233bebdfde9293df1866adfbad739118dea333ff60fc0854",
+          "unit": "experiments/tsmom_TRX"
+        },
+        {
+          "block_number": 240,
+          "experiment_id": "0x17fa2f9c841de750721c1e6139aba070d76da0308ad57f20dbfa99e6a9f936ef",
+          "label": "20261103T175745Z_5a514448/tsmom_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc822cbdfce59b9d90a0ec56310c939aa1b3fe1b5f38e511d569155f923cf4d8f",
+          "merkle_root": "0x518fc8e5d08a651932861d51b07db101ccaac3fb85def9a44692cd62ab8e1aa0",
+          "tx_hash": "af2c3ff147744fd904274396babbfee60e8bed5a3dc8d10ba4e889d8fc68b2a8",
+          "unit": "experiments/tsmom_VET"
+        },
+        {
+          "block_number": 238,
+          "experiment_id": "0xb635fa823f01c12259bd472e07ad445d4c72ec6528e7effc30818e54b4244c01",
+          "label": "20261103T175745Z_5a514448/tsmom_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x026645ab273e8d75fb2e00063d3d82e6c9a944ba61f7cfff909a08948a0739ec",
+          "merkle_root": "0x4833a08960d29eddf030d55513e50a0b553be9d9b9829e9e55d2d81ea90b0b55",
+          "tx_hash": "758792afe2dd240d020a8daad88d028ccb386eee87d23d404e9f26f342b2e24f",
+          "unit": "experiments/tsmom_XLM"
+        },
+        {
+          "block_number": 236,
+          "experiment_id": "0x1330b590af4ae8f806bcbea858795869d3820c1d0534407486d18abace4e6e99",
+          "label": "20261103T175745Z_5a514448/tsmom_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0xbadf51985fd3d44a14bcdfeaee1b9c81877b767b7c14379a0b0d9aa49fb371c3",
+          "merkle_root": "0x5a5cc1e5580104e1a714033b39d1a2b71ea6e86ebac139ffdcce33d73548ef16",
+          "tx_hash": "8e485751c1f2284afdd49d0cb85744e8d46c25cfc754571244656ae291a35861",
+          "unit": "experiments/tsmom_XRP"
+        }
+      ],
+      "campaign_id": "20261103T175745Z_5a514448",
+      "config_fingerprint": "5a514448732002b122d75316dec4060f37c79e63cb1cb5eb6211dae860915d10",
+      "experiment_name": "revision_cost_005",
+      "git_commit": "77d9d315c3d35623dcb3bdcd13ef5871fb23a59d"
+    },
+    {
+      "anchored_units": [
+        {
+          "block_number": 291,
+          "experiment_id": "0xebd27f2282f5640fe0993eef28d8d5eda022b61b8a3ab270a22b672e5d341930",
+          "label": "20261124T145334Z_64e59302/campaign",
+          "leaf_count": 40,
+          "manifest_sha256": "0x943c9f3b91446385e9791def4ce22c92c38c52d8c006e8feae91149da5497601",
+          "merkle_root": "0x87ab5b057aaf275650a14e75357cf26f08acc6c0a921f58b2b39e8c70dca4590",
+          "tx_hash": "de50ef49b27b4287fbc60a322424e0e7763bb161df4b5a26bddba19b739607ae",
+          "unit": "campaign_audit"
+        },
+        {
+          "block_number": 254,
+          "experiment_id": "0xd34fa463af9230507a7327bac5f7f9571aa19a61bb2d8d56106e94d1b7df7505",
+          "label": "20261124T145334Z_64e59302/plan",
+          "leaf_count": 3,
+          "manifest_sha256": "0x56cf208d2dd38ea2999d69d115d645d08966f6644cb8812978cb983314891626",
+          "merkle_root": "0xe70e7fe2ed87e48b2d2f19c86ad060f1711563f5b5b03eea04ee9898960b6fd7",
+          "tx_hash": "24979fa1e2a48fb9f17319852170fd0ad4902085295f221e351d3bf49bbb4af1",
+          "unit": "campaign_plan"
+        },
+        {
+          "block_number": 261,
+          "experiment_id": "0x8bb733c4dde83f28b781b70e334859d5cfb095108897b7b937cc24d6415477a6",
+          "label": "20261124T145334Z_64e59302/bollingerx_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x48343c49eee9e4244cac1e41d1a59959415e9ce49deec6198d1a82082c817796",
+          "merkle_root": "0x5cd15312e0f269e063003ddde9f2c23b67d2e21176f5380fae132b110337d901",
+          "tx_hash": "a0480b17271316b94d9da10b9c897ab37136455132b6a18734875757a6b7f4ee",
+          "unit": "experiments/bollingerx_ADA"
+        },
+        {
+          "block_number": 257,
+          "experiment_id": "0x2035c13712a6de3c6db6bcfe980203c5108eeadd86b53b9f3a79c21e0fcc0ccb",
+          "label": "20261124T145334Z_64e59302/bollingerx_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc2c41ccaffab323ff450521edc3e1b98b6364828bd81c8b9129598771b837456",
+          "merkle_root": "0x0d89bfcf885b6111935db028d0aaa5bd27ba82fc53c9343b79b878551507ab53",
+          "tx_hash": "16f712da03288d7e5d781ff4d26870fe3c5cb06fb638cd9bcc2aa881cac90b4c",
+          "unit": "experiments/bollingerx_BNB"
+        },
+        {
+          "block_number": 255,
+          "experiment_id": "0x902efa86d917bbddc79776e8339175ed4366be7d500d706440b0e189f2aceb9f",
+          "label": "20261124T145334Z_64e59302/bollingerx_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xa52c3807612c329a9c9e9a0aa2de7ca65ee1010d44924ee4c9771ca294083249",
+          "merkle_root": "0xba1eb98a0b8088e5016644fca965ef6364be9b3dc05616d99ef820c454650fbd",
+          "tx_hash": "199ece27f094fb22a7b275fc50dc90d8e6d7fc6fdcc90274534379116064c1c4",
+          "unit": "experiments/bollingerx_BTC"
+        },
+        {
+          "block_number": 263,
+          "experiment_id": "0xc0c1e15ad1ae64b101c066df537ded77395ecc1443fb2400ac1ca8e132390ac8",
+          "label": "20261124T145334Z_64e59302/bollingerx_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0x7caeb76b69dcf7cdfeaf8940ebd0a793d0114f46b06dbcbea6d83f4dfe95a02b",
+          "merkle_root": "0xf4fde11e66d7772fe8da32a67fe7d35bd8bd4269707baf430754bdd492ec602d",
+          "tx_hash": "2ff0fbcd82d49d80f05e55cf40780e7b60e3cde1b8750f27f9a56e84de620297",
+          "unit": "experiments/bollingerx_EOS"
+        },
+        {
+          "block_number": 256,
+          "experiment_id": "0x2a3ac1ce67ad0583f87984ae108907f6d93b559569efda44df644abefcdfc6f1",
+          "label": "20261124T145334Z_64e59302/bollingerx_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc6b0b339a9e0c8a40dc777c1abb185b357ef2921ae60d71e7c533fa55d642242",
+          "merkle_root": "0xb1e4e59df05ff2f3d6d7ffdda5d37a09731b17e2762b94da114f5c63d12bbb43",
+          "tx_hash": "1304e065002ed490a2022d5a3b2a853a34a822b9c7c0d7f5f28e3dfe77604aa1",
+          "unit": "experiments/bollingerx_ETH"
+        },
+        {
+          "block_number": 258,
+          "experiment_id": "0xf5222dc4153bbb883eac9f568b72c2c612bc00568511d3be1976ca948aec2580",
+          "label": "20261124T145334Z_64e59302/bollingerx_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0xcc9b04c5888afa64e663a007191e20324e1a259d2ee6629fb2c1fd55cca71992",
+          "merkle_root": "0x855a7e392d4332c1518afe7229fc0ff3166196db1842e19cf1ba64259755861d",
+          "tx_hash": "7d41e09ef2d7284d3f159490e99932d1453acc1b8ff17b3f4707192c5632062b",
+          "unit": "experiments/bollingerx_LTC"
+        },
+        {
+          "block_number": 259,
+          "experiment_id": "0x41db6adb23eecd39d566143b8852766387f86d2dc96ed0a3901d4acbe78b9430",
+          "label": "20261124T145334Z_64e59302/bollingerx_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0xbdb8530ea94b5a5c1d308b02ca30fa5b57817c376d336034208e20cf60193ff1",
+          "merkle_root": "0x00097503fa0863140f43d33c2eacf93f6f2b3309e0de31325043190d2accf576",
+          "tx_hash": "844b8a3a96820ff8be6dc1901fa886e16d924735ee27a680b315c75ad69e5b85",
+          "unit": "experiments/bollingerx_NEO"
+        },
+        {
+          "block_number": 260,
+          "experiment_id": "0xe5eec2173f4a00b3a2a7b91a0decadd9901e7faac87ffeab479e68903f341c35",
+          "label": "20261124T145334Z_64e59302/bollingerx_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xf10d9063a282893a596682034f8d5f20bc33b8ca0a2ea9f9a37909ce8cc199b0",
+          "merkle_root": "0x428cbb9f2a823fe43e3b89a1b3059c7f55ce0ceb1fbc024f33c8cc17256ffc62",
+          "tx_hash": "76b403b33a941f72266039a2b67474eace11beb816afa197b2457418caa20b98",
+          "unit": "experiments/bollingerx_QTUM"
+        },
+        {
+          "block_number": 265,
+          "experiment_id": "0x3e7c43c8ff6d3fd24095c37ae93fb0301388a843bfd09729b150acb095c90bcc",
+          "label": "20261124T145334Z_64e59302/bollingerx_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0x8eb7a0a9dd19121eb8e680d96a89650f23038acd2498e0f93849f3914d0339b4",
+          "merkle_root": "0xf25208130beb89470b27dc56d8492d46e8caa59a903659eb66b2cee326e1cbb8",
+          "tx_hash": "3e88b04b8a66eab5d0464c94fd006f5c92dae598bed9beda17757ae0544bef40",
+          "unit": "experiments/bollingerx_TRX"
+        },
+        {
+          "block_number": 266,
+          "experiment_id": "0x289d54adc94243b6ced54c26b41a8f2dd1f8ca0a37c96d7f3b320038ab6fdfe1",
+          "label": "20261124T145334Z_64e59302/bollingerx_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x6d6d1c98d9175602324835193b4fb9530cedf425aba098a6a4a3eeec85d357bd",
+          "merkle_root": "0x8071488c3edca5fa407da4583834b9d09a15466d0a19a12b8a450d77342c2dd9",
+          "tx_hash": "9caf1760d8702f49bbf8504d8289849b6479d1fa0f383b9c89774dd654d63076",
+          "unit": "experiments/bollingerx_VET"
+        },
+        {
+          "block_number": 264,
+          "experiment_id": "0x584b04efd65bb28b183aaaf8aaf4082cf677a2f7c5dddd873fc8e0c0ec590cc8",
+          "label": "20261124T145334Z_64e59302/bollingerx_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x978964da2fc6d9bbe3465fa844dc34ab64e7384e96b8431145142c737d7306f2",
+          "merkle_root": "0xd24d5717c5a762a3f70a69cd120c8f3a5312b18bebae073f1553317297fb8c0e",
+          "tx_hash": "e31df4de1a13fd0bdb143ba4b9d58b6bb077ef7bca149c8fad36231bdd2bf76d",
+          "unit": "experiments/bollingerx_XLM"
+        },
+        {
+          "block_number": 262,
+          "experiment_id": "0x6b4c630a7da8ed28c4b6af4ebcd13f78de5a43130029182a9f4b566cca7ac1f9",
+          "label": "20261124T145334Z_64e59302/bollingerx_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe662b06c0d724e32c96d1249a7652475d9500501235dff32da29ca53d9a2a173",
+          "merkle_root": "0x05532e94c4f8d2b199d023f4e244ac814c4add37cf54f51fb8c597a0c0b9449b",
+          "tx_hash": "aef84b2923295a4dffff84826cce170ce535bff545e2fa105b53021c12f549d8",
+          "unit": "experiments/bollingerx_XRP"
+        },
+        {
+          "block_number": 285,
+          "experiment_id": "0x3ebd97952f9499324457de9c0bc9f44401b3addf37bb063797f1823feee77e94",
+          "label": "20261124T145334Z_64e59302/emax_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb009a5b24048a6b0a7c7bf96bf01c5c273ca56e107be7b8886317983d4718327",
+          "merkle_root": "0xf9533dc966cedaad84f6331c56b930dcf3e7396d71daacce028069c2ef0e64fe",
+          "tx_hash": "f0a75a659b5f2f8c303a9614b57e0d024e252f438b9232b47b7250b2c8bb11de",
+          "unit": "experiments/emax_ADA"
+        },
+        {
+          "block_number": 281,
+          "experiment_id": "0x9ee93b2d110f45aa6132472f075552c7afebe1ed92bd8aa094beefb2c85a3a20",
+          "label": "20261124T145334Z_64e59302/emax_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0x438b8bce8f8b89e7a431074c0cbf94226185efae03ec107969b3e36aef345c7f",
+          "merkle_root": "0x152744849974aea277ac668823f981341ee405203e66b9ff0584f3156c645084",
+          "tx_hash": "00e3d32014d659e00f016c7f8f60294f01cbfc88d0059235f02720c5f8ab18ca",
+          "unit": "experiments/emax_BNB"
+        },
+        {
+          "block_number": 279,
+          "experiment_id": "0x93aca87979efae5466d148c1d4a65e63190e2a59f68c0f6b69c496360cb5e59d",
+          "label": "20261124T145334Z_64e59302/emax_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x958993279916363f0cf8c28a73f55ca84a441764bf8d00466559f2e77b933eeb",
+          "merkle_root": "0x048dfb886fdc93fc9326ce62ffe7cf648079bad74785b9ffd99455ae2c0a759f",
+          "tx_hash": "3b3d199c7c72fa013dcb6d597ba32bd8cee486274c766d1cf20f04b6da5ffca9",
+          "unit": "experiments/emax_BTC"
+        },
+        {
+          "block_number": 287,
+          "experiment_id": "0x0f6bca7d4a2f3442006df05ba3845d9f6964945aba8ec2a4799a55e645dec62f",
+          "label": "20261124T145334Z_64e59302/emax_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0x2f9d91120619f788e8edb84618ee7ffb4283bbdc03f07f2838889975b2d4bc04",
+          "merkle_root": "0x3d14d30118fbf1e983ab08d88f40da8580882c2571a7190dcb5e92a902b956ff",
+          "tx_hash": "6c3cd99a3677c0c5cd5d78ac41103709fa1c1f7126f7294c2c40b322f0594088",
+          "unit": "experiments/emax_EOS"
+        },
+        {
+          "block_number": 280,
+          "experiment_id": "0x185bb2a4cacf7e7640e65d60463898a6f01190e8cd0cd08ec9d761cf380d156f",
+          "label": "20261124T145334Z_64e59302/emax_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x7432efeb8be097750b115ee0f00c7edadc7f5fdd86b2674218fd1f6d8081a77e",
+          "merkle_root": "0x187627f989a5973abc7619c7d1ff4fadd602a9ceef2e5655b560696e75f1af49",
+          "tx_hash": "741e2947bf4b9a0f140f7e25b937d0dc5bfd0e43dbcdfb39036a1bec3881469e",
+          "unit": "experiments/emax_ETH"
+        },
+        {
+          "block_number": 282,
+          "experiment_id": "0x8362e06282ba4b906e5f7d6b6db769b74f4bcb6329d6bdf070bbd7b4724c232a",
+          "label": "20261124T145334Z_64e59302/emax_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x969da404c6567c08c51f18067a0b927a0c821279aee1f69a5b86c82b85a4bc1a",
+          "merkle_root": "0xdcf2e66d88cdcee4ea2429facf7fd696906489c1fc1be2582ceec923ea0a0036",
+          "tx_hash": "f86d877518b0d783f675b35baf32370207a0502bf48035a733fc8f247d6d7059",
+          "unit": "experiments/emax_LTC"
+        },
+        {
+          "block_number": 283,
+          "experiment_id": "0x2dc5dbcee1760174224a5cb84a34c9b8098ac2e8b1b982d93eac235de1c191bd",
+          "label": "20261124T145334Z_64e59302/emax_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0x620500a6b3a2c2a51489f36fa25f902e3cc482883e9f9265bce5eb01430b8da3",
+          "merkle_root": "0xfc21ab68e8c5ea81321b0d4b0ad03e90f123e04f59475536d6cdedc13a3361ba",
+          "tx_hash": "1005c697a38a39878dc5ae98a7ff25d1db49552361d1794f2eadaa514a0de6d6",
+          "unit": "experiments/emax_NEO"
+        },
+        {
+          "block_number": 284,
+          "experiment_id": "0x747ffb9d5b18f6914fdb7b30ed3bb66c67c6722fc0654abdc07ae15fb96c1c28",
+          "label": "20261124T145334Z_64e59302/emax_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xcd77e8196ba0fa6b7bd6646d02ec8a7ceac4723998cecd076c147560971d52fb",
+          "merkle_root": "0xda993add2df3fab754dc7c023fb96b354e27af3fd12a3fe83d4bc589bd9484b4",
+          "tx_hash": "0158fc2ee0213cadbde89a66133621f7679cd35b22fd9b387ad16c871f568786",
+          "unit": "experiments/emax_QTUM"
+        },
+        {
+          "block_number": 289,
+          "experiment_id": "0x0d8b33769a679c012be714764f5f37778cfed4d751efff8bca11c980e85fc019",
+          "label": "20261124T145334Z_64e59302/emax_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0x7015337e97986130fb4db68eb6b818762cdd75f2445cf6b1e00ec47b63d97386",
+          "merkle_root": "0x98efa0a5fc508c746e43eeb7d4d78f4197aa8518e7445bed26a6716affb27a99",
+          "tx_hash": "d647326bc9fb2fe6246c09095c518fcc9aaf42c81972f6e8caaeefe8e764f5c1",
+          "unit": "experiments/emax_TRX"
+        },
+        {
+          "block_number": 290,
+          "experiment_id": "0x923b4525841d20e2096c32eaffc0c3b3457ebd90d2967e40a5fe44e63e454775",
+          "label": "20261124T145334Z_64e59302/emax_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x4785c523d396d8bd84e097c93db2bf609ed2bdfaf9974b32ad7839af96b21878",
+          "merkle_root": "0x75a378fbee788d1638d91910e5bf88a75177e271336720e14f565ea0d5d71fe2",
+          "tx_hash": "cb1f19a800c3e7ea8508b10e2030f2f4ee28a7b7748c1119f27ed737990c525b",
+          "unit": "experiments/emax_VET"
+        },
+        {
+          "block_number": 288,
+          "experiment_id": "0x3eba646b0072bbeccf35d8b2e4e9c81faa6b753745fe43c3ea82e3a3b6c525f6",
+          "label": "20261124T145334Z_64e59302/emax_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xd7438cb8d2f1a36b32f7115b7e77fde636a9b42a031e74c895a1b48737775391",
+          "merkle_root": "0x6734546c4cddc6f98a8c3750cdd5c6705738e753db7b22209870d9c7c0076dc2",
+          "tx_hash": "8c6a0c9882f5a64dc924b9a1a4fee1ea230c19c7d4d841a0f59ee8820c8d686f",
+          "unit": "experiments/emax_XLM"
+        },
+        {
+          "block_number": 286,
+          "experiment_id": "0x74699060afe702f0e6429a3c7aef804336411730fc8ca4417f9a0ab32ad5b066",
+          "label": "20261124T145334Z_64e59302/emax_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe8ead04abe3a7722c94a5448e44af51dd013879626db648f631ef91bc9ba85c7",
+          "merkle_root": "0x8fad7a04ce816bfd8b6f0d0054c269c33c90a555a0e0e5cda89e496fdd5e9cb5",
+          "tx_hash": "dfae8816de8a15f4654b57057370930bed569274704ac292250fccebbeb2ece7",
+          "unit": "experiments/emax_XRP"
+        },
+        {
+          "block_number": 273,
+          "experiment_id": "0x057173efbe0d8f08b24eb21920973d32664dcd525496a84d03603d0c85bf5d84",
+          "label": "20261124T145334Z_64e59302/macdx_ADA",
+          "leaf_count": 11,
+          "manifest_sha256": "0x499285cd98b7184d2d29672ccf0c0fedd5e5719249b0d3103dc56d7891a6dd71",
+          "merkle_root": "0xed040850cb2cbffcdc759474514a2bf3090c4f6940b4c05dd7f9bd1201a6e882",
+          "tx_hash": "e5e633d71558ee6bbf6c9808526ec6f9c01f161ab9bdaf2e50a713c482d7a4ab",
+          "unit": "experiments/macdx_ADA"
+        },
+        {
+          "block_number": 269,
+          "experiment_id": "0x0c9e0208a3c317ca72cd948188d2f01ac16ab7b9fc2a4a21404e4ac24be2fbc6",
+          "label": "20261124T145334Z_64e59302/macdx_BNB",
+          "leaf_count": 11,
+          "manifest_sha256": "0x94caf517b9f550bfbb57068af81bf2c8d933a6caabcaeda0f9343b03ebed9398",
+          "merkle_root": "0xa028f8bee72b24cdff49fb10db8a2edda0161813bf0f96623f7053721460356e",
+          "tx_hash": "3560531169f0ba794ad790cd3f2b0af4f96e9cacbb6e244b2250b9eb6a4a0ffb",
+          "unit": "experiments/macdx_BNB"
+        },
+        {
+          "block_number": 267,
+          "experiment_id": "0x881938df26b959e4f5a67fa7fadf8b073c299f28ff1150758c1dba413e7a32e6",
+          "label": "20261124T145334Z_64e59302/macdx_BTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x02f970154a845197ec65c69d550a3ecdbc61c747874f21238a0a1485fa6120c5",
+          "merkle_root": "0x34146d3b65b4a46b129bd45e60bc2520dd7687f6c44d815f7b8a06f92e2c2b43",
+          "tx_hash": "c60814d82b62612948ed77c845bc1563d40c5508c9955d62cc52415f694ed4e8",
+          "unit": "experiments/macdx_BTC"
+        },
+        {
+          "block_number": 275,
+          "experiment_id": "0x673b8a6e86cff60811d0978ef764461f9b2d073307ef009b58ebf4a21d7f367f",
+          "label": "20261124T145334Z_64e59302/macdx_EOS",
+          "leaf_count": 11,
+          "manifest_sha256": "0xa9b560052f26c5c6c5c53ff698e37119c23cf026081a8eafce4c5a77af3b7e4e",
+          "merkle_root": "0xab90ec7b3d774303a8edb1813d5fa996aa916f5906e677800d332d8cdf2ac6cc",
+          "tx_hash": "f48255410c6d248b3210393624c82ca83a241389bac153afc877f9178392d2ed",
+          "unit": "experiments/macdx_EOS"
+        },
+        {
+          "block_number": 268,
+          "experiment_id": "0x84f9bdfe70afade2df094b621faa33d1f1dc00bd768fede15df853945f502324",
+          "label": "20261124T145334Z_64e59302/macdx_ETH",
+          "leaf_count": 11,
+          "manifest_sha256": "0x352430bb7a26c52337618294462318dfcd2edfa590fe9c06e15715650bffce4b",
+          "merkle_root": "0xdb9a3c5efbec53c27270d9bd215770853b89ae0f7c8c7a3afbea6f6ab65304a5",
+          "tx_hash": "4d772da3a6771a9e218310d7985cd3a20b5a490283d19c399eac9d380f71c535",
+          "unit": "experiments/macdx_ETH"
+        },
+        {
+          "block_number": 270,
+          "experiment_id": "0x6a895329e009f8563de8877ba34e9665aceb5b327f99fcd61bab8e5227d60591",
+          "label": "20261124T145334Z_64e59302/macdx_LTC",
+          "leaf_count": 11,
+          "manifest_sha256": "0x635314f562287a7d0ae26df150ba28a966fe32ca06dcafee1a5e76715172b4d9",
+          "merkle_root": "0x6dd6efd3abac2fdaaddd3bcb4b7d9696c0c581c0a7a7e437e555744f3bdbe8c5",
+          "tx_hash": "7e6c32f5fc611378005fe7ff90e39aa847143cb958ce7be189a9669ec64ca5aa",
+          "unit": "experiments/macdx_LTC"
+        },
+        {
+          "block_number": 271,
+          "experiment_id": "0x0855632469c91e76a882b5a7ea05e5675720972873bac05ccc08097a3ff79350",
+          "label": "20261124T145334Z_64e59302/macdx_NEO",
+          "leaf_count": 11,
+          "manifest_sha256": "0x56a2eab0d6ac51ae2af799ea5057da2ad89bb01818cab2c64c5d055ab20ca345",
+          "merkle_root": "0xe6fecf0aeebb1e139c5415e7da177fcb160933c2ea54cde7b942cfb35563f31a",
+          "tx_hash": "1971c1a6b18d67cadb6a35a22c60a5f123f952fac1bc8ac3111556b33cc88e06",
+          "unit": "experiments/macdx_NEO"
+        },
+        {
+          "block_number": 272,
+          "experiment_id": "0x1c93cb34cc17f1e604391b4112670c39ed80f7cf11e103845fe79b8f3e07175d",
+          "label": "20261124T145334Z_64e59302/macdx_QTUM",
+          "leaf_count": 11,
+          "manifest_sha256": "0x630eb01d4e6a1f50af19454992631eb3d6b235384531b6c0cced391ec3cdb9fd",
+          "merkle_root": "0x8470d0dbde7fbeb6a6f0b6b855a4cc03255f4fc8aaefeca71319158febc8fd4c",
+          "tx_hash": "1513833c839928ec5d07d59830ef51105c8da630fae2e0db2b8746957958ed1f",
+          "unit": "experiments/macdx_QTUM"
+        },
+        {
+          "block_number": 277,
+          "experiment_id": "0xa949c8ad584170708806a59a7c137a658a7c474ab80c654bc36580305e783976",
+          "label": "20261124T145334Z_64e59302/macdx_TRX",
+          "leaf_count": 11,
+          "manifest_sha256": "0xe5276da2bb6f406be96cc96575079e3f17281ff7c984e113be06679a79a82bbd",
+          "merkle_root": "0xbdbd75dc32e720112c563a4d591cb4540c89bc22ca0e003373500c6fced48d19",
+          "tx_hash": "9d18b78e0962b44902d3bf92520f4133569060034a2c4502e6589c2f73174cef",
+          "unit": "experiments/macdx_TRX"
+        },
+        {
+          "block_number": 278,
+          "experiment_id": "0x2fa3ce0520785fae493353189bfa0f183f0e42a09eb3716235a0a0e073c12383",
+          "label": "20261124T145334Z_64e59302/macdx_VET",
+          "leaf_count": 11,
+          "manifest_sha256": "0x5d08a73023b08dcba3250dee94d9c354e7a433d78066ec80b93e6eb638e01ab2",
+          "merkle_root": "0x176b885122b77f0b89e33ea684115394b071f76e2296b6cea082936f59f35d4f",
+          "tx_hash": "2e984b3b1c642419de8e56bd9273739d282495fb6b33c6bd164b98579cefcfef",
+          "unit": "experiments/macdx_VET"
+        },
+        {
+          "block_number": 276,
+          "experiment_id": "0x3ff1bad17eb140db376c2976758425c84066fc9e776aa8c2a0c2479b11bb2108",
+          "label": "20261124T145334Z_64e59302/macdx_XLM",
+          "leaf_count": 11,
+          "manifest_sha256": "0xb82a51784e39ebdaaaa090145dc8d26e89729079027fff1f2e3c58422de50747",
+          "merkle_root": "0x2ee1dc2023e87cf0bce5121900bac0b50f0b0495caa3123811c5dbaa7a34d0c2",
+          "tx_hash": "164ae59368f72b0270427c2320d74488c5dbd5440f2857e99c9ab40c1d282059",
+          "unit": "experiments/macdx_XLM"
+        },
+        {
+          "block_number": 274,
+          "experiment_id": "0xe2c4bbafb47cf780ff2134abd6ea9e03da1c1811eeab9f2438fa9b7ba04b4cfa",
+          "label": "20261124T145334Z_64e59302/macdx_XRP",
+          "leaf_count": 11,
+          "manifest_sha256": "0xc6361736b4ac74ab0fc24340fab53dfe3024fd762432df97cf1b5380d7cdc072",
+          "merkle_root": "0x336dd15208492c3d46c2f3224a892c62fdce4bee947baa46eef4c3d0c3bb035c",
+          "tx_hash": "847620407b8dea063408dc6808c58bf5c6ad3a0ac4e62c327cc09c4ca617fcbb",
+          "unit": "experiments/macdx_XRP"
+        }
+      ],
+      "campaign_id": "20261124T145334Z_64e59302",
+      "config_fingerprint": "64e593022434fa5622634aa77628a21f3acb82316c9ed81acc541f8ec1dfd1f1",
+      "experiment_name": "expanded_space",
+      "git_commit": "bccffe7feb7f31625b858be408c2d6985846e7d2"
+    }
+  ],
+  "chain": {
+    "chain_id": 1337,
+    "type": "local Ganache development chain"
+  },
+  "created_utc": "2026-11-24T16:54:46.521672+00:00",
+  "note": "Hash-only commitment to all BeyondAlgo campaign artifacts (Merkle roots anchored on a local development chain). Recompute with scripts/verify_audit.py."
+}

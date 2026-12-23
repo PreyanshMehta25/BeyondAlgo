@@ -1,0 +1,21 @@
+{
+  "experiment_label": "20261103T150235Z_5e0f77e4/ema_EOS",
+  "verified_utc": "2026-11-03T17:08:34.071784+00:00",
+  "leaf_count": 11,
+  "recomputed_root": "0xfc3259daf842586c009be9a6c2eae33d5ee58c4df1cf2c8044e7ae887815c182",
+  "manifest_root": "0xfc3259daf842586c009be9a6c2eae33d5ee58c4df1cf2c8044e7ae887815c182",
+  "chain": {
+    "checked": true,
+    "merkle_root": "0xfc3259daf842586c009be9a6c2eae33d5ee58c4df1cf2c8044e7ae887815c182",
+    "manifest_hash": "0x2a8dcadd14f24a08a4e9ec656a1aa99f32f5750964523f4521152a46614433b0",
+    "leaf_count": 11,
+    "timestamp": 1793725713,
+    "block_number": 99,
+    "submitter": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+    "contract": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+    "onchain_inclusion_checked": 11,
+    "onchain_inclusion_failed": 0
+  },
+  "problems": [],
+  "verified": true
+}

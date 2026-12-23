@@ -1,0 +1,9 @@
+{
+  "address": "0xe78A0F7E598Cc8b0Bb87894B0F60dD2a88d6a8Ab",
+  "tx_hash": "118d2cd1d38b4fc505a678b6cffb6cbbe70afca2fbc74d09c7bbf98f39dac856",
+  "block_number": 1,
+  "chain_id": 1337,
+  "deployer": "0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1",
+  "compiler": "0.8.24+commit.e11b9ed9.Emscripten.clang",
+  "source_sha256": "55f74fc410186a9aff6abb3a9c6b7889bfaa196fcd7a965f4176e8a3d3a59b69"
+}
